@@ -1,15 +1,15 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "resume": [
-  "Le Bitcoin évolue sous les 60 000 $ sur fond de sorties massives sur les ETF et d'expiration de volumes importants d'options (environ 6,8 à 7 milliards de dollars).",
-  "Les baleines continuent d'accumuler de nouveaux BTC malgré une baisse mensuelle marquée et une pression baissière persistante.",
-  "Plusieurs signaux techniques et on-chain préoccupants sont mentionnés, incluant un ratio de profit/perte au plus bas sur 11 ans et la menace imminente d'une figure de 'death cross'.",
-  "Du côté de l'adoption et de l'infrastructure, Binance a complètement levé sa suspension de retraits suite à un piratage, et la banque russe VTB ouvre le trading de Bitcoin."
+  "Le Bitcoin subit des pressions baissières importantes, enregistrant sa pire performance mensuelle depuis 2022 avec une baisse d'environ 23 %. Le prix navigue autour de la zone des 55 000 $ à 59 000 $.",
+  "Les sorties massives sur les ETF atteignent un niveau record de 5,78 milliards de dollars, tandis que les liquidations sur les positions longues accentuent la volatilité.",
+  "Les mineurs de Bitcoin font face à des pertes importantes, les coûts de l'électricité dépassant temporairement le prix du marché dans certaines régions comme le Texas.",
+  "Le contexte macroéconomique reste tendu avec des probabilités de hausse des taux de la Fed estimées à 95 %."
  ],
- "ton_global": -0.35,
+ "ton_global": -0.6,
  "evenements_a_surveiller": [
-  "Expiration des options de fin novembre 2026 (environ 6,8 à 7 milliards de dollars)",
-  "Tenue du niveau de support technique autour de 58 105 $ / 55 000 $"
+  "Tests de résistance du prix du Bitcoin autour du seuil critique des 55 000 $ et du support de 50 000 $.",
+  "Évolution des flux de sorties sur les ETF et de l'offre d'USDT sur le marché."
  ],
  "modele": "gemini-3.5-flash-lite"
 }
