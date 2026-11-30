@@ -1,15 +1,14 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "resume": [
-  "Le Bitcoin subit des pressions baissières importantes, enregistrant sa pire performance mensuelle depuis 2022 avec une baisse d'environ 23 %. Le prix navigue autour de la zone des 55 000 $ à 59 000 $.",
-  "Les sorties massives sur les ETF atteignent un niveau record de 5,78 milliards de dollars, tandis que les liquidations sur les positions longues accentuent la volatilité.",
-  "Les mineurs de Bitcoin font face à des pertes importantes, les coûts de l'électricité dépassant temporairement le prix du marché dans certaines régions comme le Texas.",
-  "Le contexte macroéconomique reste tendu avec des probabilités de hausse des taux de la Fed estimées à 95 %."
+  "Novembre se dirige vers son pire mois depuis 2018 avec une série de pertes hebdomadaires consécutives et un prix du BTC oscillant autour des 59 000 - 60 000 $.",
+  "Les ETF Bitcoin enregistrent des sorties records s'approchant des 5,5 à 6 milliards de dollars de flux sortants pour le mois.",
+  "Une part importante de l'offre de Bitcoin (environ 56 %) se trouve en position de perte ou 'sous l'eau', avec des niveaux clés surveillés autour de 47 500 $ et des coûts de minage estimés à 62 000 $.",
+  "Les marchés restent sous pression avec la domination des options de vente (puts) et l'attention portée aux indicateurs macroéconomiques américains à venir."
  ],
- "ton_global": -0.6,
+ "ton_global": -0.4,
  "evenements_a_surveiller": [
-  "Tests de résistance du prix du Bitcoin autour du seuil critique des 55 000 $ et du support de 50 000 $.",
-  "Évolution des flux de sorties sur les ETF et de l'offre d'USDT sur le marché."
+  "Publication du rapport sur l'emploi américain (US Jobs Report)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
