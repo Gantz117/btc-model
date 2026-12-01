@@ -1,5 +1,1626 @@
 [
 {
+"date": "2026-12-01",
+"ts": "2026-12-01T19:45:41+00:00",
+"title": "Russia Won’t Add Bitcoin to Its National Reserves, Finance Minister Says",
+"link": "https://bitcoinmagazine.com/news/russia-siluanov-no-bitcoin-reserves",
+"source": "bitcoinmagazine.com",
+"score": -0.2,
+"tags": [
+"Régulation"
+],
+"llm_impact": -0.2,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T19:33:19+00:00",
+"title": "Bitcoin ETFs Bleed Record $6.2B in November Amid Exchanges’ Withdrawal - Coinpedia",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOenI3OVQ1a0ZZZ3MxTVl2U3ZRczFadVFjdFJ6U25NaGdxN2J0SDBKTUFPS0ZiZTl0UU5pdlg0Qm9ucWFFWmlUaEVNck5xUDBvNFpMSnFaUFNhZDlYTENxNlNVWnFLXzRuMHJ4N1Q2blAwaVBmM1F6N0VVZFFBVjZ4WUxaNW4yT1c1cFR3ejRfWGt5ZElUOEdsTGZVZUjSAaIBQVVfeXFMUGxrcUlvVFFuV1VSa0lYczdCbWVOTEV0T0k3UmZJOUplZkJyUG9NNVJCZWtJVmt5MGRyZXptb3JITGV0ejF5OXJEZndRdVFqTno1UGp3alpNTkN5QUhpaDhZYnN3ZFk1Sm96eFNiUWUxRTl4MVE2bmtjZ3BzbFVCaEZYVXRjcWxjczhkOVNMcU1PV01BeGdkNlc0b2NBRDN4azFn?oc=5",
+"source": "news.google.com",
+"score": -0.6,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.6,
+"llm_importance": 0.8,
+"llm_theme": "ETF",
+"score_lexique": 0.762
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T19:19:33+00:00",
+"title": "Bitcoin's bear market is now the longest ever — and by far the shallowest - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN0k1RkloQWVicUJQNDVVdHk0SjBMbmEzQjhRbWxGX3p0b3gxOW5yTW43Q001N1I1YmtJV1pEYnk3TmJDeFBYT1NsTXA2S1kwYjBhVHRHaUo4ZlZ5MzRwb1A0ZWpwRnlXXzN3VGRnWnQ3ZEU5MmJRYjc5bEliX1BNZ2c4cEFZc1RfbW12M3BnaEJyVWdnYzZzelh0X3hsUjdyeXVvb0xxY2VJbTZremVQQlFRaUZoMlV0V3QtYUdVRTB1b1RlQmxN?oc=5",
+"source": "news.google.com",
+"score": 0.1,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.1,
+"llm_importance": 0.4,
+"llm_theme": "Macro / Fed",
+"score_lexique": -0.762
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T19:18:45+00:00",
+"title": "Renowned Macro Analyst James Lavish: “Bitcoin’s Target Price Is $145,000–$150,000” - Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GTnJwQVlBSVN5Vm80SWxmbEdPeU5CYXl1OFJQX2syZHo0UUpvQm5lMUhxRS01UExqUUxIekJsVFFtdTdST2RJZWQxOTg2Q08zekNHN1ZJS1o?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.3,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T19:14:39+00:00",
+"title": "Bitcoin whales reduce holdings as retail capitulation builds - TradingView",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSXJURmVheFpyQjlXam40V2RaOGxRYVhlenpMaXFWRDJ2SzhSZWY1VlpLTjRSVHY0ZUE1ZTVsMklmQThmdVRCZmlHYjVlejgzNV9tekRKblRLYXByb3pUNWpKVUwyTVVRbU1GVm02dVhuOUhLX1FFcnl3c1Qyc2llN1NSMklyZFRhTWlDMVBwRllHaTZsb0dFdFp5OTFwOGZoRmhwUEJ6SFpwUkdmc2VSZlZZY2FCVW9EaTl5LU9PSW1yajA?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Whales"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Whales",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T19:13:10+00:00",
+"title": "BTC price at 2 PM CST on Dec 1, 2026 - Robinhood",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUFRkUVBhSURIUHlSNzRKYm50cmRiZ3YwSXFPWXhrOUJPNG41aUV5dmw2SnU0YXAyOHRXaldoTkNNdHQtbmNmaW92aTZJV1RDMEF6VHE3QTVmM0JUR2JFNndCQ2MwTE9UOFJMd1JyWWN5b3JtQWpsRkdnYjAxa3pGREl4QnlZby0yaF93c3c3Uy1jSWJqU01MTFdwTTlUV19HRkpqSXI1dml3SU9Od2c?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"llm_impact": 0.0,
+"llm_importance": 0,
+"llm_theme": "Autre",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T18:14:54+00:00",
+"title": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners - TIKR.com",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZUxGVy1LUkpXNnl0MEdVOUZNZEN1TzZsaDdkUEdteUZXNmFFTHdNZlEzakZPSHlNWWxKOWxTSnNFTGQ4MXZyQjN0TzM0cVhYcndVT1RVMVRScWRRU0ZOR2NlZ0REb05CYXRSd0lyb09wSjkzNmZ2YmJpVzhLTGVQTDhhMjIzSEFCWE9BVU8yYjhhM1h2ZUNLU3FrT0tRZkhJSjJfTjhYa096cDRZOUV6MFdkUE1zcTQ4eXRYQnRpWklKb3pKTXZHMU5LdEFyYmNqRXBjUEpSeklwSGhleGc?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Mining"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.4,
+"llm_theme": "Mining",
+"score_lexique": 0.981
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T18:04:01+00:00",
+"title": "BlackRock’s Crypto Chief Explains Why Bitcoin Price Is Being Left Behind - Coinpedia",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUy1mcHgzVmFKTFV1TVF2ZDRVYUYwa3BQbXNzb3Nub0s2WVR6cWZ2c3l2dVBvZkFvZ3pKMFVlYVB5Yl9iWG9yYjlwWW5kYktTNk5sLWpicnhkS2J1ajB1V3RVTHdVQUJKQXZFLU8ybFRncnMzc0I0THZPcjBwTi03NTBhOXlTOFBfSDhsOGNSd1hlcWxzZ09aeW1sdkZJdnYt0gGmAUFVX3lxTE9DdnFIYzJDUElCbGkwZXRmSWN5LW95STRrbVpKVGJtVXRtSmFsZHFqdk5UWmZuU3dsUFlKR0lCTmJYZnRVVzJHSXFIRzh2NjMyb0hMX19OdjdwR0F0Q3AzbXVqNGJfY25hLWdIbXdHc0k0WHk3NkttYXRXXzNGWkp2NkFab0ZOWUtIcmtUOGtiaF9CeFRBUzJXX2tFbWJjYndpUGRRVUE?oc=5",
+"source": "news.google.com",
+"score": -0.2,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.2,
+"llm_importance": 0.4,
+"llm_theme": "ETF",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T17:37:00+00:00",
+"title": "Claude AI Predicts When Bitcoin Could Get Back to $100,000 - 24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT3k5Z3JqZGt6cXZCYnlCYnpOaTRkODhHNGVMTVg3X2dyOTJQN1hCdUI2UGctQlFDNmVxTHNnME93VTk3aEd0QV9TM25ITHEyWlJ4LTRTaDlJdDZvZzladjF1WExsNUt6bFZwNVBnZXNEZWdnNmxON2pRWVZjb1pkUk5zbDR3Y3Z2cGlSNDFTTDBzWDYyOEFTWVVfc19DU21pbG5zVG42TjVYQ2xiTm16YjlBMUJjdw?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"llm_impact": 0.0,
+"llm_importance": 0.1,
+"llm_theme": "Autre",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T17:27:14+00:00",
+"title": "Bitcoin demand falls to lowest level since 2022 bear market - Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBNNzl5M0x3bi1oYmVqTllrQXRTNUJfYm81blo5QWk2bFIyY0s1NHVrc2VUdmFyNnpUME1wLWkyZGFCQ2NfdV9rbEJCM3FpbUk0TmFDS0Zhd1d1YjlzcmpVS08tTFFhVTl6SkV4VEZJRkFLTWQ4ZWUxRS1YX1E?oc=5",
+"source": "news.google.com",
+"score": -0.5,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.5,
+"llm_importance": 0.7,
+"llm_theme": "Institutionnels",
+"score_lexique": -0.931
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T17:19:00+00:00",
+"title": "Wintermute Warns Bitcoin Could Drop Below $60K as Buyers Stay on Sidelines - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0s3aVJZZ3VFNVpDaDdhLVA4T2RxOXNMUlRXR3BCeTh6em1KaWNDVDd5cUxtRXJtMl8tQ19IWDY0NmZMUktlSkx3dHFXclRjTnlFa3lMOHd5d0NZbzRpYmhNWnFVcEx1WXZWbnhtZ1dmMVNkaXA0ZlRrRnlNb3JkNkdmamxsd01yR3lGOUtlWk5Ic0RsSGdBb0ZzYXV2d2VuVlE?oc=5",
+"source": "news.google.com",
+"score": -0.5,
+"tags": [
+"Dérivés"
+],
+"llm_impact": -0.5,
+"llm_importance": 0.6,
+"llm_theme": "Dérivés",
+"score_lexique": -0.87
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T17:16:57+00:00",
+"title": "American Bitcoin Stock Rallies as Hut 8 Deal Could Unlock $460 Million - Benzinga",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNT0REdHc1M25lYjVHU1k4cktRTUw1Y3NhVWFEa0pRR2RiWjJ6S2xwWDV0S0lHTlk5WWh5aVF6VVJ3OE9WYno2SVNXZUduSEtWMDdQbGdoTEhudTk1bV9sSUJERHJsOTdmV0dsNHN6SFpBenVrT0R6dGVsekdJcUs0anBaMFExUENtOHNNZFBjZXYwcUVrNllPajRBd3pOb0NXdURIa0Y4azZyU0hDQ05ETVlPMjZjSFYzRTZpUTB4ejdWNmlad3QtWlpn?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"Mining"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Mining",
+"score_lexique": 0.87
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T17:09:16+00:00",
+"title": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+"link": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": -0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": -0.3,
+"llm_importance": 0.6,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.322
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T17:00:54+00:00",
+"title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+"link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+"source": "decrypt.co",
+"score": 0.2,
+"tags": [
+"Sécurité"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Sécurité",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T16:41:17+00:00",
+"title": "Gate Bitcoin Reserves Rise 20.3% as Hot Wallets Shrink - Coinpedia",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1RPcUpDaDE2X0tWam5UUkdBcnViUXA0S1YwZml1ckNCR1lsOGFITGxtSk9GZTJLOVJFVGswWDhoOE5MTmV3S1YzVlZFYVhDSXQ0dnNucEh5Tkt1TlBOb2lJMnRaekxFNXVoYm1vbzltVGdPUW8tNWNtdlhpU2lsNTdMN0FCNEdV0gGOAUFVX3lxTE40RWtnZllialNNRmFpN3E4MGd5RUZ1Q1JnMmx2SkpCS2pJZ2xkMVY5emVha3FaWExHZlZMYThMa0pQZUJOQVFoSE9RenY0emY0ZFlHbEJibkFUcTRWdnNhaF9rTmduMTJOclp4T3AwRGNITWVfb1k1d1FiV3A0RzlrSDZCRXo4YkdWeWx3UUE?oc=5",
+"source": "news.google.com",
+"score": 0.1,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": 0.1,
+"llm_importance": 0.3,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T16:25:00+00:00",
+"title": "Fireblocks Cuts Cost of Quantum-Safe Bitcoin Transactions to About $3",
+"link": "https://bitcoinmagazine.com/news/fireblocks-post-quantum-bitcoin",
+"source": "bitcoinmagazine.com",
+"score": 0.3,
+"tags": [
+"Technologie"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.4,
+"llm_theme": "Technologie",
+"score_lexique": 0.462
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T16:10:39+00:00",
+"title": "Bitcoin Update: Is Demand Still Disappearing? - StoneX",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEx0V3NscF9nOWpkdzFRMGdySm04YllFdmZ0OWE5eDFpQ3VmREpJNVJ5LTV6Ui1Fd2hrQUstU3VidEhwU0dTTlBuTDFJc01wbUIydDVOQXhhUThnNG1pX21DNFgtR2xlU2t1MzNQN2xUX3lKZ0hzSHV3cUhucEZ5X2VFZFJKejZleDZ3bWpNcnZ2VklhV2c?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.5,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T16:07:00+00:00",
+"title": "Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral - 24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSUl3RmFwZllQeURlNTlIa2hsRm1LZHNzbU9uYUw3Y2VBYTg4ZkotU1RmLTQ2WnB0LXhzYjhMb3JXQTR6RmlBcy1NRld5S0RjMWNnM3ctdWZwc2xnM0JQMnF0RGoxWkEyRFhpVXhjS2Zsc1g4ckV4TVNPTHpRRjdGSWlSR2dRbTJndVpTWlltNW9EZHcyNk5IX3I0azlTUVlsZnVLSU0xRm8xS0hCLXJWRk1vOFFwNTRzVF84emFLSW5WTGQyaFpDeVZnMGM?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.7,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T16:01:12+00:00",
+"title": "Strategy Buys 1,195 More Bitcoin Below Its Average Cost: The Numbers - Binance",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yNmNfZzNtNm9waXFjMnhWcERhR2JrNUJVSFBYZHhQZ0M0VEtIRjlyTzM2aTRGVmRCZ194dGlid3FIRDNVd2Y2OVMxY2Nyb0xkUmE2ZGJ0dGRPbVRhMHE2aDUtZnY?oc=5",
+"source": "news.google.com",
+"score": 0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": 0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:58:13+00:00",
+"title": "Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2hmYjlhM1ZiWGdqcjdJcFZGd0twaDJrTTl2elZSWVY2M1RDX3ByRFdINmQyTFhZOVhJcFZyS3lGTEJiamxmUlhuOEozUERuUlZUaEtjanN2aWpDNG9LSFlYcmpPZlc3Y2I5aTBwRm9qSjNvREJ1UURUYW5pSGl4dXRYN1lDT1M1YzAtenZ5WUYwT2xvdTZyVEd0cw?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:58:00+00:00",
+"title": "Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan - 24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPczBvR2NYNWMxVlR1dTdzcWZZaFlIbk0yQUY0MnU5NFVqa2VqakxCeWJxay1qVS1qbDVBQ1kySC1BTXlHdjJuanNSMkhrNTkzOWhkeUZoODFJX1RfRTQ0cEpSRUljbzhrTG9Qa2J6ODBpUklHaVlRMV9VdTZJS2hBOTAxZFcwQlhYQVkxQWFMVmtuX3U3QWQydVVqT3dyNHN4a2J2MXdKbVNhek44VXF5SEtONW92T0dmdUFHbklvaW4?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:51:27+00:00",
+"title": "Jordan’s Central Bank Publishes Rules that Let Banks Hold Bitcoin With 90% Cold Storage Rule",
+"link": "https://bitcoinmagazine.com/news/jordan-central-bank-bitcoin-custody-rules",
+"source": "bitcoinmagazine.com",
+"score": 0.3,
+"tags": [
+"Régulation",
+"Institutionnels"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:40:35+00:00",
+"title": "Abu Dhabi Exchange to List Grayscale’s Bitcoin ETF Starting Dec. 9",
+"link": "https://bitcoinmagazine.com/news/abu-dhabi-exchange-bitcoin-etf-gbtc",
+"source": "bitcoinmagazine.com",
+"score": 0.4,
+"tags": [
+"ETF"
+],
+"llm_impact": 0.4,
+"llm_importance": 0.6,
+"llm_theme": "ETF",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:31:00+00:00",
+"title": "Standard Chartered Says Bitcoin Is Getting Very Close to a Bottom - 24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOX2dVNUcwR2pJVmJqZGRBS3FuSGIwNmNGWUpJUWg2czlJR1BQUHJRYV83UkZ2ZU13VzIxM0JxUlRPcG5BLV9uUUFGMjdXTi04V0xaY19nUVphNVFKc2RDNlhSMnJxT1o5VHdVSTdKX3ByU2VDbW80MTlmM1hmTzVuOVBVRDg1cEI4bVVZOXc4czhtYUpDQlY1bVl5MHVxQ05HLVQxbVo5Z0R2ZVFCOVh6a29PWkp1Q3JodFRQQ3M1YzVuZw?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.5,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:28:17+00:00",
+"title": "Bitcoin reclaims $60,000 after $6.2B in ETF outflows - Crypto News",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qbzFsZ3FwTFNPb0xXS3Z5N2RORk9DWlRvOWFBdXg4akVCRkVfbXJ4TFhfeTlMT2lkb0pBeERNd1RCQk1EQV9jNnpKN054WFZKaUpaX3llUDZ4aGtSUHJVLU5PeE5xbkRaeEtSYVVR?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"ETF"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.6,
+"llm_theme": "ETF",
+"score_lexique": -0.762
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:09:45+00:00",
+"title": "XRP price at Dec 1, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSHJPV3J1dWJUUld1eXBFQnRlMDluRXZRYklrU2I0M0I4bERlZXRrRElBZ3JsUFNqaGYwRlRRMmpSTnduYXVoMGRkSUJzcjhnVE9RLWhBSVJqbk4zY0YxSEZOdFFvdDR6MDZmWmtoS0g0S1RzMURiMzhpd2FGdW5taDdJUEowdDZLVmlvVVB2OUVQVW9OdWxKd0NwVzNfOENTYVJZVW1aV3ptTi05V2c?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"llm_impact": 0.0,
+"llm_importance": 0,
+"llm_theme": "Autre",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T15:06:00+00:00",
+"title": "Bitcoin price outlook for December: Recovery or more downside? By Investing.com - Investing.com UK",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXJKeENoOEZkc3FscWNJY09SN3ZBaS1aWDQtRXUxSktNRndsNnlaN09hQ1BaYWxWaklMaF8zVGlpb3huVGZqTkVJTkZ0ZkNUR3dHeDJWS1FJdUlTQmhPSTFpTFlITGp2MjNCbmgwWno0NXlTQ0RkdDlhVGxaN1lSNVNqTE5Cekdma3gyZndyY3RoMFJWaEtPN0FNM0tOcnhwRk9MZHNmcVh1d1hrQ21kd2Q1Mlh3YjRWY2lUbFU1Ync?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.0,
+"llm_importance": 0.3,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:56:54+00:00",
+"title": "Fireblocks Cuts the Cost of Quantum-Safe Bitcoin Transactions - The Defiant",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORURYRkFIWjBlS01OdERYUHdyQ1RoMy1GeEF3RkxvSnZSd1RMTzU3Wm1oZUhQeGRxcFJqWUFTYnZrQ2pLOHd4LWtuUFJoeUtZY0dEenR3YUI3akZqZHVidE9aeXdEbGVRUFFRYlJJSWVncmtYUVhRdGRZWi1fWXBjN2FQWDdGVHdDLU1fTHhqd2M1QQ?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Technologie"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.4,
+"llm_theme": "Technologie",
+"score_lexique": 0.322
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:39:00+00:00",
+"title": "Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0lPUnpuT2ZFUVZrX2pVZFA3WWoyZ2l3R0xUUzdZczBVR09YUk5faUpqNVZSSVBNUWxqUVdYN3hOYTZKVV9GbmVETXQydzFBWEZyejJ0amFTbXNtbEx3N2lyM0ZyemlDb0tsNjU3TXgwdkRFcEhla2VmUk5BdDJwM3hMdEJyRjNIUVVRVENxeFZFZUFBRlJubjZHZ0o?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"Mining"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Mining",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:37:00+00:00",
+"title": "Robinhood, Coinbase Surge As Bitcoin Dodges Anthropic Bullet - Investor's Business Daily",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZWNxWE9rUllsa25xcktmSDFQTkNxUHFnWW0ybXRDT2tYcWNycUJsZENvSklNUkprdVFnVktxRmhmUlA1Nk5VOGs5clJpTlEwYUVYejBRbnZrYmg1UTBvVGIwYXFSZnQ5Zk1VSzRDUDlXS2xoY0NxMHNOZkJDM2lwTTUyOEhXbDUzS2F5NWVBYW9zUXBtaWNnQ1lyUQ?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"Sécurité"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Sécurité",
+"score_lexique": 0.87
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:33:45+00:00",
+"title": "Bitcoin falls back below $61,000 after a morning rebound - CryptoSlate",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnd2YXRwTnFwWlVIaV9Cdzh1TU5QN0IwN1VROFBNbkhSSzE5bDlpS2NURnptY1NWeG00VUdobXJibjJTSUhWMmpzdnVldExZNlFNSHFjdEZuRWwxMXY1cmZHQ1kyeEZ6Q2c5YjJBMktMdEVyWS0xakw4NkhBT183b2NZNkxFQQ?oc=5",
+"source": "news.google.com",
+"score": -0.3,
+"tags": [
+"Dérivés"
+],
+"llm_impact": -0.3,
+"llm_importance": 0.5,
+"llm_theme": "Dérivés",
+"score_lexique": 0.322
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:25:00+00:00",
+"title": "American Bitcoin Gets Up to $460 Million to Leave Hut 8 Mining Sites",
+"link": "https://bitcoinmagazine.com/news/american-bitcoin-460-million-hut-8",
+"source": "bitcoinmagazine.com",
+"score": 0.2,
+"tags": [
+"Mining"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Mining",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:05:47+00:00",
+"title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+"link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+"source": "coindesk.com",
+"score": 0.0,
+"tags": [
+"Sécurité",
+"Mining"
+],
+"llm_impact": 0.0,
+"llm_importance": 0.1,
+"llm_theme": "Sécurité",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:03:11+00:00",
+"title": "Ethereum Price Prediction: Can ETH Outperform Bitcoin in December? - Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1RtY1VMcW1uVFlpdVlaTll2ODVEeFVENHlNV2dwOGJOd2MyNThnOTdWVEZ6ZGFnM2Nmb3h5WnhZRXZnSzBxVnYtLVZUZkJPbjdvR2xsLWdBOXdoemt2N1ZiZnVqYUlPZllrVUlBc0NBRXNoYlJVOVZfU01kRUhxRlF5M3FCOUYyME5lcHZoVEI4bFNVcTM4?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"llm_impact": 0.0,
+"llm_importance": 0.1,
+"llm_theme": "Autre",
+"score_lexique": 0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T14:01:03+00:00",
+"title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+"link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+"source": "decrypt.co",
+"score": 0.2,
+"tags": [
+"Technologie"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Technologie",
+"score_lexique": -0.067
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:58:11+00:00",
+"title": "Bitcoin Price Prediction: Could BTC Fall Below $50K Before the End of 2026? - Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa05LajV4VUEzUWd3T3Z6M3hMLV8xSUF4Z3NJc09FcFNqNDJySHprR09FREE1MExRd0NPbmhDMnZwZnRmZ1BIQ2k3SEhWd1NrU2NnajZMUXlwbkVVY1hpYXRHQlN2Z2tBVHVJejVDSk9sc2NpWmt3ZHBqRVZFZ2tKVWM4ZnB0UGRRdHc4RzFHZldrSkd6OXFNR081cWdBTFpUVE44?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.4,
+"llm_theme": "Macro / Fed",
+"score_lexique": -0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:45:00+00:00",
+"title": "Japan Plans to Keep Bitcoin ETFs Out of Tax-Free NISA Accounts",
+"link": "https://bitcoinmagazine.com/news/japan-bitcoin-etfs-nisa-excluded",
+"source": "bitcoinmagazine.com",
+"score": -0.2,
+"tags": [
+"Régulation",
+"ETF"
+],
+"llm_impact": -0.2,
+"llm_importance": 0.4,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:30:51+00:00",
+"title": "Bitcoin ETFs Bleed $5 Billion. BlackRock Says There’s Still a Queue for IBIT - Benzinga",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORWc4WnhoemdESFE4QmRFZV9Eb2RWUkVHcWlFMndYSTAwaXJhTlRqV0FGeWs0bFZOLWtDXzlwdHk4cUR4cVZ3UW83OEliZDZ4bG1YM2ZhOE1aRlU1YlhjWEV6X2ZYMnR6SW5mbkhJYjlOUm1RWWxHQU1JT0pJTlItdlJwbTZiT0dMUGQyYnJqeFRaTldTV1MzODFZVWhudnQxcU9wZjB6ZGVaaEhabzNQMXdfc0NjS1EwcnlreG90UU91SVlmc215Y0poTU53UQ?oc=5",
+"source": "news.google.com",
+"score": -0.5,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.5,
+"llm_importance": 0.7,
+"llm_theme": "ETF",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:30:00+00:00",
+"title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+"link": "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.1,
+"tags": [
+"Technologie"
+],
+"llm_impact": 0.1,
+"llm_importance": 0.3,
+"llm_theme": "Technologie",
+"score_lexique": 0.322
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:27:39+00:00",
+"title": "Putin Calls on Russian Lawmakers to Pass Crypto Tax Rules by New Year",
+"link": "https://bitcoinmagazine.com/news/putin-crypto-tax-rules-new-year",
+"source": "bitcoinmagazine.com",
+"score": 0.3,
+"tags": [
+"Régulation"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:23:57+00:00",
+"title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit",
+"link": "https://bitcoinmagazine.com/markets/bitcoin-price-61000-strategy-msci",
+"source": "bitcoinmagazine.com",
+"score": -0.3,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.3,
+"llm_importance": 0.5,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.987
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:23:57+00:00",
+"title": "Bitcoin Price Climbs Near $61,000 as Strategy (MSCI) Jumps After MSCI Exit - Bitcoin Magazine",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1oaUVrSFRHRVE2OUhmM1p4cjZWM0VCVVhQTzNUdzlPSXlBb215bHg2a2RmUlh2d0UydVdSV0R4VTVfaVUxZXZieUt2Wm9lb2R6STVRaVVDa1dOMWtHczZ2aDVXRVNGcmtTbm1DMFlFRzZCTm1RLTdaUQ?oc=5",
+"source": "news.google.com",
+"score": -0.3,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.3,
+"llm_importance": 0.5,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.931
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:21:13+00:00",
+"title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+"link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+"source": "decrypt.co",
+"score": 0.2,
+"tags": [
+"Sécurité"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Sécurité",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:11:52+00:00",
+"title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T13:02:39+00:00",
+"title": "Moscow Exchange Opens Russia’s First Legal Bitcoin Trading",
+"link": "https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens",
+"source": "bitcoinmagazine.com",
+"score": 0.4,
+"tags": [
+"Régulation"
+],
+"llm_impact": 0.4,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:55:42+00:00",
+"title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+"link": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+"source": "coindesk.com",
+"score": 0.2,
+"tags": [
+"Technologie"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.3,
+"llm_theme": "Technologie",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:51:11+00:00",
+"title": "Live updates: Bitcoin bounces after disastrous November",
+"link": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november",
+"source": "coindesk.com",
+"score": 0.1,
+"tags": [
+"Macro / Fed",
+"Institutionnels"
+],
+"llm_impact": 0.1,
+"llm_importance": 0.4,
+"llm_theme": "Macro / Fed",
+"score_lexique": -0.165
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:47:02+00:00",
+"title": "Russia’s biggest bank rolls out wallets with BTC, ETH and USDT support",
+"link": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.3,
+"tags": [
+"Régulation",
+"Institutionnels"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.165
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:33:00+00:00",
+"title": "Bitcoin flirts with $60,000 after worst month since June 2022 - The Block",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlZ6ellkT050Vlc0MlFkTFljRlBtY2NVUkNUX09WTHYxcGY0OUJUV3VXNjQtcjdmTWhSLTBpblI1WlFvWm85ajg1dzNYbk9yM0Z2TWpMdjdfZE9VVUpCcjBjT3VKWTVRdU1GQ3IzTFU3ZnY3Nnk1STM1enJaT0J4QnFyVElUS0VrdDJyVTdQQnNvQ3lXSmFPajVTdlRVXy1SWV9MVVI3Yy1JTnZCVEdlS0VQVFc?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:32:11+00:00",
+"title": "Current price of Bitcoin for December 1, 2026 - Fortune",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xS0JJcnVkOEFPRUlXUHlZVFlrZnVoY01PTWttUmFXQTNvRlFMVFV4Z0lDOEtKa3pzWV9aU19qNm15bHZMeXc4NUphUXVSVWxDNEtzN2ctWkduWWM0Q3ZTS3lFTS1BOWc?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"llm_impact": 0.0,
+"llm_importance": 0,
+"llm_theme": "Autre",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:29:12+00:00",
+"title": "Bitcoin investor’s Caribbean enclave would allow only crypto-focused banks",
+"link": "https://www.coindesk.com/business/2026/12/01/bitcoin-investor-s-caribbean-enclave-would-allow-only-crypto-focused-banks",
+"source": "coindesk.com",
+"score": 0.1,
+"tags": [
+"Régulation",
+"Institutionnels"
+],
+"llm_impact": 0.1,
+"llm_importance": 0.2,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:26:00+00:00",
+"title": "Bitcoin Recovers to $61,000 as 55% of Supply Sits at a Loss, Echoing Past Bottom Signals - BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tenJQU2JHMnREeXZxOHVVVUpwbFNxelI4U3RTUERMdTFMUUNRMS0ybWdONm83cHNFMXhFcEQxdnRDOTZoaHl1b2hSdW1yZDduOEd5bjF0QWpWUWVHTG5BMVpDb3l3RFBSMFh2dGtxNHdBMERkRlE?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.5,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:25:41+00:00",
+"title": "Bitcoin (BTC) price tops $61,000 as leverage returns and put options unwind - CoinDesk",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNV3VqYXBjMU41RjQtNlNQMVVmX2NDbzV3T0JrSGdOUVZIZmNEN1luYVVzbEJudkZlSTlBMHhIZFl1dU4zakVFcUp2bXo2bnVjV0VhLUx5dGlWWk81UlNHQjZtTGZsa0RKdV9tTlNzVmNkdklHUURuMXI2WGJuYWViNmx2aEg5b2EzX2toWnhMbU5JblFYRGZfTlFyczdRZ0ZFUGp5angzU2QybC0wQmx4eTBUWDlhb2VrSTJ6Z0ZFVDFiOFBMRVd1ai1kNDEtWVk?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Dérivés"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.6,
+"llm_theme": "Dérivés",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:22:36+00:00",
+"title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed",
+"link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+"source": "coindesk.com",
+"score": -0.5,
+"tags": [
+"ETF",
+"Institutionnels"
+],
+"llm_impact": -0.5,
+"llm_importance": 0.7,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.762
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:22:36+00:00",
+"title": "Bitcoin rebound on thin ice as corporate accumulation stalls, ETFs bleed: Crypto Daily - CoinDesk",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZElyU0EzU216M3RsWkZ1VVR1eXM2ZTYzTEZyX1BlQ0dHMWJjOVp6NkJwbVBOc1ZCNHVfUHo0YkFfVjBtYmNQSm1uUUpvVnRwTm1GQ29JenVReEI1bVZLdy02cmFGVW1UMjRmbUZnMDdiN2tWTHZDWlUzLXhsTkVpTFlaMDBQZXJpazRQWkFoTlJDV29OcGpqN05Vd3lDRGphT1dFZmFYRldaWm9CbFpNVXBvd0puYk9kX2c?oc=5",
+"source": "news.google.com",
+"score": -0.5,
+"tags": [
+"ETF",
+"Institutionnels"
+],
+"llm_impact": -0.5,
+"llm_importance": 0.7,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.964
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:20:09+00:00",
+"title": "Crypto News Today: Bitcoin Price Holds $60K as ETH Breaks Out and XRP Eyes a Golden Cross - Brave New Coin",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDVCUkM0YjFZT0wyZ0VwUWY3X2w0cGtmVXFvcmx3QmdmdV96Z3ZLVWF0VllOSUtjWUxjN0ZBYm1IaXR4VWlmTDBmNy1QQlp3UHNCbzZGS2NkbzlSUU50eExFMjZTY212WU5IUEFLb21hdkp6cWpQUmtpMGx5R2xiMlAyQWVsSmFrQWU4aE81bUR6QS0xUWRyMU1sTHlvUjE0UU1Xd2tuV1h1QVFIeTdMSmhHWUduaGhIYldKTjlB?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:09:00+00:00",
+"title": "Bitcoin Price Breaks Out After Weeks of Consolidation: Can BTC Extend Its Rally? - Coinpedia",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN1RjM2t4QXBpUXZxWWs0QVIzVUhyTGRaLTRvWW5lQkVwN2M5Y0dtMFZZbTNHYjZZNVhlSXNjaTRweVJnR0JZUC1UTW1nTUtmQnFZZGdBWGFhWWl5QndWNktTRWU5b0diamlSU3pWMXg0MGxVQUhWRHFmbVZlOVpBQTVzd2toLUJvZkxpYWM2WVg4V00wdHQ0MzY3Rk1jU0duR3RTN25xNFE5QUZTclV5dURCVmFKUFHSAbwBQVVfeXFMTVYzZWd5dVZWOGs3T3hmSFI5U0M5ODJwNXRvMmo2V2VOcnZVSUxVSGlDRUhVeW0zSWZhMGpDWS1fUU1MSmhlcTU1NTJrWTNMbFAtU3FEeWgybWxnX29BR0VTMC1yalkzVkxibmZpMC00X1NxNmtEN3RMUTVGRDhrdUI1My0zU1B5MXVmcmhEQUtTMWFOTU43YXZlSlV5Tms0MmlkRExwYklaVmhNNERFUWtJWDgwMUNKSG1EZW4?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.5,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.87
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:06:39+00:00",
+"title": "Cryptocurrencies Price Prediction: Ripple, PI & Crypto – European Wrap 1 December - FXStreet",
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDhudld1a25UUUREeGpRcG0ybDZqWUxtSGhHX1FPaHE1M1Z4dEVvVEpHaU5RcWJpUGRIMG1YZHBCbXpkNWFhYkhJLUZqQUpyOUJfQnFNYkdlY1Y5NUprVFIwVkhyWGFQQ2xOaDJMU2N6cXVXdHVoYWcxZ01XLVBvX2VseHp6MXhBZDFITm8xR2lpR0pwa0pvOGVoTVVyYldQT21YMEw3LW55TUxVYkdnN0RZc1p2eVlzODh5cDhmNXFhRmNLYXNPcExLSkpmelli?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"llm_impact": 0.0,
+"llm_importance": 0.1,
+"llm_theme": "Autre",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T12:03:16+00:00",
+"title": "Bitcoin Price Slips Below $59K as Strategy’s MSCI Exit Deepens Demand Concerns - Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ubW5XQ05UbXgzYVhMeEo3eTJJNGI1TmRaTXgzZnNZTmFBcGEwckpyblJ5UnE5aFlZNTJua3F5dnBKcWM5TnFFbE96Y0c2R2JIQzBaYmFlN2s?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:51:15+00:00",
+"title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+"link": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.1,
+"tags": [
+"Technologie"
+],
+"llm_impact": 0.1,
+"llm_importance": 0.3,
+"llm_theme": "Technologie",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:50:50+00:00",
+"title": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
+"link": "https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k",
+"source": "decrypt.co",
+"score": 0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.6,
+"llm_theme": "Macro / Fed",
+"score_lexique": -0.322
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:43:26+00:00",
+"title": "Bitcoin price faces a make-or-break moment: key levels to watch - Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94SW8yeVM0LW5iUTR2anE1UFdBZkExVlBSdGxGNk5lWkpfbmJWbnhzSVVpX1RTdVZ1LXdzdkc1amw4cXlHT09fREMyUTZSWmdhdEtZYTNQTUM?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.0,
+"llm_importance": 0.3,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:43:15+00:00",
+"title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
+"link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+"source": "coindesk.com",
+"score": -0.4,
+"tags": [
+"ETF",
+"Dérivés"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.7,
+"llm_theme": "ETF",
+"score_lexique": -0.462
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:42:45+00:00",
+"title": "Bitcoin Price Prediction December 2026: BTC Fell in Four of the Last Five Decembers, So What Now? - Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92WWhaSFFhYjNsRmt0Nkx3eXVGUHRITkdmUk5PTXNKNWE3d3FsNEhwdUhwcEhELWdHRHJxY050blNyUGdUQm0tTjgxTVhXY2FVR3k5aFVEaHM?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.0,
+"llm_importance": 0.3,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:35:14+00:00",
+"title": "Bitcoin price forecast: Break above $62,000 could open way to $64,000 - Traders Union",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejM1T2ZnZ3ZRMU9ZZkpXNmQ1VS1EdF8wVUlKREJhYkc2THNsbHhwdTlXZzNKYm90c2IxZEh2RVlIdlJQWTlCcng2T2tOZmY5R3dLOUZLMVBicllKZU9kLTJzMUFQMmNIbjhOeEpFS2R1cDFlRWVseHNjdGFISi1KSGVhdUw5Qm9rY2ZWbG9zd2thQk93ak9sY0RSMmVyWWdVby1NX1BPTQ?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.4,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T11:00:00+00:00",
+"title": "Russia’s Largest Bank Sberbank Adds Bitcoin Wallet to Its App",
+"link": "https://bitcoinmagazine.com/news/russia-sberbank-bitcoin-wallet-app",
+"source": "bitcoinmagazine.com",
+"score": 0.3,
+"tags": [
+"Régulation",
+"Institutionnels"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:58:26+00:00",
+"title": "Bitcoin risks another sell-off near $60K as buying demand dries up, Wintermute warns - Crypto News",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mcGtDM01QZkJ3NXFXYjEtN2J6YXBaUlhCLUVkVjBPZF8wZ1pSV1ZxYUNxbVBhakx1cnRoWmdSODhCbFhHMGJ2azJjOXlFWTdRcUI0T1ZaTFFLam4xQlRaX0NzNmw2SHdua3ZMM09nbkc3Y0k?oc=5",
+"source": "news.google.com",
+"score": -0.5,
+"tags": [
+"Dérivés"
+],
+"llm_impact": -0.5,
+"llm_importance": 0.6,
+"llm_theme": "Dérivés",
+"score_lexique": -0.964
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:46:47+00:00",
+"title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+"link": "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months",
+"source": "coindesk.com",
+"score": -0.3,
+"tags": [
+"Régulation"
+],
+"llm_impact": -0.3,
+"llm_importance": 0.5,
+"llm_theme": "Régulation",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:40:06+00:00",
+"title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+"link": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.3,
+"tags": [
+"Macro / Fed",
+"Régulation"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.6,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.165
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:40:06+00:00",
+"title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022 - TradingView",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZFROMnltdnpRdmozNWt5MU1kM2F3dGFoSGZhbnlBVlA4U2tPWHljRzBTdTdacEZRSUpkak9RdFZvRXljOXdMa3ZQZUREWXdfZEUzU0htR2JfWnlzVE44WkZmQlJtRjlRanV3bGw0QVJVR1dQWmtTejUzLWhMQzBLa2tRaUsyNmZHY0EwZ0hQdXlkMUZzZ09rcjViY1BXX2tTVjRUdW9pd1IzQlBQZ19VcTJMdkh5cFMwaVo5WTRmbF9XZ1RBMmhYbWNLS1dRcVk?oc=5",
+"source": "news.google.com",
+"score": 0.3,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.3,
+"llm_importance": 0.6,
+"llm_theme": "Macro / Fed",
+"score_lexique": -0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:32:15+00:00",
+"title": "Trump Media Borrows $450M Against Bitcoin to Repay Debt, Eyes BTC Sales - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1ZvR09KUjVEa2xyV29jMDRMcVRoSHhiNkJEX3A3Z21FNHFzckFIVkk2SjBIZTRFSTdVcldPbThhZHV3bnh3MTJlakdBTFpTNFg4RVhhMzZDVy1DN25tVjcxUTI3VGdldUVtT3Z0Y3RXbzJWR0FMU3laVVJBRF82VXdFY29jbVdoZkVVdzB3c1lEYmJnUlRONE11MFdTdw?oc=5",
+"source": "news.google.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:28:51+00:00",
+"title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+"link": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining",
+"source": "decrypt.co",
+"score": 0.0,
+"tags": [
+"Sécurité",
+"Mining"
+],
+"llm_impact": 0.0,
+"llm_importance": 0.1,
+"llm_theme": "Sécurité",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:25:42+00:00",
+"title": "Crypto Today: Bitcoin, Ethereum, XRP eye short-term recovery - Mitrade",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2I2blFacjF0bld6dE5HUzNncXUzOVdhLWZlT3ZwMzdTUWtQQ0czMWpTU01rS3ZMdzdtbklpbVpadkNKUkM3c1dzTHFUU2lPZC0tSmRlRmc5V3RUaThmTXNsSVNnZXlGcVZVZmJOc0V0d0FFYkxER1gwdGEyZEdhcE9ybDBTV1lEcWVrYWtWSFlBVloyVGQzTEJtZW9ZZw?oc=5",
+"source": "news.google.com",
+"score": 0.2,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.3,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T10:03:57+00:00",
+"title": "Bitcoin ETF outflows hit record $6.2B in November as BTC tumbles 23% - TradingView",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZXcxQTRRY21MV184Wm1zem9HdjY2NC1Qemt5ejRuM2hrWUVvQ3VVdHZkVE9ScWN4MjJZbEJTNmJHUjdwVlU4UDg3RjQ3cVZvREtKcmxBZmFxZWQ0UU94MzU4ZWhjbXo5UnBtWG94VUh2RGZpZWdRejNwRnZLVHk3TFRfTmNsTDMzSHNPeEVRendTQi1FLWN3QVR2cmx4UGJfUm05NUlhYXlvTURhWHlfblI2WUZ0X0RHeXNVSEY2dEc?oc=5",
+"source": "news.google.com",
+"score": -0.6,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.6,
+"llm_importance": 0.8,
+"llm_theme": "ETF",
+"score_lexique": -0.87
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T09:56:03+00:00",
+"title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+"link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+"source": "coindesk.com",
+"score": 0.2,
+"tags": [
+"ETF",
+"Régulation"
+],
+"llm_impact": 0.2,
+"llm_importance": 0.4,
+"llm_theme": "Régulation",
+"score_lexique": 0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T09:29:05+00:00",
+"title": "Tom Lee Expects Crypto to Recover in 2027, but Polymarket Bettors See a Longer Road to $100,000 Bitcoin - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdlBSMEJfZzJYZGh5NXNxMldUREUwMjZWeHREeVFwaW8ySFVSS0NGcHdrU0o0MHNzS2Q5WkhNQzhDTVBfRkN2Q2tZVU1MTkN0OThneENEUkladGZQd1E0MWY0d2dSS0NmWjNmQldaQnZaOUlwdmVMbjNXZTg2eTd1NHNhMkpzNGNZazJEeTRIOVY2WlM5NzJRVUZSbw?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Macro / Fed"
+],
+"llm_impact": 0.0,
+"llm_importance": 0.3,
+"llm_theme": "Macro / Fed",
+"score_lexique": 0.583
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T09:23:01+00:00",
+"title": "Bitcoin ETFs End November With Record $6.2 Billion Outflows, BTC Price Struggles - Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFNlM2NIT1g4YWZEMG5Zc1VRc3FHenZpOFNWbDNvemo0Umd2QWVRSFdCc0xDLV9lY1dmRktJcG9ZTk5acDAzckI2WngyM0VzaHV2X1NKNmNnY0hrTl92YzlZektFNnFmcDllUDhTUlA5OVVQRjV3X1JJRkdETlViZG8yNW4wR3dra2ZQRk5RUV84OHVpSHd4RWllTnI5d3hLME0taUIwVUV4UXM?oc=5",
+"source": "news.google.com",
+"score": -0.6,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.6,
+"llm_importance": 0.8,
+"llm_theme": "ETF",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T09:06:38+00:00",
+"title": "Bitcoin Price Forecast: BTC enters December under pressure after November ETF outflows hit $6.20 billion - FXStreet",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLVg3b3lIZk1KQmRidzhEY0hQQ0NlNDRNWGEzY0lpZHhOMVB0eWxVeDBKOVdZdXZUM3RvSjYtT3FrM011bk9oQnZMWXF5VERwbnhnU2xqQ1ZGaWFwZmZ1aVZnTW9WR0FDMjI0Q1dzTlA3LTY2S0pBRzRjQzBmdWVfQXVwOE5ZSmZLYnEyTDNLelNkVk1Uc3FXX3cwZnp6ZVp3VVN6bEFvUTlJc2tLWFo3cldPUmtnUW9mWERhd0w1QlFNWUhRWUVZNDdFSlFyQURjU01sRFY5dEpiUXc0UkY5UHJxM2tLekpNdEl3bWdlcTh5a28?oc=5",
+"source": "news.google.com",
+"score": -0.6,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.6,
+"llm_importance": 0.8,
+"llm_theme": "ETF",
+"score_lexique": -0.762
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T08:49:40+00:00",
+"title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+"link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": -0.6,
+"tags": [
+"ETF"
+],
+"llm_impact": -0.6,
+"llm_importance": 0.8,
+"llm_theme": "ETF",
+"score_lexique": 0.322
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T08:25:07+00:00",
+"title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+"link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": -0.4,
+"tags": [
+"Institutionnels"
+],
+"llm_impact": -0.4,
+"llm_importance": 0.6,
+"llm_theme": "Institutionnels",
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T08:25:02+00:00",
+"title": "Bitcoin vs Gold Prediction: Where Will BTC and XAU Be by the End of 2026? - CoinGape",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPczE4YmR0dndDamVSYmJBMUVuU010SVN6aWN6M1I5RFVkcGZobkU1Z0dHQ0hjbi01UW5MWWVfQ1ZSYmdOTFhheFVfSE1YdjYtZ0Vza3lha25Ta3BmLTNUbGFPdHBHVmxKS1V4X25WdGtJM1lWYlVrelg5MlhqT25xLXUyYU83UGZuQ1B5bU9fbl9wbXIyelBBY2hXVGVlLTdxTUNF?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T08:23:30+00:00",
+"title": "Strategy’s MSCI index exit may weigh on bitcoin’s price - Cryptonews.net",
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QVFtcDdpekV3NGhrTW1ySDdReHl2V1M1V1lYVnhFM3JDNkdvUzdxYWxGeDlZQ0F2S0JpZlg4bHJNRExodUhicjVNdnVHTF9XNDJMRWpQcUI?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T07:01:22+00:00",
+"title": "Bitcoin Price Prediction: As Long as $55,000 Holds, BTC Bulls Are Back - Coinpedia",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXBremEtMFVhaUN1SHdHb0o5MHhFajJxMVBLV3pPS1BOY2FxUnk5M2FBV0ZucnJYN0hIaWVEQ3FLNTVUYklNeThBTV9jVEJnX1JIWXFWWk1kOGkzR0JPNnNZRFNfNFJxX3JJOXQ3T3Q1Zjc1dDVIVXIyaWdFN3BoRXZNMFBIaXcxNDNQVWllRHN2T0NKdGJFSV9B0gGfAUFVX3lxTE9fQkNia2ZoSGRlNkdrREcyZHZIaUN3RTk5QzIwMnpaTWJPSk9DekpQaF9DYjRuQ2R3bGwyYnNSaHdHWjFJeFd6eE9LMFlCVjJRam4zeXM5M3Vsb0Q5cjVGWWQ2TlpRSUdMc2VkalZaLTJTMTFURlNEYmRudWd5V25zZWRBdDZDVEJJN2M0QmFMbnNrMmVwZFRQbmxLZlFYYw?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T06:35:42+00:00",
+"title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+"link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+"source": "coindesk.com",
+"score": 0.682,
+"tags": [],
+"score_lexique": 0.682
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T06:02:00+00:00",
+"title": "Michael Saylor Has 'No Need' To Sell Bitcoin Despite Strategy’s MSCI Exit, Says Analyst – But Bitcoin’s Next Move Is Key - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbE5WbW1odmYwNnFsaUxHU1hhNl9MenRlLUtqb09QWHgwYlhsVURTLWNvaGV5WTlMcldfQTNLdXpGeTZHVU9mMllNZHRaT3BaYVdiUmtVb0paVEZXZ3FSVkRQbzVpbS10OHN4b0tBTWpFblJtMmpiN2pwOEdMUFRMNm5XcUhpeUY0QWFzQ2hsOUZiRzVyckdxTHJsSQ?oc=5",
+"source": "news.google.com",
+"score": 0.436,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": 0.436
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T05:56:00+00:00",
+"title": "Bitcoin price reclaims $60K despite record $6.2B ETF outflows, analyst eyes short squeeze - Crypto News",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HODJrM1lOWGd1ZVdMVDI5S0lDT0o3aXFHWkFtelNZQjVVcGJCZWVLZkU5UzJxME5sdjRrOFVmTlpXYmtYT2RlZ0hIOFVCenRWUFNYUURVSVY2cjVSc3AyRy1sb1hhTFN5dl9SWl9RZXpKQS1jQm85aVRn?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"ETF"
+],
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T04:30:35+00:00",
+"title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+"link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-12-01",
+"ts": "2026-12-01T04:24:06+00:00",
+"title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+"link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+"source": "coindesk.com",
+"score": 0.322,
+"tags": [],
+"score_lexique": 0.322
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T23:45:27+00:00",
+"title": "Brad Mills: Commentary on bitcoin price, cryptography rumors, and AI concerns - Traders Union",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTEyRlE2YjFpRkZOUDNLX0FOWEY0MVR6YlhUV1k5VXJGdTVRQ2puLW11MnFQaWNNTndSUEhGQ1JXTVJwVHQ5a3J0UC1JNE9tYVdZRHJoMTFtZUFSVGw0V0s1UmNobzVhUEdDYWFBVlZ2NF9uUmZqV1VuQ2NycFoySk9RWTV0Tlo2S2xJNkg3eEVXRm1m?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T23:26:02+00:00",
+"title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+"link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+"source": "decrypt.co",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T21:51:27+00:00",
+"title": "Anthropic’s AI ‘Bombshell’ Has Already Hit Bitcoin As Traders Brace For $2 Trillion Crypto Price Crash - Forbes",
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONDAxdEJQTnZzZTI3NXRRQmhfZVhzM1lBaHZyemxtUzRKQmU4cEdjSWhRaUlEb0w1NjJSWUxmcE8zR1dONGNhdHZqUzJLa0Q5bHJoWDM4STR5bTB4VE5YSWhEcHdqS2EtZVhQa2h2alNpRlZicXJkQXNTeDJsX3kxcm1UOUJraXp3clY4VnhORzZPeDV5RGIwdWpOSVM4Q3M3MHA0OVN6NkN2R3VGQk9QeE1Ed1U1SjhrOFdCQUNlYUxPcC14MjN3eE1KSkoyRkFEX0tmNG1hS0RMZUFNYXJPZkxuWGFLbVltc2c?oc=5",
+"source": "news.google.com",
+"score": -0.931,
+"tags": [],
+"score_lexique": -0.931
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T21:05:16+00:00",
+"title": "BTC price range on Dec 1, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY2gxQl9XMVZsNU84dE9uNmc3LWxyZzFWdGJ0dHM5anNIcnhKb3F2UHR3b3NyS3lVUjhxcUF1MHRTTFBFbVhLLW1HQkEzanQ3bnBrRFN2d2RKRDhGc01XbGdzbk5PWlU5N05WM052RHhCcWNzb0RkMXRqMzAxZjJFTE1MaGtYRVE2dGNqWXdveUFhSUdleDZ3X2hRVkdmcmoyTDdNak1KWV80N3pUOHdtNndRSDg?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T20:38:01+00:00",
+"title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+"link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+"source": "coindesk.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T20:26:02+00:00",
+"title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+"link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+"source": "decrypt.co",
+"score": -0.322,
+"tags": [
+"ETF"
+],
+"score_lexique": -0.322
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T20:26:02+00:00",
+"title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Decrypt",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTBfWFZWblUyZTFNUC03dk5ydHIzZ2ZKYVUxMG5BWXBZMTJXTl9CSl9SNi1qMnBkNk5TN1poN1BVWG5qeUlINkozVUxQNXNYeUY4TVljY0U1eFlya3JqS0hzTndWQm9jU0ZLWWdEUzlzV2MwQ0xXSkpTV0MxSk5Odg?oc=5",
+"source": "news.google.com",
+"score": -0.931,
+"tags": [],
+"score_lexique": -0.931
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T20:26:02+00:00",
+"title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajlfeDYzLVBQZElKTU1aRFVuMEwyQ3NxNXVJZ0xLaHZXemlOTE1kTjVPSl91UFhrLU5jLU1YYjRhYmtwTVZRVno2MFZTS3FvNTFHWmdUWXhQSFRhckV1c0VRZXh1ejBMSGNlXzFuVy1yUkhGZzNZZVd1S0ZGcUZ1elVKTnp2MklTWEF1bzhvRlR2QXE1amRTd01HdHY?oc=5",
+"source": "news.google.com",
+"score": -0.931,
+"tags": [],
+"score_lexique": -0.931
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T20:17:48+00:00",
+"title": "Bitcoin Price Prediction: BTC’s Longest Losing Streak Since 2022 - Coinpaper",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnlqdVc1SkZJazZZNzE0Nm9rbnl1TVhYM2RxeTlJSkVTdWZWWUJCYklUbXJtY1l2UGxvLXQ2dlI1VFJfQy1XSW1SellodmlZc2s2Y08teDdaQ1hLdmFlcGFYdTY4cFRJWHBqeEZvbERkcmNLSWVaM3dDdzJBWWlGSkNqV0tXVGRsOXdqM19mV2F5S0ZZSGc?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T19:38:50+00:00",
+"title": "Bitcoin Price Prediction: BTC Set Eyes on $50K as ETFs Book 8-Day Streak of Negative Inflows - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQThjYVpZTW44dlQ0WXRRb1dnb08wd2ZVU1JsT0lKUGExRWYwMzFoLUZXUVhsZkk2T1NWWGdlczhpZ0pldzZlUzZxUFJ4RXR3RHJmNDFhQ3duYUdvRVJFYmRjeExfV0FoOEg0QXhBQ3F2a3BIWWYzMml2RGVtV1dKYUlfNU9DUFc2VFNrd2xHeWRXMGkzRGlOUnQ4c2R2Zw?oc=5",
+"source": "news.google.com",
+"score": 0.762,
+"tags": [
+"ETF"
+],
+"score_lexique": 0.762
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T18:48:50+00:00",
+"title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+"link": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+"source": "decrypt.co",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T17:46:02+00:00",
+"title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+"link": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+"source": "decrypt.co",
+"score": -0.762,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": -0.762
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T17:37:15+00:00",
+"title": "Bitcoin Price Retakes $60K as Short Squeeze Liquidates $245M - CoinMarketCap",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYzIzbE1CdUlRU1gzR0U1QUZtN3hUeFZmZWRzRllmMHFxaWpPdVF4SHVwdVFQYUFNNGFEYnRBdUZKRHgtb0NpOEhwUkdxTHJRYUEyX0xSMms0U2xqLTZjelZLcEJXUHd4dFJBS1hKTkZ2S1haUjNQb3BkWnFLYlFUOGpDVGktNEE?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Dérivés"
+],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T17:12:32+00:00",
+"title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+"link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.306,
+"tags": [
+"Régulation"
+],
+"score_lexique": 0.306
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T17:02:15+00:00",
+"title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+"link": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+"source": "coindesk.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T16:50:00+00:00",
+"title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+"link": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+"source": "coindesk.com",
+"score": 0.165,
+"tags": [],
+"score_lexique": 0.165
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T16:45:43+00:00",
+"title": "A $36 Billion Black Hole for Crypto Firms With No Easy Way Out - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmRYSEg0QjFfWFAxOTZtUTBaenpESS1naXZSRjQ3aG9USEcyalBsTE45RW9MdWRZa3JYOWxKZTYxZVVWZ0V5dkdVRFhyQ21aVWk4RU1LaGNtV1FOVUZsSGJkTU9YOFFLaW9ZbFJjNmk0dHlpbHJudzdBOExSQVZEWHlCbHZwN2llMFoyYlo1ajUtUHdQaFJkMg?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T16:36:27+00:00",
+"title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+"link": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+"source": "decrypt.co",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T16:03:00+00:00",
+"title": "Bitcoin Price Prediction: Can BTC Hold $60K? - Markets.com",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41NkNuemFjUmNyNVo2V3dQSVBOUVRFTEladDhqemNURmcxNmRsYUdXMzZ1NVUyZVlkbm5rZXE2dU5pNzZLV3R0SHctT1EzREo1SDV2aWI1c3pvR0tmY3Z3NzA5anJQLXJia1hqU3BOcEtoeE0yc1JhSElR?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T15:02:38+00:00",
+"title": "Spain’s Sepblac could freeze crypto accounts for up to five business days - PrimeXBT",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZGdNUFBjOG94X0lya3hBXzlIVURudDFlWnBfZEtlYlk2am5WM2swanhXMnpyNTcwQy1BekVDOTdybWcxbEgyQmNTckJ3ekxxblptSHVVRFk3anRyaUhvbWNSQ2QxcjFtS1dnNlFPNlIySTh1Q2JxUVlDU1BFcUZ3clk2NkFXY2tzYW5Na1N0SjRnb2l4WDRVeTRGYmNxUU01?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T14:49:14+00:00",
+"title": "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022 - Bitcoin Magazine",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pWmtISFlxTUN2NGNKQlNIcGxFcWh6YWh4QTJSVXZJRHpHb2NwNzRLREdVek9NSFlSajVUZlpTdXc2ak5ZLUJzWmxSR2xzWXdrNXdiTUkwaE5xVGU4VnpFank4MjFlYzBEdHUxLUZMQVY4Rk1ZVWN6anA2ZWU?oc=5",
+"source": "news.google.com",
+"score": -0.583,
+"tags": [],
+"score_lexique": -0.583
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T14:48:00+00:00",
+"title": "Strategy Buys $71.5 Million Of Bitcoin As Price Slips - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2FQUHNoMDV2NWd2dkJwbjR5em9TeTlLT3l2bm5NU3pLRG00NjdsRFFVZlV3eW9UMGh4TW9JUEZYekFKWmdyeUU2MHJFUHlkSnYwUXhuZ0R2SWdUX2FQazZKS0l4MGJZU05fOW8teWJXcllGSU1rNThuVmtsU3k0dGhHTkZOam9oTVI3T0h5QkExOGE5T2c?oc=5",
+"source": "news.google.com",
+"score": 0.583,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": 0.583
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T13:37:59+00:00",
+"title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes",
+"link": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-msci-stock-indexes",
+"source": "decrypt.co",
+"score": 0.322,
+"tags": [
+"Institutionnels",
+"Dérivés"
+],
+"score_lexique": 0.322
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T13:21:58+00:00",
+"title": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+"link": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+"source": "cointelegraph.com",
+"score": 0.322,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": 0.322
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T13:15:00+00:00",
+"title": "Current price of Bitcoin for November 30, 2026 - Fortune",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PeG1UTXJkNllXRW9NeU5wbmIyZUdtazliSS1uTTVPSFRwS2xoc3NqODNISE5pMm5QMVI0X2F4blNfODJkZUV3RnJBM1NoSTl5SDVwb1RfUW1JYkJQWVBHbm0wVWd5T2c?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T13:10:51+00:00",
+"title": "Bitcoin price forecast: ETF outflows put $58,200 support at risk - Traders Union",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM0dhTkVrY3RWV2d2cEVrVzBwamJpSF83NmtjcTR4bV84YnZEZ0JkRm9Xa3hBNjhFSnR5a3UwV3FqOXN2Vkx1aVBaeG1LX216aXhtbGdheXowWDNFbXJQaE5rS2J0TUZxNGo4WUJuc29RSG5FYnVYUFRpQkRlb2dndG1CMzRSZFd5YjdyTnotQUdlT0dzelY4czNzTDRoQm1xaGVWMVpSWXFNYVkzZ1E?oc=5",
+"source": "news.google.com",
+"score": -0.762,
+"tags": [
+"ETF"
+],
+"score_lexique": -0.762
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T13:05:45+00:00",
+"title": "Morning Minute: AI Encryption Panic—Real or FUD?",
+"link": "https://decrypt.co/384245/morning-minute-ai-encryption-panic-real-or-fud",
+"source": "decrypt.co",
+"score": -0.462,
+"tags": [],
+"score_lexique": -0.462
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T13:02:17+00:00",
+"title": "Cathie Wood Says Bitcoin’s Open-Source Design Could Resist AI Hacks Better Than Banks - PrimeXBT",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlU3NG5INE1hRGdveHNXTDkwVmYyaU41UUFQbVppZW9tVlE4WmlKclZ1MHdKaFJVcTFxSm51Qm1tdGtXbmR5bGtZQWhJam5oN3cxT1RXN2lCMTRJYVZvbXBsZ2VLWlRWQ1FXRnVvejMyRUtFN09NYk9JeFlsaGJaSWFPMHZmaFdlN2lwUnBmWndtYmJSQTdpSG9aZG1lcDB0T1ZPSFM5dlNVajg?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Institutionnels",
+"Sécurité"
+],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T12:42:26+00:00",
+"title": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+"link": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+"source": "decrypt.co",
+"score": -0.322,
+"tags": [],
+"score_lexique": -0.322
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T12:37:47+00:00",
+"title": "Strategy’s (MSTR) exit from MSCI equity indexes may weigh on bitcoin’s price: Crypto Daily - CoinDesk",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWlmMGN2T2JvU0hYamNkMWVsZjJOX2RLRnFCaVFvVzdTRW05ZXd4cHNpSlRnN0FTY3pzc3VIRkFRVmExYU9IdDBQZ2lnN3FtNjRza0NsTzc5UUJmM04xQjdOYmkydElpZnZmS29hX2Vual8yQXdHdFhlVjJYTUlZOERwOFo3b2tvLU04RGVqNUpzcWl1M1lERHM4TjZBMEtOQW9rbQ?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T12:08:48+00:00",
+"title": "5 events that could move Bitcoin price and crypto this week - Crypto News",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiUkNoNGg0bi1fakNrVzFrWHg2cjBlaFlDUGNnNXJMUzJmTzROZFJGbVN6MW5oV1VyUFdrR1FzSl9iM3RQYndQY0ZNZUZOS01pY0kwUWZURjF1NnNGV21nLWU3ZUJOcFFPTlo3dzBzcW5Rd2dKY3l4aQ?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [],
+"score_lexique": 0.0
+},
+{
 "date": "2026-11-30",
 "ts": "2026-11-30T12:00:52+00:00",
 "title": "Bitcoin price stalls as AI stocks, gold, and si... - Pluang",
@@ -389,6 +2010,18 @@
 },
 {
 "date": "2026-11-30",
+"ts": "2026-11-30T07:37:15+00:00",
+"title": "Micheal Saylor intends to purchase all Bitcoin and drive price to $10 million, Saylor claims - Traders Union",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWDRRRmgyV09tekZzZXN4V2Z5MFlvbmN1OHlPMnpjS2t1bmplRHNTanp1Q1JtUE1hQnhRM21sdFVvLTR0QmdzUnJLYWpJaDJwaGNwX1NPbFM1OXRWRmhqTlVvb2xDUFR4LUdZVi1oeWV3UVpUUkk5UlZVOTBoSXctZnNJbnhiQmE1V3c?oc=5",
+"source": "news.google.com",
+"score": 0.0,
+"tags": [
+"Institutionnels"
+],
+"score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
 "ts": "2026-11-30T07:13:41+00:00",
 "title": "Hyperliquid (HYPE) Price Prediction: HYPE Outperforms BTC, ETH, and SOL With $80 Breakout in Focus - Brave New Coin",
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclZFQ2ZDUThsamo2RkxSMk1tSTR4bjNWQmsyZUZQRng3Vzk3RWJXci1UVUtibDhxXzl1dU9rUDBlS2hDVHVKbTRzcm5VclVTdHJHZHpqeVFDV1dMSURFb0pZSGt6QUxPd0RFdlkxUFN0ejJWc1dvTEMwQlAzbnZvVll6Y2NXelQ5d0o3bWRJb25saFFGUlNSdWZ4blJHNThTeTNpeE03enlDMEplQ0ZybnJMWnlhZkI5RnlfZ01mbGZHeHlm?oc=5",
@@ -532,6 +2165,18 @@
 "llm_importance": 0,
 "llm_theme": "Autre",
 "score_lexique": 0.0
+},
+{
+"date": "2026-11-30",
+"ts": "2026-11-30T02:04:13+00:00",
+"title": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000 - Mitrade",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORnZWTVF5VElKQWl2UlRjcnlBVUI5bXVzZ3k1OXBCQ3IzYndPTWJKLVVmRVowU1BPU3M1V3dhU1NTNzZyeW5MdGdEQ0hTa1l5bWh5eFFSRkxpZ0VNZ1VPWWczM3RfOGNmSXQzQkFLSmMzZjlLTHBnSmgwTmFacTNxZ3h4ZDROUUVH?oc=5",
+"source": "news.google.com",
+"score": -0.87,
+"tags": [
+"ETF"
+],
+"score_lexique": -0.87
 },
 {
 "date": "2026-11-30",
@@ -738,6 +2383,16 @@
 "llm_importance": 0,
 "llm_theme": "Autre",
 "score_lexique": 0.0
+},
+{
+"date": "2026-11-29",
+"ts": "2026-11-29T13:37:00+00:00",
+"title": "‘FTX Moment’—Donald Trump’s Crypto Empire Is Suddenly Crashing Down As ‘Death Spiral’ Fears Spark Bitcoin Price Crash Panic - Forbes",
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
+"source": "news.google.com",
+"score": -0.99,
+"tags": [],
+"score_lexique": -0.99
 },
 {
 "date": "2026-11-29",
@@ -36015,15 +37670,5 @@
 "ETF"
 ],
 "score_lexique": 0.322
-},
-{
-"date": "2026-10-16",
-"ts": "2026-10-16T07:00:00+00:00",
-"title": "Current price of Bitcoin for October 16, 2026 - Fortune",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Nb0szWjZ1TjJ4TktPakY2b2VmcWp4NGRCbXd6SVlLZlM1NFZTbjB3eWF3YzR1dGFwVjZxMXVYUEN2T2pCWGdHMjVyVGxBWEcxUF9WTkhOenZSOVRGN19uNFFGLTVRWXc?oc=5",
-"source": "news.google.com",
-"score": 0.0,
-"tags": [],
-"score_lexique": 0.0
 }
 ]

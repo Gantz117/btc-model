@@ -1,14 +1,15 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "resume": [
-  "Novembre se dirige vers son pire mois depuis 2018 avec une série de pertes hebdomadaires consécutives et un prix du BTC oscillant autour des 59 000 - 60 000 $.",
-  "Les ETF Bitcoin enregistrent des sorties records s'approchant des 5,5 à 6 milliards de dollars de flux sortants pour le mois.",
-  "Une part importante de l'offre de Bitcoin (environ 56 %) se trouve en position de perte ou 'sous l'eau', avec des niveaux clés surveillés autour de 47 500 $ et des coûts de minage estimés à 62 000 $.",
-  "Les marchés restent sous pression avec la domination des options de vente (puts) et l'attention portée aux indicateurs macroéconomiques américains à venir."
+  "Les ETF Bitcoin ont clôturé novembre sur un mois record de sorties de capitaux (6,2 milliards de dollars de retraits), pesant lourdement sur la dynamique du marché.",
+  "Malgré cette pression vendeuse et des craintes géopolitiques (tensions au Moyen-Orient), le Bitcoin tente de rebondir autour de la zone des 61 000 dollars.",
+  "Des acteurs institutionnels et des entreprises (comme Trump Media empruntant sur ses réserves de BTC) adoptent des stratégies contrastées entre accumulation, emprunts et craintes de ventes potentielles.",
+  "Sur le plan réglementaire et géographique, la Russie ouvre officiellement du trading régulé et des services bancaires liés au Bitcoin, tandis que d'autres juridictions affichent des positions mitigées."
  ],
- "ton_global": -0.4,
+ "ton_global": -0.2,
  "evenements_a_surveiller": [
-  "Publication du rapport sur l'emploi américain (US Jobs Report)"
+  "Listing du Grayscale Bitcoin ETF sur la bourse d'Abidjan prévu le 9 décembre 2026",
+  "Adoption potentielle de règles fiscales cryptos par les législateurs russes d'ici le Nouvel An"
  ],
  "modele": "gemini-3.5-flash-lite"
 }

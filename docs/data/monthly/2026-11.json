@@ -1,0 +1,526 @@
+{
+ "mois": "2026-11",
+ "prix_fin_de_mois_reel": 59538.0,
+ "statistiques": {
+  "jour": {
+   "n": 30,
+   "mape_modele": 1.9,
+   "mape_naif": 1.91,
+   "gain_vs_naif_pct": 0.2,
+   "direction_ok_pct": 56.7,
+   "couverture_80_pct": 70.0,
+   "taux_hausse_pct": 46.7,
+   "confiance_moyenne": 49.6,
+   "par_confiance": {
+    "faible": {
+     "n": 30,
+     "confiance_moy": 49.6,
+     "direction_ok_pct": 56.7
+    }
+   }
+  },
+  "mois": {
+   "n": 30,
+   "mape_modele": 13.8,
+   "mape_naif": 14.31,
+   "gain_vs_naif_pct": 3.5,
+   "direction_ok_pct": 73.3,
+   "couverture_80_pct": 40.0,
+   "taux_hausse_pct": 6.7,
+   "confiance_moyenne": 54.0,
+   "par_confiance": {
+    "faible": {
+     "n": 10,
+     "confiance_moy": 51.0,
+     "direction_ok_pct": 50.0
+    },
+    "moyenne": {
+     "n": 20,
+     "confiance_moy": 55.5,
+     "direction_ok_pct": 85.0
+    }
+   }
+  },
+  "semaine": {
+   "n": 35,
+   "mape_modele": 4.02,
+   "mape_naif": 4.13,
+   "gain_vs_naif_pct": 2.7,
+   "direction_ok_pct": 71.4,
+   "couverture_80_pct": 71.4,
+   "taux_hausse_pct": 25.7,
+   "confiance_moyenne": 51.7,
+   "par_confiance": {
+    "faible": {
+     "n": 25,
+     "confiance_moy": 50.8,
+     "direction_ok_pct": 64.0
+    },
+    "moyenne": {
+     "n": 10,
+     "confiance_moy": 53.8,
+     "direction_ok_pct": 90.0
+    }
+   }
+  }
+ },
+ "trajectoire_prevision_fin_de_mois": [
+  {
+   "date_prevision": "2026-11-01",
+   "cible": 76706.0,
+   "bas_80": 58618.0,
+   "haut_80": 96736.0
+  },
+  {
+   "date_prevision": "2026-11-02",
+   "cible": 77937.0,
+   "bas_80": 61496.0,
+   "haut_80": 92590.0
+  },
+  {
+   "date_prevision": "2026-11-03",
+   "cible": 76364.0,
+   "bas_80": 59375.0,
+   "haut_80": 94019.0
+  },
+  {
+   "date_prevision": "2026-11-04",
+   "cible": 77509.0,
+   "bas_80": 67625.0,
+   "haut_80": 92076.0
+  },
+  {
+   "date_prevision": "2026-11-05",
+   "cible": 79884.0,
+   "bas_80": 71441.0,
+   "haut_80": 93276.0
+  },
+  {
+   "date_prevision": "2026-11-06",
+   "cible": 75410.0,
+   "bas_80": 71322.0,
+   "haut_80": 90372.0
+  },
+  {
+   "date_prevision": "2026-11-07",
+   "cible": 74377.0,
+   "bas_80": 71826.0,
+   "haut_80": 91906.0
+  },
+  {
+   "date_prevision": "2026-11-08",
+   "cible": 74869.0,
+   "bas_80": 70274.0,
+   "haut_80": 89254.0
+  },
+  {
+   "date_prevision": "2026-11-09",
+   "cible": 74249.0,
+   "bas_80": 68771.0,
+   "haut_80": 89749.0
+  },
+  {
+   "date_prevision": "2026-11-10",
+   "cible": 75259.0,
+   "bas_80": 69630.0,
+   "haut_80": 84727.0
+  },
+  {
+   "date_prevision": "2026-11-11",
+   "cible": 73483.0,
+   "bas_80": 67577.0,
+   "haut_80": 84269.0
+  },
+  {
+   "date_prevision": "2026-11-12",
+   "cible": 73528.0,
+   "bas_80": 68917.0,
+   "haut_80": 83237.0
+  },
+  {
+   "date_prevision": "2026-11-13",
+   "cible": 71094.0,
+   "bas_80": 65507.0,
+   "haut_80": 80371.0
+  },
+  {
+   "date_prevision": "2026-11-14",
+   "cible": 67724.0,
+   "bas_80": 63738.0,
+   "haut_80": 77791.0
+  },
+  {
+   "date_prevision": "2026-11-15",
+   "cible": 63717.0,
+   "bas_80": 61245.0,
+   "haut_80": 73432.0
+  },
+  {
+   "date_prevision": "2026-11-16",
+   "cible": 64784.0,
+   "bas_80": 64073.0,
+   "haut_80": 75513.0
+  },
+  {
+   "date_prevision": "2026-11-17",
+   "cible": 64349.0,
+   "bas_80": 63898.0,
+   "haut_80": 73854.0
+  },
+  {
+   "date_prevision": "2026-11-18",
+   "cible": 64412.0,
+   "bas_80": 62647.0,
+   "haut_80": 73290.0
+  },
+  {
+   "date_prevision": "2026-11-19",
+   "cible": 62806.0,
+   "bas_80": 60077.0,
+   "haut_80": 69630.0
+  },
+  {
+   "date_prevision": "2026-11-20",
+   "cible": 61613.0,
+   "bas_80": 60375.0,
+   "haut_80": 69124.0
+  },
+  {
+   "date_prevision": "2026-11-21",
+   "cible": 58675.0,
+   "bas_80": 56259.0,
+   "haut_80": 64741.0
+  },
+  {
+   "date_prevision": "2026-11-22",
+   "cible": 59757.0,
+   "bas_80": 56420.0,
+   "haut_80": 67797.0
+  },
+  {
+   "date_prevision": "2026-11-23",
+   "cible": 60980.0,
+   "bas_80": 57918.0,
+   "haut_80": 68922.0
+  },
+  {
+   "date_prevision": "2026-11-24",
+   "cible": 61235.0,
+   "bas_80": 58440.0,
+   "haut_80": 66016.0
+  },
+  {
+   "date_prevision": "2026-11-25",
+   "cible": 59787.0,
+   "bas_80": 56917.0,
+   "haut_80": 65430.0
+  },
+  {
+   "date_prevision": "2026-11-26",
+   "cible": 60397.0,
+   "bas_80": 57784.0,
+   "haut_80": 65686.0
+  },
+  {
+   "date_prevision": "2026-11-27",
+   "cible": 60470.0,
+   "bas_80": 58470.0,
+   "haut_80": 64697.0
+  },
+  {
+   "date_prevision": "2026-11-28",
+   "cible": 59884.0,
+   "bas_80": 57823.0,
+   "haut_80": 63467.0
+  },
+  {
+   "date_prevision": "2026-11-29",
+   "cible": 59316.0,
+   "bas_80": 57830.0,
+   "haut_80": 61717.0
+  },
+  {
+   "date_prevision": "2026-11-30",
+   "cible": 59953.0,
+   "bas_80": 58936.0,
+   "haut_80": 61827.0
+  }
+ ],
+ "detail_journalier": [
+  {
+   "date": "2026-11-01",
+   "cible": 77423.0,
+   "bas_80": 74370.0,
+   "haut_80": 79861.0,
+   "reel": 78239.0,
+   "erreur_pct": -1.04,
+   "confiance": 51.1
+  },
+  {
+   "date": "2026-11-02",
+   "cible": 78232.0,
+   "bas_80": 75587.0,
+   "haut_80": 80143.0,
+   "reel": 76676.0,
+   "erreur_pct": 2.03,
+   "confiance": 51.0
+  },
+  {
+   "date": "2026-11-03",
+   "cible": 76664.0,
+   "bas_80": 73906.0,
+   "haut_80": 78936.0,
+   "reel": 77332.0,
+   "erreur_pct": -0.86,
+   "confiance": 51.0
+  },
+  {
+   "date": "2026-11-04",
+   "cible": 77346.0,
+   "bas_80": 75556.0,
+   "haut_80": 79339.0,
+   "reel": 80441.0,
+   "erreur_pct": -3.85,
+   "confiance": 49.0
+  },
+  {
+   "date": "2026-11-05",
+   "cible": 80421.0,
+   "bas_80": 78789.0,
+   "haut_80": 82308.0,
+   "reel": 75980.0,
+   "erreur_pct": 5.85,
+   "confiance": 50.9
+  },
+  {
+   "date": "2026-11-06",
+   "cible": 75953.0,
+   "bas_80": 74841.0,
+   "haut_80": 78098.0,
+   "reel": 75742.0,
+   "erreur_pct": 0.28,
+   "confiance": 48.8
+  },
+  {
+   "date": "2026-11-07",
+   "cible": 75683.0,
+   "bas_80": 74997.0,
+   "haut_80": 78115.0,
+   "reel": 75754.0,
+   "erreur_pct": -0.09,
+   "confiance": 50.8
+  },
+  {
+   "date": "2026-11-08",
+   "cible": 75710.0,
+   "bas_80": 74445.0,
+   "haut_80": 77877.0,
+   "reel": 74738.0,
+   "erreur_pct": 1.3,
+   "confiance": 50.9
+  },
+  {
+   "date": "2026-11-09",
+   "cible": 74718.0,
+   "bas_80": 73292.0,
+   "haut_80": 77081.0,
+   "reel": 75253.0,
+   "erreur_pct": -0.71,
+   "confiance": 50.8
+  },
+  {
+   "date": "2026-11-10",
+   "cible": 75245.0,
+   "bas_80": 74056.0,
+   "haut_80": 76817.0,
+   "reel": 73700.0,
+   "erreur_pct": 2.1,
+   "confiance": 50.7
+  },
+  {
+   "date": "2026-11-11",
+   "cible": 73693.0,
+   "bas_80": 72256.0,
+   "haut_80": 75441.0,
+   "reel": 73928.0,
+   "erreur_pct": -0.32,
+   "confiance": 50.7
+  },
+  {
+   "date": "2026-11-12",
+   "cible": 73907.0,
+   "bas_80": 72753.0,
+   "haut_80": 75615.0,
+   "reel": 71371.0,
+   "erreur_pct": 3.55,
+   "confiance": 50.8
+  },
+  {
+   "date": "2026-11-13",
+   "cible": 71353.0,
+   "bas_80": 69962.0,
+   "haut_80": 73133.0,
+   "reel": 68236.0,
+   "erreur_pct": 4.57,
+   "confiance": 50.8
+  },
+  {
+   "date": "2026-11-14",
+   "cible": 68207.0,
+   "bas_80": 66865.0,
+   "haut_80": 70280.0,
+   "reel": 64115.0,
+   "erreur_pct": 6.38,
+   "confiance": 50.8
+  },
+  {
+   "date": "2026-11-15",
+   "cible": 64092.0,
+   "bas_80": 62826.0,
+   "haut_80": 66097.0,
+   "reel": 65315.0,
+   "erreur_pct": -1.87,
+   "confiance": 48.7
+  },
+  {
+   "date": "2026-11-16",
+   "cible": 65278.0,
+   "bas_80": 64403.0,
+   "haut_80": 67409.0,
+   "reel": 64811.0,
+   "erreur_pct": 0.72,
+   "confiance": 48.7
+  },
+  {
+   "date": "2026-11-17",
+   "cible": 64775.0,
+   "bas_80": 63895.0,
+   "haut_80": 66903.0,
+   "reel": 64877.0,
+   "erreur_pct": -0.16,
+   "confiance": 48.7
+  },
+  {
+   "date": "2026-11-18",
+   "cible": 64840.0,
+   "bas_80": 63996.0,
+   "haut_80": 66865.0,
+   "reel": 62985.0,
+   "erreur_pct": 2.95,
+   "confiance": 50.7
+  },
+  {
+   "date": "2026-11-19",
+   "cible": 62961.0,
+   "bas_80": 61689.0,
+   "haut_80": 64866.0,
+   "reel": 61914.0,
+   "erreur_pct": 1.69,
+   "confiance": 50.3
+  },
+  {
+   "date": "2026-11-20",
+   "cible": 61876.0,
+   "bas_80": 61054.0,
+   "haut_80": 63935.0,
+   "reel": 58806.0,
+   "erreur_pct": 5.22,
+   "confiance": 46.9
+  },
+  {
+   "date": "2026-11-21",
+   "cible": 58789.0,
+   "bas_80": 57768.0,
+   "haut_80": 60536.0,
+   "reel": 60089.0,
+   "erreur_pct": -2.16,
+   "confiance": 48.2
+  },
+  {
+   "date": "2026-11-22",
+   "cible": 60044.0,
+   "bas_80": 58853.0,
+   "haut_80": 62387.0,
+   "reel": 61170.0,
+   "erreur_pct": -1.84,
+   "confiance": 48.7
+  },
+  {
+   "date": "2026-11-23",
+   "cible": 61146.0,
+   "bas_80": 60029.0,
+   "haut_80": 63647.0,
+   "reel": 61214.0,
+   "erreur_pct": -0.11,
+   "confiance": 47.0
+  },
+  {
+   "date": "2026-11-24",
+   "cible": 61217.0,
+   "bas_80": 60110.0,
+   "haut_80": 62877.0,
+   "reel": 59741.0,
+   "erreur_pct": 2.47,
+   "confiance": 51.2
+  },
+  {
+   "date": "2026-11-25",
+   "cible": 59749.0,
+   "bas_80": 58590.0,
+   "haut_80": 61791.0,
+   "reel": 60369.0,
+   "erreur_pct": -1.03,
+   "confiance": 49.0
+  },
+  {
+   "date": "2026-11-26",
+   "cible": 60374.0,
+   "bas_80": 59272.0,
+   "haut_80": 62470.0,
+   "reel": 60499.0,
+   "erreur_pct": -0.21,
+   "confiance": 49.1
+  },
+  {
+   "date": "2026-11-27",
+   "cible": 60493.0,
+   "bas_80": 59576.0,
+   "haut_80": 62380.0,
+   "reel": 59864.0,
+   "erreur_pct": 1.05,
+   "confiance": 46.7
+  },
+  {
+   "date": "2026-11-28",
+   "cible": 59868.0,
+   "bas_80": 58778.0,
+   "haut_80": 61723.0,
+   "reel": 59323.0,
+   "erreur_pct": 0.92,
+   "confiance": 46.7
+  },
+  {
+   "date": "2026-11-29",
+   "cible": 59318.0,
+   "bas_80": 58264.0,
+   "haut_80": 61006.0,
+   "reel": 59954.0,
+   "erreur_pct": -1.06,
+   "confiance": 49.1
+  },
+  {
+   "date": "2026-11-30",
+   "cible": 59953.0,
+   "bas_80": 58936.0,
+   "haut_80": 61827.0,
+   "reel": 59538.0,
+   "erreur_pct": 0.7,
+   "confiance": 50.6
+  }
+ ],
+ "lecture": [
+  "Horizon jour : erreur moyenne 1.9 % contre 1.91 % pour la prévision naïve (modèle meilleur), direction juste 56.7 % du temps, 70.0 % des prix réels dans l'intervalle 80 %.",
+  "Horizon semaine : erreur moyenne 4.02 % contre 4.13 % pour la prévision naïve (modèle meilleur), direction juste 71.4 % du temps, 71.4 % des prix réels dans l'intervalle 80 %.",
+  "Horizon mois : erreur moyenne 13.8 % contre 14.31 % pour la prévision naïve (modèle meilleur), direction juste 73.3 % du temps, 40.0 % des prix réels dans l'intervalle 80 %."
+ ]
+}
