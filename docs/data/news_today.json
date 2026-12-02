@@ -1,15 +1,12 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "resume": [
-  "Les ETF Bitcoin ont clôturé novembre sur un mois record de sorties de capitaux (6,2 milliards de dollars de retraits), pesant lourdement sur la dynamique du marché.",
-  "Malgré cette pression vendeuse et des craintes géopolitiques (tensions au Moyen-Orient), le Bitcoin tente de rebondir autour de la zone des 61 000 dollars.",
-  "Des acteurs institutionnels et des entreprises (comme Trump Media empruntant sur ses réserves de BTC) adoptent des stratégies contrastées entre accumulation, emprunts et craintes de ventes potentielles.",
-  "Sur le plan réglementaire et géographique, la Russie ouvre officiellement du trading régulé et des services bancaires liés au Bitcoin, tandis que d'autres juridictions affichent des positions mitigées."
+  "Novembre a enregistré la pire performance mensuelle de Bitcoin depuis 2022, marquée par une baisse d'environ 23 à 25 % et des sorties records de 6,2 milliards de dollars sur les ETF.",
+  "L'inquiétude initiale liée à une percée cryptographique d'Anthropic s'est estompée après que les chercheurs ont indiqué que Bitcoin et Ethereum étaient en sécurité, permettant au BTC de repasser au-dessus de 60 000 $.",
+  "Malgré des pressions baissières persistantes (sorties d'ETF, rachats d'entreprises comme Strategy malgré sa sortie des indices MSCI, et ventes de baleines), des rachats et des propositions de signatures quantiques rassurent partiellement le marché.",
+  "Les données de marché montrent une accumulation de positions à terme et un risque de squeeze, tandis que l'intérêt pour des investissements via des comptes de retraite ou des emprunts adossés au Bitcoin continue d'animer l'actualité institutionnelle."
  ],
- "ton_global": -0.2,
- "evenements_a_surveiller": [
-  "Listing du Grayscale Bitcoin ETF sur la bourse d'Abidjan prévu le 9 décembre 2026",
-  "Adoption potentielle de règles fiscales cryptos par les législateurs russes d'ici le Nouvel An"
- ],
+ "ton_global": -0.15,
+ "evenements_a_surveiller": [],
  "modele": "gemini-3.5-flash-lite"
 }
