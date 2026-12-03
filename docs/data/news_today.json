@@ -1,12 +1,14 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "resume": [
-  "Novembre a enregistré la pire performance mensuelle de Bitcoin depuis 2022, marquée par une baisse d'environ 23 à 25 % et des sorties records de 6,2 milliards de dollars sur les ETF.",
-  "L'inquiétude initiale liée à une percée cryptographique d'Anthropic s'est estompée après que les chercheurs ont indiqué que Bitcoin et Ethereum étaient en sécurité, permettant au BTC de repasser au-dessus de 60 000 $.",
-  "Malgré des pressions baissières persistantes (sorties d'ETF, rachats d'entreprises comme Strategy malgré sa sortie des indices MSCI, et ventes de baleines), des rachats et des propositions de signatures quantiques rassurent partiellement le marché.",
-  "Les données de marché montrent une accumulation de positions à terme et un risque de squeeze, tandis que l'intérêt pour des investissements via des comptes de retraite ou des emprunts adossés au Bitcoin continue d'animer l'actualité institutionnelle."
+  "Le Bitcoin glisse sous les 60 000 $ dans un contexte de tensions macroéconomiques, de craintes de hausses de taux de la Fed et de rendements du Trésor américain à 10 ans dépassant les 5 %.",
+  "Les ETF Bitcoin spot enregistrent des sorties de capitaux continues (notamment une série de 10 jours de retraits), tandis que les baleines réduisent légèrement leurs avoirs.",
+  "Malgré la pression à court terme, certaines données montrent des aspects contrastés, comme des afflux importants dans les adresses d'accumulation et une hausse de l'activité des volumes spot en novembre.",
+  "Les prévisions institutionnelles (comme celles de CoinShares) estiment que le Bitcoin pourrait rester confiné dans une fourchette de 60 000 $ à 90 000 $ jusqu'à ce que l'inflation s'apaise."
  ],
- "ton_global": -0.15,
- "evenements_a_surveiller": [],
+ "ton_global": -0.4,
+ "evenements_a_surveiller": [
+  "Thursday: South Korea starts tracking Bitcoin sent to personal wallets."
+ ],
  "modele": "gemini-3.5-flash-lite"
 }
