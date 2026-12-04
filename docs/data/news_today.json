@@ -1,14 +1,14 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "resume": [
-  "Le Bitcoin glisse sous les 60 000 $ dans un contexte de tensions macroéconomiques, de craintes de hausses de taux de la Fed et de rendements du Trésor américain à 10 ans dépassant les 5 %.",
-  "Les ETF Bitcoin spot enregistrent des sorties de capitaux continues (notamment une série de 10 jours de retraits), tandis que les baleines réduisent légèrement leurs avoirs.",
-  "Malgré la pression à court terme, certaines données montrent des aspects contrastés, comme des afflux importants dans les adresses d'accumulation et une hausse de l'activité des volumes spot en novembre.",
-  "Les prévisions institutionnelles (comme celles de CoinShares) estiment que le Bitcoin pourrait rester confiné dans une fourchette de 60 000 $ à 90 000 $ jusqu'à ce que l'inflation s'apaise."
+  "Chute brutale du cours du Bitcoin et des actions liées aux cryptomonnaies suite aux alertes de la NSA et des géants de l'IA concernant les menaces sur le chiffrement et la sécurité post-quantique.",
+  "Mobilisation des développeurs Bitcoin et des dirigeants d'entreprises (comme Coinbase) pour accélérer les protections post-quantiques et rassurer le marché.",
+  "Mouvement de panique entraînant le réveil de pièces dormantes de l'ère Satoshi et une pression baissière sur les entreprises fortement exposées comme Strategy (MSTR)."
  ],
- "ton_global": -0.4,
+ "ton_global": -0.7,
  "evenements_a_surveiller": [
-  "Thursday: South Korea starts tracking Bitcoin sent to personal wallets."
+  "Fin janvier 2027 : Propositions attendues des développeurs Bitcoin Core pour le correctif quantique",
+  "Septembre 2027 : Test financier critique pour la stratégie de trésorerie de Strategy (MSTR)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
