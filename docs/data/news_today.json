@@ -1,14 +1,12 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "resume": [
-  "Chute brutale du cours du Bitcoin et des actions liées aux cryptomonnaies suite aux alertes de la NSA et des géants de l'IA concernant les menaces sur le chiffrement et la sécurité post-quantique.",
-  "Mobilisation des développeurs Bitcoin et des dirigeants d'entreprises (comme Coinbase) pour accélérer les protections post-quantiques et rassurer le marché.",
-  "Mouvement de panique entraînant le réveil de pièces dormantes de l'ère Satoshi et une pression baissière sur les entreprises fortement exposées comme Strategy (MSTR)."
+  "Une chute massive du prix du Bitcoin a entraîné la liquidation de plusieurs milliards de dollars de positions à effet de levier et poussé le cours sous les seuils de 42 000 à 50 000 dollars.",
+  "Des craintes liées à la sécurité post-quantique et à l'intelligence artificielle (alimentées par des avertissements et des rapports) ont pesé lourdement sur le marché et poussé certains analystes à réviser leurs prévisions à long terme.",
+  "Plusieurs entités institutionnelles et entreprises exposées, telles que Trump Media et Strategy, ont subi de fortes pressions financières et des appels de marge (margin calls) suite à la baisse du BTC.",
+  "Des entrées massives de Bitcoin sur les exchanges ont été enregistrées, tandis que des acteurs comme ARK Invest ont profité de la baisse pour accumuler des ETF et des actions crypto."
  ],
  "ton_global": -0.7,
- "evenements_a_surveiller": [
-  "Fin janvier 2027 : Propositions attendues des développeurs Bitcoin Core pour le correctif quantique",
-  "Septembre 2027 : Test financier critique pour la stratégie de trésorerie de Strategy (MSTR)"
- ],
+ "evenements_a_surveiller": [],
  "modele": "gemini-3.5-flash-lite"
 }
