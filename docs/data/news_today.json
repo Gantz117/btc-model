@@ -1,12 +1,14 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "resume": [
-  "Une chute massive du prix du Bitcoin a entraîné la liquidation de plusieurs milliards de dollars de positions à effet de levier et poussé le cours sous les seuils de 42 000 à 50 000 dollars.",
-  "Des craintes liées à la sécurité post-quantique et à l'intelligence artificielle (alimentées par des avertissements et des rapports) ont pesé lourdement sur le marché et poussé certains analystes à réviser leurs prévisions à long terme.",
-  "Plusieurs entités institutionnelles et entreprises exposées, telles que Trump Media et Strategy, ont subi de fortes pressions financières et des appels de marge (margin calls) suite à la baisse du BTC.",
-  "Des entrées massives de Bitcoin sur les exchanges ont été enregistrées, tandis que des acteurs comme ARK Invest ont profité de la baisse pour accumuler des ETF et des actions crypto."
+  "Chute marquée du prix du Bitcoin sous les seuils de 50 000 $ et 44 000 $, alimentée par des craintes liées à la sécurité de l'chiffrement (IA et menaces quantiques).",
+  "Vague massive de liquidations de positions et de pertes enregistrées (notamment des milliards de dollars de pertes réalisées et des appels de marge pour des entreprises et détenteurs institutionnels comme Trump Media et Strategy).",
+  "Mouvement de portefeuilles de mineurs et de pièces très anciennes de l'ère Satoshi exerçant une pression baissière additionnelle, tandis que le hashprice des mineurs chute sous les 20 $.",
+  "Réaction des développeurs Bitcoin Core qui ont promis des propositions de correctifs/sécurité quantique d'ici la fin janvier pour rassurer le marché."
  ],
  "ton_global": -0.7,
- "evenements_a_surveiller": [],
+ "evenements_a_surveiller": [
+  "Fin janvier : publication des propositions de sécurité quantique par les développeurs Bitcoin Core"
+ ],
  "modele": "gemini-3.5-flash-lite"
 }
