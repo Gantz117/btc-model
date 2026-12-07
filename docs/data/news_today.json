@@ -1,14 +1,14 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "resume": [
-  "Chute marquée du prix du Bitcoin sous les seuils de 50 000 $ et 44 000 $, alimentée par des craintes liées à la sécurité de l'chiffrement (IA et menaces quantiques).",
-  "Vague massive de liquidations de positions et de pertes enregistrées (notamment des milliards de dollars de pertes réalisées et des appels de marge pour des entreprises et détenteurs institutionnels comme Trump Media et Strategy).",
-  "Mouvement de portefeuilles de mineurs et de pièces très anciennes de l'ère Satoshi exerçant une pression baissière additionnelle, tandis que le hashprice des mineurs chute sous les 20 $.",
-  "Réaction des développeurs Bitcoin Core qui ont promis des propositions de correctifs/sécurité quantique d'ici la fin janvier pour rassurer le marché."
+  "Le marché du Bitcoin traverse une phase de forte volatilité marquée par une capitulation historique et des sorties massives sur les ETF Spot.",
+  "Les craintes liées à la sécurité cryptographique face aux avancées de l'IA ont pesé sur le sentiment, bien que des experts nuancent l'urgence de la menace.",
+  "Le rebond actuel des prix est soutenu par des spéculations sur les décisions de la Fed et des appels à des baisses de taux, malgré une incertitude macroéconomique persistante.",
+  "La pression vendeuse reste présente avec des liquidations forcées et des ventes de trésoreries d'entreprises, tandis que le marché surveille de près les mouvements de portefeuilles dormants."
  ],
- "ton_global": -0.7,
+ "ton_global": -0.2,
  "evenements_a_surveiller": [
-  "Fin janvier : publication des propositions de sécurité quantique par les développeurs Bitcoin Core"
+  "Réunion du FOMC prévue les 8 et 9 décembre 2026"
  ],
- "modele": "gemini-3.5-flash-lite"
+ "modele": "gemini-3.1-flash-lite"
 }
