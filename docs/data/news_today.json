@@ -1,14 +1,14 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "resume": [
-  "Le marché du Bitcoin traverse une phase de forte volatilité marquée par une capitulation historique et des sorties massives sur les ETF Spot.",
-  "Les craintes liées à la sécurité cryptographique face aux avancées de l'IA ont pesé sur le sentiment, bien que des experts nuancent l'urgence de la menace.",
-  "Le rebond actuel des prix est soutenu par des spéculations sur les décisions de la Fed et des appels à des baisses de taux, malgré une incertitude macroéconomique persistante.",
-  "La pression vendeuse reste présente avec des liquidations forcées et des ventes de trésoreries d'entreprises, tandis que le marché surveille de près les mouvements de portefeuilles dormants."
+  "Le marché du Bitcoin subit une forte pression baissière liée à des craintes de sécurité post-quantique et à des menaces sur la cryptographie soulignées par des rapports récents.",
+  "Des mouvements massifs de baleines et de mineurs (comme le déplacement de milliards de dollars par Binance ou des ventes de trésoreries) ont accentué la panique et poussé les prix sous les 50 000 $ avant une timide reprise.",
+  "Malgré la baisse, des géants financiers et institutionnels (BlackRock, Fidelity, Coinbase) se mobilisent pour soutenir un plan de défense quantique et stabiliser la sécurité du réseau.",
+  "Les entrées de capitaux sur les ETF (notamment Fidelity) et des rachats opportunistes soutiennent une tentative de rebond du cours, bien que l'incertitude macroéconomique et les décisions de la Fed restent surveillées."
  ],
  "ton_global": -0.2,
  "evenements_a_surveiller": [
-  "Réunion du FOMC prévue les 8 et 9 décembre 2026"
+  "Décision de la Fed / FOMC"
  ],
- "modele": "gemini-3.1-flash-lite"
+ "modele": "gemini-3.5-flash-lite"
 }
