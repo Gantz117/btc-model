@@ -1,14 +1,14 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "resume": [
-  "Le marché du Bitcoin subit une forte pression baissière liée à des craintes de sécurité post-quantique et à des menaces sur la cryptographie soulignées par des rapports récents.",
-  "Des mouvements massifs de baleines et de mineurs (comme le déplacement de milliards de dollars par Binance ou des ventes de trésoreries) ont accentué la panique et poussé les prix sous les 50 000 $ avant une timide reprise.",
-  "Malgré la baisse, des géants financiers et institutionnels (BlackRock, Fidelity, Coinbase) se mobilisent pour soutenir un plan de défense quantique et stabiliser la sécurité du réseau.",
-  "Les entrées de capitaux sur les ETF (notamment Fidelity) et des rachats opportunistes soutiennent une tentative de rebond du cours, bien que l'incertitude macroéconomique et les décisions de la Fed restent surveillées."
+  "Rebond du Bitcoin vers les 50 000 $ et retour des flux positifs sur les ETF Bitcoin Spot après plusieurs semaines de sorties.",
+  "Cession par GameStop de sa trésorerie en Bitcoin (environ 3 858 BTC vendus) avant la récente chute des prix.",
+  "Attente de la décision de la Réserve fédérale (Fed) sur les taux d'intérêt, créant une forte volatilité et incertitude macroéconomique.",
+  "Débat persistant autour de la menace quantique sur le Bitcoin, modéré par des analyses rassurantes sur la faisabilité technique et la préparation du réseau."
  ],
- "ton_global": -0.2,
+ "ton_global": 0.1,
  "evenements_a_surveiller": [
-  "Décision de la Fed / FOMC"
+  "Décision de la Fed sur les taux d'intérêt"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
