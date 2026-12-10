@@ -1,25 +1,25 @@
 {
- "genere_le": "2026-12-09T15:22:19.889335+00:00",
+ "genere_le": "2026-12-10T00:18:48.981130+00:00",
  "regime": {
-  "score": -0.875,
+  "score": -0.884,
   "regime": "accumulation profonde",
   "depuis": "2026-11-21",
-  "jours_dans_regime": 18,
+  "jours_dans_regime": 19,
   "lecture": "Score -0.88 : accumulation profonde. Les indicateurs de valorisation long terme sont tous dans le bas de leur historique récent. Par le passé, ces zones ont précédé les meilleurs rendements à 6–12 mois, mais elles peuvent durer des mois et le prix peut encore baisser. Rappel : trois cycles observés seulement, et les régimes extrêmes ne reviennent que quelques fois par décennie."
  },
- "date_derniere_cloture": "2026-12-08",
- "prix_cloture_veille": 47285.0,
- "prix_spot": 50635.7,
- "volatilite_jour_pct": 4.85,
+ "date_derniere_cloture": "2026-12-09",
+ "prix_cloture_veille": 50430.0,
+ "prix_spot": 50207.6,
+ "volatilite_jour_pct": 4.96,
  "qualite_donnees": 1.0,
  "sources": {
   "coinmetrics": {
    "ok": true,
-   "last": "2026-12-08"
+   "last": "2026-12-09"
   },
   "kraken": {
    "ok": true,
-   "spot": 50635.7
+   "spot": 50207.6
   },
   "bgeo:whales_10k": {
    "ok": true,
@@ -35,7 +35,7 @@
   },
   "bgeo:sopr": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-03"
   },
   "bgeo:lth_netpos": {
    "ok": true,
@@ -43,7 +43,7 @@
   },
   "bgeo:funding_rate": {
    "ok": true,
-   "last": "2026-12-01"
+   "last": "2026-12-02"
   },
   "bgeo:etf_flow": {
    "ok": true,
@@ -51,27 +51,29 @@
   },
   "bgeo:sth_cost_basis": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-02",
+   "cache": true
   },
   "bgeo:true_market_mean": {
    "ok": true,
-   "last": "2026-12-02"
+   "last": "2026-12-02",
+   "cache": true
   },
   "fear_greed": {
    "ok": true,
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "value": 5.0
   },
   "news": {
    "ok": true,
    "feeds_ok": 4,
    "feeds": 5,
-   "items": 163
+   "items": 165
   },
   "gemini": {
    "modele": "gemini-3.5-flash-lite",
    "ok": true,
-   "n_notes": 79
+   "n_notes": 71
   },
   "glassnode_pulse": {
    "erreurs": [
@@ -86,13 +88,13 @@
  },
  "predictions": {
   "jour": {
-   "date_cible": "2026-12-09",
+   "date_cible": "2026-12-10",
    "horizon_jours": 1,
-   "prix_reference": 47285.0,
-   "cible": 47323.0,
-   "bas_80": 45731.0,
-   "haut_80": 48950.0,
-   "variation_pct": 0.08,
+   "prix_reference": 50430.0,
+   "cible": 50477.0,
+   "bas_80": 47923.0,
+   "haut_80": 51898.0,
+   "variation_pct": 0.09,
    "confiance": 51.4,
    "confiance_label": "faible",
    "direction": "hausse",
@@ -102,28 +104,28 @@
     "sentiment": "haussier"
    },
    "signaux_z": {
-    "technique": 0.169,
-    "onchain": 0.074,
-    "sentiment": 0.386
+    "technique": 0.14,
+    "onchain": 0.159,
+    "sentiment": 0.388
    },
    "composantes_confiance": {
-    "force_signal": 0.239,
+    "force_signal": 0.233,
     "accord_sous_modeles": 1.0,
-    "calme_marche": 0.01,
+    "calme_marche": 0.005,
     "log_h": 0.0,
-    "proba_hausse_brute": 0.62
+    "proba_hausse_brute": 0.617
    },
    "cible_affichee": false
   },
   "semaine": {
    "date_cible": "2026-12-13",
-   "horizon_jours": 5,
-   "prix_reference": 47285.0,
-   "cible": 47499.0,
-   "bas_80": 43664.0,
-   "haut_80": 51617.0,
-   "variation_pct": 0.45,
-   "confiance": 54.1,
+   "horizon_jours": 4,
+   "prix_reference": 50430.0,
+   "cible": 50663.0,
+   "bas_80": 45195.0,
+   "haut_80": 53855.0,
+   "variation_pct": 0.46,
+   "confiance": 53.7,
    "confiance_label": "moyenne",
    "direction": "hausse",
    "signaux": {
@@ -132,27 +134,27 @@
     "sentiment": "haussier"
    },
    "signaux_z": {
-    "technique": 0.169,
-    "onchain": 0.099,
-    "sentiment": 0.391
+    "technique": 0.14,
+    "onchain": 0.169,
+    "sentiment": 0.393
    },
    "composantes_confiance": {
-    "force_signal": 0.239,
+    "force_signal": 0.233,
     "accord_sous_modeles": 1.0,
-    "calme_marche": 0.01,
-    "log_h": 1.609,
-    "proba_hausse_brute": 0.62
+    "calme_marche": 0.005,
+    "log_h": 1.386,
+    "proba_hausse_brute": 0.617
    },
    "cible_affichee": true
   },
   "mois": {
    "date_cible": "2026-12-31",
-   "horizon_jours": 23,
-   "prix_reference": 47285.0,
-   "cible": 48269.0,
-   "bas_80": 42505.0,
-   "haut_80": 57808.0,
-   "variation_pct": 2.08,
+   "horizon_jours": 22,
+   "prix_reference": 50430.0,
+   "cible": 51782.0,
+   "bas_80": 41671.0,
+   "haut_80": 60353.0,
+   "variation_pct": 2.68,
    "confiance": 57.2,
    "confiance_label": "moyenne",
    "direction": "hausse",
@@ -162,16 +164,16 @@
     "sentiment": "haussier"
    },
    "signaux_z": {
-    "technique": 0.185,
-    "onchain": 0.162,
-    "sentiment": 0.467
+    "technique": 0.198,
+    "onchain": 0.254,
+    "sentiment": 0.442
    },
    "composantes_confiance": {
-    "force_signal": 0.367,
+    "force_signal": 0.389,
     "accord_sous_modeles": 1.0,
-    "calme_marche": 0.01,
-    "log_h": 3.135,
-    "proba_hausse_brute": 0.683
+    "calme_marche": 0.005,
+    "log_h": 3.091,
+    "proba_hausse_brute": 0.694
    },
    "cible_affichee": true
   }
@@ -184,43 +186,43 @@
  "granger": [
   {
    "variable": "etf_flow_30d",
-   "p_value": 0.021,
-   "p_brute": 0.0042,
+   "p_value": 0.0458,
+   "p_brute": 0.0092,
    "lag": 1,
-   "corr_7j": 0.219,
+   "corr_7j": 0.224,
    "significatif": true,
    "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,
-   "p_holm": 0.399
+   "p_holm": 0.8702
   },
   {
    "variable": "exch_inflow_z",
-   "p_value": 0.0685,
-   "p_brute": 0.0137,
+   "p_value": 0.0525,
+   "p_brute": 0.0105,
    "lag": 5,
    "corr_7j": 0.051,
    "significatif": false,
-   "p_prix_vers_variable": 0.016,
+   "p_prix_vers_variable": 0.0214,
    "suit_le_prix": true,
-   "p_holm": 1.0
+   "p_holm": 0.945
   },
   {
    "variable": "whales_10k_30d",
-   "p_value": 0.119,
-   "p_brute": 0.0238,
+   "p_value": 0.1439,
+   "p_brute": 0.0288,
    "lag": 3,
-   "corr_7j": -0.037,
+   "corr_7j": -0.043,
    "significatif": false,
-   "p_prix_vers_variable": 0.0016,
+   "p_prix_vers_variable": 0.0014,
    "suit_le_prix": true,
    "p_holm": 1.0
   },
   {
    "variable": "etf_flow_7d",
-   "p_value": 0.1579,
-   "p_brute": 0.0316,
+   "p_value": 0.1978,
+   "p_brute": 0.0396,
    "lag": 7,
-   "corr_7j": 0.189,
+   "corr_7j": 0.193,
    "significatif": false,
    "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,
@@ -228,10 +230,10 @@
   },
   {
    "variable": "hashrate_30d",
-   "p_value": 0.2443,
-   "p_brute": 0.0489,
+   "p_value": 0.2774,
+   "p_brute": 0.0555,
    "lag": 1,
-   "corr_7j": 0.133,
+   "corr_7j": 0.136,
    "significatif": false,
    "p_prix_vers_variable": 1.0,
    "suit_le_prix": false,
@@ -239,21 +241,21 @@
   },
   {
    "variable": "sharks_100_1k_30d",
-   "p_value": 0.3115,
-   "p_brute": 0.0623,
+   "p_value": 0.3957,
+   "p_brute": 0.0791,
    "lag": 7,
-   "corr_7j": 0.009,
+   "corr_7j": 0.012,
    "significatif": false,
-   "p_prix_vers_variable": 0.0996,
+   "p_prix_vers_variable": 0.1019,
    "suit_le_prix": false,
    "p_holm": 1.0
   },
   {
    "variable": "mvrv_30d",
-   "p_value": 0.3485,
-   "p_brute": 0.0697,
+   "p_value": 0.5942,
+   "p_brute": 0.1188,
    "lag": 1,
-   "corr_7j": 0.163,
+   "corr_7j": 0.167,
    "significatif": false,
    "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,
@@ -261,65 +263,76 @@
   },
   {
    "variable": "whales_1k_10k_7d",
-   "p_value": 0.5415,
-   "p_brute": 0.1083,
-   "lag": 5,
-   "corr_7j": -0.093,
-   "significatif": false,
-   "p_prix_vers_variable": 0.0121,
-   "suit_le_prix": true,
-   "p_holm": 1.0
-  },
-  {
-   "variable": "exch_netflow_30d",
-   "p_value": 0.5805,
-   "p_brute": 0.1161,
+   "p_value": 0.5992,
+   "p_brute": 0.1198,
    "lag": 7,
-   "corr_7j": 0.08,
+   "corr_7j": -0.094,
    "significatif": false,
-   "p_prix_vers_variable": 0.0,
+   "p_prix_vers_variable": 0.0124,
    "suit_le_prix": true,
    "p_holm": 1.0
   },
   {
    "variable": "exch_reserve_30d",
-   "p_value": 0.6259,
-   "p_brute": 0.1252,
+   "p_value": 0.6311,
+   "p_brute": 0.1262,
    "lag": 7,
-   "corr_7j": -0.025,
+   "corr_7j": -0.029,
    "significatif": false,
-   "p_prix_vers_variable": 0.0231,
+   "p_prix_vers_variable": 0.0215,
    "suit_le_prix": true,
    "p_holm": 1.0
   },
   {
    "variable": "etf_flow_z",
-   "p_value": 0.6288,
-   "p_brute": 0.1258,
+   "p_value": 0.6719,
+   "p_brute": 0.1344,
    "lag": 7,
-   "corr_7j": 0.164,
+   "corr_7j": 0.166,
    "significatif": false,
    "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,
    "p_holm": 1.0
   },
   {
-   "variable": "sopr_7d",
-   "p_value": 0.877,
-   "p_brute": 0.1754,
-   "lag": 1,
-   "corr_7j": 0.103,
+   "variable": "exch_netflow_30d",
+   "p_value": 0.7115,
+   "p_brute": 0.1423,
+   "lag": 7,
+   "corr_7j": 0.081,
    "significatif": false,
    "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,
+   "p_holm": 1.0
+  },
+  {
+   "variable": "whales_10k_7d",
+   "p_value": 0.8485,
+   "p_brute": 0.1697,
+   "lag": 7,
+   "corr_7j": 0.029,
+   "significatif": false,
+   "p_prix_vers_variable": 0.0002,
+   "suit_le_prix": true,
+   "p_holm": 1.0
+  },
+  {
+   "variable": "active_addr_30d",
+   "p_value": 0.8801,
+   "p_brute": 0.176,
+   "lag": 3,
+   "corr_7j": -0.032,
+   "significatif": false,
+   "p_prix_vers_variable": 1.0,
+   "suit_le_prix": false,
    "p_holm": 1.0
   },
   {
    "variable": "exch_netflow_7d",
    "p_value": 1.0,
-   "p_brute": 0.453,
+   "p_brute": 0.5914,
    "lag": 1,
-   "corr_7j": -0.05,
+   "corr_7j": -0.051,
    "significatif": false,
    "p_prix_vers_variable": 0.0004,
    "suit_le_prix": true,
@@ -328,8 +341,8 @@
   {
    "variable": "mvrv",
    "p_value": 1.0,
-   "p_brute": 0.3945,
-   "lag": 2,
+   "p_brute": 0.4004,
+   "lag": 7,
    "corr_7j": 0.013,
    "significatif": false,
    "p_prix_vers_variable": 0.0,
@@ -337,57 +350,46 @@
    "p_holm": 1.0
   },
   {
-   "variable": "active_addr_30d",
-   "p_value": 1.0,
-   "p_brute": 0.216,
-   "lag": 3,
-   "corr_7j": -0.03,
-   "significatif": false,
-   "p_prix_vers_variable": 1.0,
-   "suit_le_prix": false,
-   "p_holm": 1.0
-  },
-  {
-   "variable": "whales_10k_7d",
-   "p_value": 1.0,
-   "p_brute": 0.2451,
-   "lag": 7,
-   "corr_7j": 0.029,
-   "significatif": false,
-   "p_prix_vers_variable": 0.0001,
-   "suit_le_prix": true,
-   "p_holm": 1.0
-  },
-  {
    "variable": "whales_1k_10k_30d",
    "p_value": 1.0,
-   "p_brute": 0.3877,
+   "p_brute": 0.3725,
    "lag": 1,
-   "corr_7j": 0.061,
+   "corr_7j": 0.062,
    "significatif": false,
-   "p_prix_vers_variable": 0.0969,
+   "p_prix_vers_variable": 0.0975,
    "suit_le_prix": false,
    "p_holm": 1.0
   },
   {
    "variable": "sharks_100_1k_7d",
    "p_value": 1.0,
-   "p_brute": 0.2376,
+   "p_brute": 0.3863,
    "lag": 1,
-   "corr_7j": 0.081,
+   "corr_7j": 0.082,
    "significatif": false,
-   "p_prix_vers_variable": 0.0193,
+   "p_prix_vers_variable": 0.0229,
+   "suit_le_prix": true,
+   "p_holm": 1.0
+  },
+  {
+   "variable": "sopr_7d",
+   "p_value": 1.0,
+   "p_brute": 0.3379,
+   "lag": 1,
+   "corr_7j": 0.107,
+   "significatif": false,
+   "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,
    "p_holm": 1.0
   },
   {
    "variable": "lth_netpos_z",
    "p_value": 1.0,
-   "p_brute": 0.365,
-   "lag": 1,
-   "corr_7j": -0.021,
+   "p_brute": 0.2861,
+   "lag": 2,
+   "corr_7j": -0.02,
    "significatif": false,
-   "p_prix_vers_variable": 0.8387,
+   "p_prix_vers_variable": 0.8807,
    "suit_le_prix": false,
    "p_holm": 1.0
   }
@@ -399,7 +401,7 @@
   "funding_7d"
  ],
  "test_actualite_ia": null,
- "jours_historique_actualite_ia": 36,
+ "jours_historique_actualite_ia": 37,
  "niveaux_cles": [
   {
    "cle": "sth_cost_basis",
@@ -407,8 +409,8 @@
    "valeur": 71231.0,
    "date": "2026-12-02",
    "source": "BGeometrics",
-   "retard_jours": 6,
-   "ecart_pct": -33.6,
+   "retard_jours": 7,
+   "ecart_pct": -29.2,
    "position": "en dessous",
    "franchi_7j": null
   },
@@ -418,8 +420,8 @@
    "valeur": 77164.0,
    "date": "2026-12-02",
    "source": "BGeometrics",
-   "retard_jours": 6,
-   "ecart_pct": -38.7,
+   "retard_jours": 7,
+   "ecart_pct": -34.6,
    "position": "en dessous",
    "franchi_7j": null
   },
@@ -429,8 +431,8 @@
    "valeur": 51476.0,
    "date": "2026-12-08",
    "source": "CoinMetrics",
-   "retard_jours": 0,
-   "ecart_pct": -8.1,
+   "retard_jours": 1,
+   "ecart_pct": -2.0,
    "position": "en dessous",
    "franchi_7j": "à la baisse"
   }

@@ -1,14 +1,14 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "resume": [
-  "Rebond du Bitcoin vers les 50 000 $ et retour des flux positifs sur les ETF Bitcoin Spot après plusieurs semaines de sorties.",
-  "Cession par GameStop de sa trésorerie en Bitcoin (environ 3 858 BTC vendus) avant la récente chute des prix.",
-  "Attente de la décision de la Réserve fédérale (Fed) sur les taux d'intérêt, créant une forte volatilité et incertitude macroéconomique.",
-  "Débat persistant autour de la menace quantique sur le Bitcoin, modéré par des analyses rassurantes sur la faisabilité technique et la préparation du réseau."
+  "La Réserve fédérale a relevé ses taux d'intérêt de 25 points de base, tout en projetant de nouvelles hausses en 2027, provoquant des mouvements volatils alors que le Bitcoin oscille autour du seuil des 50 000 $.",
+  "Des craintes persistantes liées à l'informatique quantique et à la sécurité cryptographique ont pesé sur le marché et provoqué des ventes, bien que de nombreuses organisations crypto s'unissent pour élaborer des feuilles de route post-quantiques.",
+  "GameStop a liquidé l'intégralité de ses réserves de Bitcoin (329 millions de dollars) avec une perte d'environ 20 %, accentuant la pression vendeuse institutionnelle.",
+  "Les mineurs de Bitcoin font face à des difficultés avec des revenus au plus bas, nécessitant un cours du BTC plus élevé pour assurer leur rentabilité."
  ],
- "ton_global": 0.1,
+ "ton_global": -0.2,
  "evenements_a_surveiller": [
-  "Décision de la Fed sur les taux d'intérêt"
+  "Publication du rapport sur l'inflation (mentionné en lien avec la décision de la Fed)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
