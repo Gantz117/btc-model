@@ -1,14 +1,15 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "resume": [
-  "La Réserve fédérale a relevé ses taux d'intérêt de 25 points de base, tout en projetant de nouvelles hausses en 2027, provoquant des mouvements volatils alors que le Bitcoin oscille autour du seuil des 50 000 $.",
-  "Des craintes persistantes liées à l'informatique quantique et à la sécurité cryptographique ont pesé sur le marché et provoqué des ventes, bien que de nombreuses organisations crypto s'unissent pour élaborer des feuilles de route post-quantiques.",
-  "GameStop a liquidé l'intégralité de ses réserves de Bitcoin (329 millions de dollars) avec une perte d'environ 20 %, accentuant la pression vendeuse institutionnelle.",
-  "Les mineurs de Bitcoin font face à des difficultés avec des revenus au plus bas, nécessitant un cours du BTC plus élevé pour assurer leur rentabilité."
+  "Le prix du Bitcoin a chuté sous les 48 000 dollars, pénalisé par des données d'inflation américaine persistantes (3,7 %) et une nouvelle hausse des taux de la Réserve fédérale accompagnée de perspectives restrictives.",
+  "La pression vendeuse s'est accentuée avec d'importants afflux de bitcoins sur les bourses et des liquidations massives observées sur le marché des dérivés.",
+  "Face aux menaces liées au quantique, des acteurs majeurs comme Coinbase préparent des mises à niveau de sécurité pour rendre les avoirs résistants d'ici janvier, tandis que des adresses sécurisées se multiplient.",
+  "Malgré la baisse, certains institutionnels et entreprises continuent d'accumuler, à l'instar de Remixpoint approuvant de nouveaux achats de BTC."
  ],
- "ton_global": -0.2,
+ "ton_global": -0.6,
  "evenements_a_surveiller": [
-  "Publication du rapport sur l'inflation (mentionné en lien avec la décision de la Fed)"
+  "Janvier 2027 : Objectif de Coinbase pour sécuriser les avoirs en Bitcoin contre les attaques quantiques",
+  "Q2 2027 : Lancement prévu de la plateforme Latitude ATS par Nasdaq pour les actions tokenisées"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
