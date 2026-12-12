@@ -1,15 +1,14 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "resume": [
-  "Le prix du Bitcoin a chuté sous les 48 000 dollars, pénalisé par des données d'inflation américaine persistantes (3,7 %) et une nouvelle hausse des taux de la Réserve fédérale accompagnée de perspectives restrictives.",
-  "La pression vendeuse s'est accentuée avec d'importants afflux de bitcoins sur les bourses et des liquidations massives observées sur le marché des dérivés.",
-  "Face aux menaces liées au quantique, des acteurs majeurs comme Coinbase préparent des mises à niveau de sécurité pour rendre les avoirs résistants d'ici janvier, tandis que des adresses sécurisées se multiplient.",
-  "Malgré la baisse, certains institutionnels et entreprises continuent d'accumuler, à l'instar de Remixpoint approuvant de nouveaux achats de BTC."
+  "Le Bitcoin subit une pression baissier notable, passant sous la barre des 46 000 $ à 47 000 $, sous l'effet combiné des hausses de taux de la Fed et d'un dollar fort.",
+  "Les mineurs font face à une crise de rentabilité sévère avec des revenus au plus bas et une chute importante du hash price.",
+  "Des craintes liées à la sécurité post-quantique et une faille sur un ancien appareil Ledger (corrigée en novembre) ont alimenté l'inquiétude et poussé certains acteurs à revoir leurs objectifs à la baisse.",
+  "Du côté des institutionnels, on note des sorties sur les ETF, le retrait de projets d'ETF par Goldman Sachs et la vente de réserves de BTC par certaines entreprises et entités étatiques."
  ],
- "ton_global": -0.6,
+ "ton_global": -0.7,
  "evenements_a_surveiller": [
-  "Janvier 2027 : Objectif de Coinbase pour sécuriser les avoirs en Bitcoin contre les attaques quantiques",
-  "Q2 2027 : Lancement prévu de la plateforme Latitude ATS par Nasdaq pour les actions tokenisées"
+  "2026-12-25 : Expiration de 41 % des options Bitcoin en open interest sur Coinbase Markets"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
