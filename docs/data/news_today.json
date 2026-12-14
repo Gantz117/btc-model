@@ -1,15 +1,15 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "resume": [
-  "Les ETF Bitcoin cassent une série de six semaines de sorties nettes en enregistrant 571 millions de dollars d'entrées, ce qui aide le cours à rebondir vers les 48 000 $ - 50 000 $ après une séquence de neuf semaines de baisse.",
-  "Le secteur du mining fait face à des difficultés majeures avec un record bas pour le hashprice, une rentabilité au plus bas et une chute de 7,18 % de la difficulté.",
-  "Des inquiétudes persistent concernant la sécurité cryptographique face à l'intelligence artificielle et l'informatique quantique, tandis que la Réserve fédérale et les liquidités macroéconomiques restent au centre des préoccupations.",
-  "Le marché montre des signaux contrastés entre le retour des flux positifs sur les ETF et la prudence persistante d'analystes évoquant des risques de baisse plus prononcés vers les 30 000 $ à 40 000 $."
+  "Le Bitcoin stagne autour de 48 000 $ alors que des craintes liées à la sécurité quantique et à la politique des banques centrales pèsent sur le sentiment du marché.",
+  "Malgré une série de baisses passées, ARK Invest identifie le passage du BTC sous son prix réalisé comme un signal potentiel de plancher, tandis que Michael Saylor maintient sa stratégie d'achat.",
+  "Le marché fait face à une échéance imminente d'options évaluée à environ 12 milliards de dollars pour Noël, incitant les traders à la prudence.",
+  "Des pressions macroéconomiques et des incertitudes persistent avec de potentielles décisions de taux directeurs de la BCE, de la BoJ et de la Fed."
  ],
- "ton_global": -0.1,
+ "ton_global": -0.15,
  "evenements_a_surveiller": [
-  "Bitcoin is Predicted to Reach $ 66,304 By Dec 17, 2026",
-  "Dec. 25 options expiry"
+  "Décisions de taux de la BCE et de la BoJ",
+  "Expiration des options sur le Bitcoin à Noël (environ 12 milliards de dollars)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
