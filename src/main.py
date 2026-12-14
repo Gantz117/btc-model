@@ -15,7 +15,7 @@ from . import reports as R
 from . import regime as RG
 from . import levels as LV
 from . import pulse as PU
-from .model import BTCModel, conf_features, confidence_index, apply_calibration, label
+from .model import BTCModel, conf_features, confidence_index, apply_calibration, label, Z80
 
 
 def jdump(obj, path):
@@ -45,11 +45,13 @@ def predict_at(model, X, close, vol, vol_pct, t0, calib, dq):
         qc = apply_calibration(q[0], h, calib)
         s = float(vol.loc[t0] * np.sqrt(h))
         prices = p0 * np.exp(qc * s)
+        ref = p0 * np.exp(np.array([-Z80, Z80]) * s)       # référence « volatilité simple » (sans variables)
         cf = conf_features(q[0], gz, float(vol_pct.loc[t0]), h)
         conf = confidence_index(cf, calib, dq)
         preds[name] = {
             "date_cible": str(tgt.date()), "horizon_jours": h, "prix_reference": round(p0, 2),
             "cible": round(float(prices[1]), 0), "bas_80": round(float(prices[0]), 0), "haut_80": round(float(prices[2]), 0),
+            "ref_bas_80": round(float(ref[0]), 0), "ref_haut_80": round(float(ref[1]), 0),
             "variation_pct": round(100 * (prices[1] / p0 - 1), 2),
             "confiance": conf, "confiance_label": label(conf),
             "direction": "hausse" if prices[1] >= p0 else "baisse",
@@ -64,6 +66,26 @@ def log_rows(preds, run_date, mode="live"):
     return [{"run_date": run_date, "horizon": k, "target_date": v["date_cible"], "h": v["horizon_jours"],
              "p0": v["prix_reference"], "q10": v["bas_80"], "q50": v["cible"], "q90": v["haut_80"],
              "confidence": v["confiance"], "mode": mode} for k, v in preds.items()]
+
+
+def coverage_recent(log, close, vol, t0, days=30):
+    """Sur les cibles échues des `days` derniers jours : part des prix réels tombés dans la fourchette du modèle
+    et dans la fourchette de référence « volatilité simple » (même volatilité, loi normale, symétrique),
+    recalculée à partir du prix et de la volatilité connus le jour de chaque prévision."""
+    l = log.copy()
+    l["target_date"] = pd.to_datetime(l["target_date"])
+    l = l[(l.target_date > t0 - pd.Timedelta(days=days)) & (l.target_date <= t0)].copy()
+    l["actual"] = l.target_date.map(close)
+    l["s"] = (pd.to_datetime(l["run_date"]) - pd.Timedelta(days=1)).map(vol) * np.sqrt(l["h"].astype(float))
+    l = l.dropna(subset=["actual", "s"])
+    out = {}
+    for k, g in l.groupby("horizon"):
+        lo, hi = g.p0 * np.exp(-Z80 * g.s), g.p0 * np.exp(Z80 * g.s)
+        out[k] = {"jours": days, "n": int(len(g)), "cibles": int(g.target_date.nunique()),
+                  "modele_pct": round(100 * float(((g.actual >= g.q10) & (g.actual <= g.q90)).mean())),
+                  "reference_pct": round(100 * float(((g.actual >= lo) & (g.actual <= hi)).mean())),
+                  "sorties_bas": int((g.actual < g.q10).sum()), "sorties_haut": int((g.actual > g.q90).sum())}
+    return out
 
 
 def bootstrap_log(X, close, vol, vol_pct, groups, calib, months=2):
@@ -159,6 +181,8 @@ def main(argv):
         log = bootstrap_log(X, close, vol, vol_pct, groups_live, calib)
     log = pd.concat([log[log.run_date != str(today.date())], rows]).sort_values(["run_date", "horizon"])
     log.to_csv(log_f, index=False)
+    latest["couverture_30j"] = coverage_recent(log, close, vol, t0)
+    jdump(latest, C.OUT / "latest.json")
 
     # 6) Historique pour les graphiques
     hist = close[close.index >= t0 - pd.Timedelta(days=730)]
@@ -190,7 +214,7 @@ def main(argv):
            "monthly": sorted(p.stem for p in (C.OUT / "monthly").glob("*.json"))}, C.OUT / "index.json")
     for k, v in preds.items():
         cible = f"{v['cible']:,.0f} $ " if v["cible_affichee"] else ""
-        print(f"{k:8s} → {v['date_cible']} : {cible}fourchette [{v['bas_80']:,.0f} – {v['haut_80']:,.0f}] confiance {v['confiance']} ({v['confiance_label']})")
+        print(f"{k:8s} → {v['date_cible']} : {cible}fourchette [{v['bas_80']:,.0f} – {v['haut_80']:,.0f}] (référence [{v['ref_bas_80']:,.0f} – {v['ref_haut_80']:,.0f}])")
 
 
 if __name__ == "__main__":
