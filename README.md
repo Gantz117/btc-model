@@ -3,7 +3,7 @@
 Chaque jour, ce modèle calcule automatiquement et gratuitement :
 
 - une **fourchette de prix à 80 %** pour la clôture du jour, du dimanche et de la fin du mois, et une **cible médiane** pour le dimanche et la fin du mois (pas au jour : à cet horizon, aucun signal testé n'a fait mieux que « prix inchangé ») ;
-- un **indice de confiance** (0–100) pour chaque cible ;
+- une **fourchette de référence « volatilité simple »** (sans variables) et la part des prix réels tombés dans chaque fourchette sur les 30 derniers jours, pour juger le modèle en continu ;
 - un **régime de marché** (accumulation profonde → surchauffe) qui situe le Bitcoin dans son cycle, avec ce qui s'est passé historiquement 3, 6 et 12 mois après chaque régime ;
 - le **lundi**, une **synthèse** des informations qui ont servi au calcul (cycles, whales on-chain, sentiment, actualités) ;
 - le **1er du mois**, un **bilan** qui compare les prévisions du mois écoulé aux prix réels.
@@ -74,7 +74,8 @@ Ensuite tout est automatique : le calcul se lance **chaque jour à 02:35 UTC** (
 | Situation | Solution |
 |---|---|
 | Pastille rouge ❌ dans Actions | Clique dessus pour voir l'erreur, puis relance avec **Re-run jobs**. Une panne passagère d'une source de données ne bloque pas le calcul (la source est simplement signalée comme indisponible). |
-| « données 60 % » dans le tableau de bord | Certaines sources étaient indisponibles ce jour-là ; l'indice de confiance est automatiquement ramené vers 50. |
+| « données 60 % » dans le tableau de bord | Certaines sources étaient indisponibles ce jour-là ; le calcul se fait avec les données restantes. |
+| « ⚠ 30 derniers jours » sous une carte | Moins de 70 % des prix récents sont tombés dans la fourchette : le marché bouge plus que prévu. Compare avec la référence « volatilité simple ». |
 | GitHub m'envoie un email disant que le workflow est désactivé | GitHub désactive les tâches planifiées d'un dépôt public sans activité pendant 60 jours. Les enregistrements quotidiens du robot devraient compter comme activité, mais si cela arrive : **Actions → Prévision quotidienne → Enable workflow**. |
 | La pastille affiche « actualité : lexique » alors que j'ai mis la clé | Survole la pastille pour voir la raison (clé invalide, quota dépassé…). Vérifie que le secret s'appelle exactement `GEMINI_API_KEY`. |
 | Je veux refaire le backtest | **Actions → Prévision quotidienne → Run workflow**, coche « Refaire le backtest complet ». Il est de toute façon refait chaque lundi. |
@@ -97,7 +98,11 @@ Ensuite tout est automatique : le calcul se lance **chaque jour à 02:35 UTC** (
 
 **Cible au jour désactivée** — elle reste calculée et enregistrée (pour le bilan mensuel) mais n'est plus affichée. Pour la réactiver : `CIBLE_JOUR = True` dans `src/config.py`.
 
-**Indice de confiance** — probabilité, apprise sur l'historique, que le prix finisse du côté annoncé (hausse/baisse). 50 = pile ou face.
+**Fourchettes symétriques** — depuis le 14/12/2026, la fourchette a le même écart vers le haut et vers le bas (en échelle logarithmique) : auparavant, elle penchait vers le haut quand la baisse s'aggravait, ce qui a multiplié les sorties par le bas pendant la chute de novembre–décembre 2026. Pour revenir à l'ancien comportement : `FOURCHETTE_SYMETRIQUE = False` dans `src/config.py`.
+
+**Référence « volatilité simple »** — prix actuel ± 1,28 fois la volatilité récente, sans autre variable. Le backtest compare le score des deux fourchettes (onglet « Fiabilité historique ») : si le modèle ne fait pas mieux, ses variables n'améliorent pas les fourchettes.
+
+**Indice de confiance** — toujours calculé dans `latest.json` mais plus affiché depuis le 14/12/2026 : il restait entre 47 et 57 et le sens annoncé n'était pas juste plus souvent qu'à pile ou face.
 
 ### Sources de données (toutes gratuites, sans clé)
 CoinMetrics Community API · Kraken (prix) · flux RSS de Glassnode Research (lus depuis le PC, script `tools/pulse_reader.js`) · Gemini API (facultatif, palier gratuit) · BGeometrics (palier gratuit limité à ~10 requêtes/heure) · alternative.me (Fear & Greed) · CoinDesk, Cointelegraph, Bitcoin Magazine, Decrypt, Google News (RSS).
