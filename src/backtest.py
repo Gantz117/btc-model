@@ -8,7 +8,7 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression
 
 from . import causality as G
-from .model import BTCModel, conf_features, confidence_index, apply_calibration, CONF_KEYS
+from .model import BTCModel, conf_features, confidence_index, apply_calibration, band, CONF_KEYS, Z80
 
 EVAL_H = {"jour": 1, "semaine": 7, "mois": 30}
 HKEY = {1: "1", 7: "7", 30: "30"}
@@ -48,8 +48,7 @@ def calibrate(df):
         cs = np.linspace(0.6, 3.0, 49)
         cov = []
         for c in cs:
-            lo = k * g["z50"] - c * (g["z50"] - g["z10"])
-            hi = k * g["z50"] + c * (g["z90"] - g["z50"])
+            lo, hi = band(g["z10"], g["z50"], g["z90"], k, c)
             cov.append(np.mean((za >= lo) & (za <= hi)))
         c = float(cs[int(np.argmin(np.abs(np.array(cov) - 0.80)))])
         cal["horizons"][HKEY.get(int(h), str(h))] = {"k": round(k, 3), "c": round(c, 3)}
@@ -70,7 +69,18 @@ def to_prices(df, calib):
         cf = {k: getattr(r, k) for k in CONF_KEYS}
         rows.append((*(r.p0 * np.exp(q * r.s)), confidence_index(cf, calib)))
     out[["q10", "q50", "q90", "confidence"]] = rows
+    # Référence « volatilité simple » : même volatilité que le modèle, fourchette normale symétrique, sans variables
+    out["ref10"] = df["p0"] * np.exp(-Z80 * df["s"])
+    out["ref90"] = df["p0"] * np.exp(Z80 * df["s"])
     return out
+
+
+def _score(y, lo, mid, hi, p0):
+    """Score des quantiles 10/50/90 (perte « pinball », en % du prix) : plus bas = meilleure fourchette.
+    Récompense à la fois la justesse et l'étroitesse ; une fourchette trop large ou trop étroite est pénalisée."""
+    def pin(q, t):
+        return np.where(y >= q, t * (y - q), (1 - t) * (q - y))
+    return float(np.mean((pin(lo, 0.1) + pin(mid, 0.5) + pin(hi, 0.9)) / p0) * 100)
 
 
 def evaluate(df):
@@ -89,7 +99,13 @@ def evaluate(df):
                "direction_ok_pct": round(100 * dir_ok.mean(), 1) if len(dir_ok) else None,
                "couverture_80_pct": round(100 * cover, 1),
                "taux_hausse_pct": round(100 * float((move > 0).mean()), 1),  # référence « toujours haussier »
-               "confiance_moyenne": round(float(g["confidence"].mean()), 1)}
+               "confiance_moyenne": round(float(g["confidence"].mean()), 1),
+               "sorties_bas_pct": round(100 * float((g["actual"] < g["q10"]).mean()), 1),
+               "sorties_haut_pct": round(100 * float((g["actual"] > g["q90"]).mean()), 1),
+               "score_fourchette": round(_score(g["actual"], g["q10"], g["q50"], g["q90"], g["p0"]), 2)}
+        if "ref10" in g:
+            res["couverture_reference_pct"] = round(100 * float(((g["actual"] >= g["ref10"]) & (g["actual"] <= g["ref90"])).mean()), 1)
+            res["score_reference"] = round(_score(g["actual"], g["ref10"], g["p0"], g["ref90"], g["p0"]), 2)
         b = pd.cut(g["confidence"], [0, 53, 58, 101], labels=["faible", "moyenne", "élevée"], right=False)
         cal = {}
         for lab, gg in g.groupby(b, observed=True):
