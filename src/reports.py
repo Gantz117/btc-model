@@ -201,14 +201,12 @@ def weekly(close, X, cm, bgeo, fng, news, granger, latest, log, today, regime=No
     if pulse and pulse.get("extremes"):
         ext = [f"{e['nom_fr']} ({e['zone']})" for e in pulse["extremes"][:4]]
         pts.append(f"Glassnode Market Pulse ({pulse['publie_le']}) : indicateurs en zone extrême : " + " ; ".join(ext) + ".")
-    sig = p["semaine"]["signaux"]
-    pts.append("Signaux des sous-modèles (semaine) : " + ", ".join(f"{k} {v}" for k, v in sig.items()) + ".")
     start = (today - pd.Timedelta(days=7)).strftime("%Y-%m-%d")
     facts = {"prix": latest["prix_cloture_veille"], "regime": {k: regime[k] for k in ("score", "regime")} if regime else None,
              "cycle": {k: cyc[k] for k in ("phase_cycle_pct", "multiple_mayer", "ecart_200_semaines_pct", "ecart_loi_puissance_pct",
                                          "ecart_ath_pct", "perf_7j_pct", "perf_30j_pct", "tendance_50_200")},
              "onchain_etf": [{k: v[k] for k in ("libelle", "z_1an", "tendance", "significatif", "suit_le_prix")} for v in oc["variables"][:10]],
-             "fear_greed": se.get("fear_greed"), "previsions": {k: {kk: p[k][kk] for kk in ("date_cible", "cible", "bas_80", "haut_80", "confiance")}
+             "fear_greed": se.get("fear_greed"), "previsions": {k: {kk: p[k][kk] for kk in ("date_cible", "cible", "bas_80", "haut_80")}
                                                                 for k in ("semaine", "mois")},
              "points_attention": pts,
              "niveaux_cles": [{k: l[k] for k in ("nom", "valeur", "date", "ecart_pct", "position")} for l in (niveaux or [])],
