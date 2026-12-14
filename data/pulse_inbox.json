@@ -1,46 +1,46 @@
 {
- "titre": "BTC Market Pulse: Week 47",
- "lien": "https://research.glassnode.com/btc-market-pulse-week-47-2026/",
- "publie_le": "2026-11-16",
+ "titre": "BTC Market Pulse: Week 51",
+ "lien": "https://research.glassnode.com/btc-market-pulse-week-51-2026/",
+ "publie_le": "2026-12-14",
  "indicateurs": [
   {
    "nom": "Price Momentum",
    "zones": "below its low band",
-   "verbe": "decreased"
+   "verbe": "increased"
   },
   {
    "nom": "Spot CVD",
-   "zones": "below its low band",
-   "verbe": "decreased"
-  },
-  {
-   "nom": "Spot Volume",
    "zones": "above its high band",
    "verbe": "increased"
   },
   {
+   "nom": "Spot Volume",
+   "zones": "",
+   "verbe": "decreased"
+  },
+  {
    "nom": "Futures Open Interest",
-   "zones": "bottom of its range",
+   "zones": "below its low band",
    "verbe": "decreased"
   },
   {
    "nom": "Long-Side Funding Payment",
-   "zones": "below its high band",
+   "zones": "below its low band",
    "verbe": "decreased"
   },
   {
    "nom": "Perpetual CVD",
-   "zones": "below its low band",
-   "verbe": "decreased"
+   "zones": "above its high band",
+   "verbe": "increased"
   },
   {
    "nom": "Options Open Interest",
-   "zones": "below its low band",
-   "verbe": "decreased"
+   "zones": "",
+   "verbe": "increased"
   },
   {
    "nom": "Volatility Spread",
-   "zones": "middle of its range",
+   "zones": "below its low band",
    "verbe": "decreased"
   },
   {
@@ -50,37 +50,37 @@
   },
   {
    "nom": "US Spot ETF Netflow (Weekly)",
-   "zones": "",
+   "zones": "above its high band",
    "verbe": "increased"
   },
   {
    "nom": "US Spot ETF Trade Volume (Weekly)",
-   "zones": "lower part of its range",
+   "zones": "",
    "verbe": "decreased"
   },
   {
    "nom": "US Spot ETF MVRV",
+   "zones": "above its low band",
+   "verbe": "increased"
+  },
+  {
+   "nom": "Total Fee Volume",
    "zones": "below its low band",
    "verbe": "decreased"
   },
   {
-   "nom": "Total Fee Volume",
-   "zones": "lower part of its range",
-   "verbe": "decreased"
-  },
-  {
    "nom": "Entity-Adjusted Transfer Volume",
-   "zones": "upper part of its range",
-   "verbe": "increased"
-  },
-  {
-   "nom": "Daily Active Address Count",
    "zones": "above its high band",
    "verbe": "decreased"
   },
   {
+   "nom": "Daily Active Address Count",
+   "zones": "",
+   "verbe": "decreased"
+  },
+  {
    "nom": "Realized Cap Change (Monthly)",
-   "zones": "middle of its range",
+   "zones": "below its low band",
    "verbe": "decreased"
   },
   {
@@ -90,18 +90,18 @@
   },
   {
    "nom": "Hot Capital Share",
-   "zones": "well above its high band",
+   "zones": "above its high band",
    "verbe": "increased"
   },
   {
    "nom": "Percent Supply in Profit",
-   "zones": "lower part of its range",
-   "verbe": "decreased"
+   "zones": "below its low band",
+   "verbe": "increased"
   },
   {
    "nom": "Net Unrealized Profit to Loss Ratio",
-   "zones": "lower part of its range",
-   "verbe": "decreased"
+   "zones": "below its low band",
+   "verbe": "increased"
   },
   {
    "nom": "Realized Profit to Loss Ratio",
@@ -110,13 +110,13 @@
   }
  ],
  "resume": {
-  "resume": "Selon Glassnode, le Bitcoin a subi une forte correction la semaine passée et évolue autour de 64 000 $, après un passage sous 63 000 $ ce week-end. La baisse a été portée par des ventes agressives au comptant comme sur les dérivés, et les fonds ETF américains sont restés vendeurs. Glassnode note toutefois que l'effet de levier a été largement purgé et que les acheteurs récents, désormais en moyenne en perte, concentrent la pression, ce qui laisse un marché moins encombré qu'une semaine plus tôt.",
+  "resume": "Selon Glassnode, le Bitcoin s'est stabilisé autour de 47 000 $ après le krach, avec une pointe vers 51 000 $ en milieu de semaine. Les produits dérivés restent prudents : les traders ne reprennent pas de levier et la demande de protection contre la baisse est très forte. Le fait marquant est le retour d'entrées nettes dans les ETF spot américains, une première depuis début novembre. En profondeur, Glassnode note toutefois que les capitaux continuent de sortir et que la majorité des pièces reste détenue à perte.",
   "points_cles": [
-   "Dynamique de prix et flux acheteurs en zone basse extrême, volume au comptant en zone haute",
-   "Levier des contrats à terme fortement réduit, demande de protection accrue sur les options",
-   "Pertes concentrées chez les détenteurs récents, ETF toujours vendeurs"
+   "Prix stabilisé vers 47 000 $, élan encore faible",
+   "Dérivés prudents : peu de levier, forte demande de protection",
+   "Retour des entrées dans les ETF, mais capitaux on-chain toujours en recul"
   ],
   "modele": "Claude (lecture hebdomadaire depuis le PC)"
  },
- "lu_le": "2026-11-16"
+ "lu_le": "2026-12-14"
 }
