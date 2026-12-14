@@ -17,6 +17,11 @@ TRAIN_START = "2013-01-01"
 QUANTILES = (0.10, 0.50, 0.90)   # intervalle de confiance à 80 %
 # Cible chiffrée au jour : désactivée (le backtest ne bat pas « prix inchangé » à 1 jour). Seule la fourchette est publiée.
 CIBLE_JOUR = False
+# Fourchettes symétriques autour de la cible : même écart vers le haut et vers le bas (en échelle log).
+# Analyse du 14/12/2026 : les fourchettes du modèle penchaient vers le haut quand la baisse s'aggravait
+# (rebond attendu), ce qui a multiplié les sorties par le bas pendant la chute de nov.–déc. 2026.
+# False = largeurs haute et basse estimées séparément par le modèle (comportement d'avant).
+FOURCHETTE_SYMETRIQUE = True
 
 # Causalité de Granger : fenêtre d'analyse et seuil
 GRANGER_WINDOW_DAYS = 3 * 365
