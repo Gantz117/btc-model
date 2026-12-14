@@ -1,16 +1,15 @@
 {
  "date": "2026-12-14",
  "resume": [
-  "Les ETF Bitcoin américains enregistrent de nouvelles entrées de capitaux d'environ 571 millions de dollars, mettant fin à une série de six semaines de sorties nettes.",
-  "Les marchés font face à des signaux contradictoires avec des liquidations et une baisse de 62% de l'intérêt ouvert (Open Interest) sur Binance, ainsi qu'une baisse des réserves de certains détenteurs institutionnels ou étatiques comme le Bhoutan.",
-  "Des inquiétudes persistent concernant une faible demande aux États-Unis, des risques géopolitiques (Iran) et le spectre de ventes massives ou de capitulations.",
-  "Des mouvements importants liés à la sécurité quantique et au déplacement de fonds hors d'adresses vulnérables sont également signalés."
+  "Le Bitcoin a glissé sous la barre des 47 000 dollars, pénalisé par des pressions macroéconomiques et des anticipations de nouvelles hausses de taux de la Réserve fédérale.",
+  "Malgré la baisse des prix et une perte de valeur du portefeuille, la stratégie d'achat se poursuit avec des acquisitions continues de Bitcoin par Strategy (MicroStrategy) et Strive.",
+  "Les flux des ETF affichent des signaux contrastés, entre des entrées notables de capitaux et une cassure de dynamique de court terme face au repli du marché.",
+  "Des failles de sécurité et des fuites de données ont été signalées chez le fabricant de portefeuilles Trezor, touchant un nombre important de clients."
  ],
- "ton_global": -0.1,
+ "ton_global": -0.3,
  "evenements_a_surveiller": [
-  "Publication de l'indice des prix à la production (PPI) aux États-Unis",
-  "Décisions et annonces de la Banque centrale européenne (BCE)",
-  "Décisions et annonces de la Banque du Japon (BoJ)"
+  "Discours de responsables de la Fed cette semaine",
+  "Décision de taux de la Banque du Japon (BoJ) cette semaine"
  ],
  "modele": "gemini-3.5-flash-lite"
 }

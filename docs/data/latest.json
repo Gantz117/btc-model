@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T08:00:10.899478+00:00",
+ "genere_le": "2026-12-14T19:15:57.088808+00:00",
  "regime": {
   "score": -0.923,
   "regime": "accumulation profonde",
@@ -9,7 +9,7 @@
  },
  "date_derniere_cloture": "2026-12-13",
  "prix_cloture_veille": 47570.5,
- "prix_spot": 47317.6,
+ "prix_spot": 46668.9,
  "volatilite_jour_pct": 4.69,
  "qualite_donnees": 1.0,
  "sources": {
@@ -19,7 +19,7 @@
   },
   "kraken": {
    "ok": true,
-   "spot": 47317.6
+   "spot": 46668.9
   },
   "bgeo:whales_10k": {
    "ok": true,
@@ -75,12 +75,12 @@
    "ok": true,
    "feeds_ok": 4,
    "feeds": 5,
-   "items": 161
+   "items": 164
   },
   "gemini": {
    "modele": "gemini-3.5-flash-lite",
    "ok": true,
-   "n_notes": 34
+   "n_notes": 76
   },
   "glassnode_pulse": {
    "erreurs": [
@@ -88,8 +88,9 @@
     "https://research.glassnode.com/tag/market-pulse/rss/ : 403 Client Error: Forbidden for url: https://research.glassnode.com/tag/market-pulse/rss/"
    ],
    "ok": true,
-   "semaine": "BTC Market Pulse: Week 47",
-   "nouveau": false,
+   "semaine": "BTC Market Pulse: Week 51",
+   "nouveau": true,
+   "indicateurs": 21,
    "via": "lecture depuis le PC"
   }
  },

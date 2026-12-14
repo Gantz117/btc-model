@@ -2,27 +2,24 @@
  "semaine": "2026-S51",
  "genere_le": "2026-12-14",
  "synthese_redigee": {
-  "titre": "Le Bitcoin sous pression macroéconomique : entre resserrement de la Fed, craintes quantiques et retour des flux sur les ETF",
-  "synthese": "Le marché du Bitcoin a traversé une semaine intense, marquée par des tensions macroéconomiques et géopolitiques prononcées. Le prix s'établit à 47 570,5 $, s'inscrivant dans un régime d'accumulation profonde avec un score de -0,923. Le sentiment de peur extrême persiste avec un indice à 6, tandis que le multiple de Mayer inférieur à 0,8 et l'éloignement par rapport à la loi de puissance rappellent des zones de creux historiques. Sur le plan fondamental, la Réserve fédérale a relevé ses taux, combinée à une inflation jugée rigide à 3,7 %, entraînant une aversion au risque générale sur les marchés et une chute du Bitcoin sous la barre des 50 000 $. De surcroît, des inquiétudes liées à des failles potentielles de sécurité quantique et à des cessions d'actifs par certains acteurs institutionnels ont pesé sur le moral des investisseurs. Malgré ces vents contraires, le marché a assisté à un signal encourageant : les ETF Bitcoin au comptant américains ont enregistré 571 millions de dollars de flux nets entrants, mettant fin à une série de six semaines consécutives de sorties de capitaux. Le rapport Glassnode Market Pulse du 16 novembre soulignait une correction marquée avec un effet de levier purgé et des acheteurs récents en perte, confirmant une configuration où les indicateurs on-chain et ETF suivent généralement les mouvements de prix plutôt qu'ils ne les anticipent. Les prévisions chiffrées du modèle demeurent prudentes, sachant qu'elles n'ont historiquement pas surpassé la simple hypothèse d'un prix inchangé. Le prix évolue actuellement sous le prix de revient des acheteurs récents et sous le prix réalisé global, tout en restant exposé à de nouveaux risques d'options et de conjoncture internationale.",
+  "titre": "Stabilisation difficile du Bitcoin autour de 47 500 $ entre craintes macroéconomiques et retour timide des ETF",
+  "synthese": "Le marché du Bitcoin a traversé une semaine particulièrement mouvementée, marquée par une pression baissière persistante et une volatilité accrue. Le cours s'établit à 47 570,5 $, évoluant sous les principaux prix de revient, notamment celui des acheteurs récents (< 155 jours) situé à 66 969 $ et le prix réalisé global à 50 851 $. Cette configuration technique laisse la majorité des détenteurs en position de perte nette. La politique monétaire de la Réserve fédérale, combinée à des craintes liées à l'intelligence artificielle et à la sécurité quantique, a pesé lourdement sur le sentiment général. L'indice de peur et de greup stagne en zone de peur extrême à 6,0. Néanmoins, un signal positif émerge du côté des produits d'investissement : les ETF spot américains ont enregistré 571 millions de dollars d'entrées nettes, mettant fin à une série de six semaines de sorties massives. Selon le Glassnode Market Pulse, les indicateurs se situent globalement en zone extrême, avec des produits dérivés prudents, une forte demande de protection contre la baisse, et une majorité de pièces détenues à perte, confirmant la lecture des autres indicateurs on-chain. Il est rappelé que les indicateurs on-chain et les flux d'ETF suivent souvent le prix plutôt qu'ils ne l'anticipent, et que les cibles chiffrées des modèles ne battent pas historiquement la prévision d'un prix inchangé.",
   "facteurs_haussiers": [
-   "Retour des flux nets positifs sur les ETF spot américains avec 571 millions de dollars enregistrés sur la semaine",
-   "Régime de marché en accumulation profonde et multiple de Mayer sous 0,8 historiquement associés à des zones de creux",
-   "Indicateur de peur extrême (Fear & Greed à 6) agissant souvent comme un signal contrarien de point bas local",
-   "Purge significative de l'effet de levier sur les marchés dérivés selon les données de Glassnode"
+   "Retour des flux nets positifs dans les ETF spot américains avec 571 millions de dollars sur la semaine",
+   "Indicateur de peur et de greup en zone de peur extrême, signalant historiquement un potentiel plancher contrarien",
+   "Maintien du prix dans une zone d'accumulation profonde selon le modèle"
   ],
   "facteurs_baissiers": [
-   "Hausse des taux de la Fed et perspectives de resserrement additionnel pesant sur les actifs risqués",
-   "Inflation américaine persistante à 3,7 % et renforcement du dollar",
-   "Craintes liées à la sécurité quantique et à des ventes massives d'entités institutionnelles ou de mineurs subissant des revenus en berne",
-   "Prix du Bitcoin situé sous le prix de revient des acheteurs récents (66 969 $) et sous le prix réalisé (50 851 $)"
+   "Politique monétaire restrictive de la Fed et craintes de hausses de taux supplémentaires pesant sur les actifs risqués",
+   "Prix du Bitcoin situé sous le prix de revient des acheteurs récents et le prix réalisé, plaçant la majorité du marché en perte",
+   "Craintes macroéconomiques et craintes exogènes (sécurité quantique, ventes de trésorerie d'entreprises comme GameStop)"
   ],
   "a_surveiller": [
-   "La persistance ou l'essoufflement des flux positifs sur les ETF spot",
-   "L'impact de l'expiration imminente des options de décembre sur la volatilité du marché",
-   "L'évolution de la politique monétaire de la Fed et les chiffres macroéconomiques à venir",
-   "Le comportement du marché face au seuil des prix de revient clés"
+   "La capacité du Bitcoin à se maintenir au-dessus des supports actuels et à éviter une glisse vers la zone des 40 000 $",
+   "La pérennité des flux d'entrées sur les ETF spot après cette première semaine de rebond",
+   "L'évolution de l'open interest et du positionnement sur les marchés dérivés à l'approche des échéances d'options"
   ],
-  "coherence": "Les actualités macroéconomiques et les craintes de resserrement monétaire confirment la pression baissière observée sur le prix et les indicateurs de momentum, bien que le récent sursaut des flux d'ETF vienne contrebalancer modérément la tendance on-chain historiquement orientée à la baisse.",
+  "coherence": "Les actualités macroéconomiques et les craintes réglementaires/technologiques confirment le climat de tension et la baisse des cours, tandis que les indicateurs chiffrés valident la situation d'accumulation profonde et de pertes latentes généralisées sur le marché.",
   "modele": "gemini-3.5-flash-lite"
  },
  "prix_reference": 47570.5,
@@ -63,7 +60,7 @@
   "Peur extrême : historiquement souvent proche de points bas locaux (signal contrarien).",
   "Flux nets des ETF spot (30 j, BTC) anormalement bas (z = -1.84).",
   "Prix en dessous du prix de revient des acheteurs récents (66 969 $, écart -29.0 %) : ils sont en perte en moyenne, d'où un risque de ventes à l'équilibre lors d'un rebond.",
-  "Glassnode Market Pulse (2026-11-16) : indicateurs en zone extrême : Momentum du prix (sous la borne basse) ; Pression acheteuse au comptant (CVD) (sous la borne basse) ; Volume au comptant (au-dessus de la borne haute) ; Pression acheteuse sur les perpétuels (CVD) (sous la borne basse)."
+  "Glassnode Market Pulse (2026-12-14) : indicateurs en zone extrême : Momentum du prix (sous la borne basse) ; Pression acheteuse au comptant (CVD) (au-dessus de la borne haute) ; Open interest des contrats à terme (sous la borne basse) ; Financement payé par les acheteurs à levier (sous la borne basse)."
  ],
  "cycle": {
   "jours_depuis_halving": 967,
@@ -118,49 +115,49 @@
   }
  ],
  "glassnode_pulse": {
-  "titre": "BTC Market Pulse: Week 47",
-  "lien": "https://research.glassnode.com/btc-market-pulse-week-47-2026/",
-  "publie_le": "2026-11-16",
+  "titre": "BTC Market Pulse: Week 51",
+  "lien": "https://research.glassnode.com/btc-market-pulse-week-51-2026/",
+  "publie_le": "2026-12-14",
   "categories": {
    "Spot": {
     "niveau": "modéré",
-    "score": -0.67,
-    "n": 3,
-    "tendance": "en baisse"
+    "score": 0.0,
+    "n": 2,
+    "tendance": "en hausse"
    },
    "Contrats à terme": {
     "niveau": "modéré",
     "score": -0.67,
     "n": 3,
-    "tendance": "en baisse"
+    "tendance": "stable"
    },
    "Options": {
     "niveau": "modéré",
     "score": 0.0,
-    "n": 3,
-    "tendance": "en baisse"
+    "n": 2,
+    "tendance": "stable"
    },
    "ETF": {
-    "niveau": "bas",
-    "score": -1.5,
+    "niveau": "modéré",
+    "score": 0.5,
+    "n": 2,
+    "tendance": "en hausse"
+   },
+   "Activité du réseau": {
+    "niveau": "modéré",
+    "score": 0.0,
     "n": 2,
     "tendance": "en baisse"
    },
-   "Activité du réseau": {
+   "Flux de capitaux": {
     "niveau": "modéré",
     "score": 0.67,
     "n": 3,
     "tendance": "en baisse"
    },
-   "Flux de capitaux": {
-    "niveau": "élevé",
-    "score": 1.33,
-    "n": 3,
-    "tendance": "en baisse"
-   },
    "Profits / pertes": {
     "niveau": "bas",
-    "score": -1.33,
+    "score": -2.0,
     "n": 3,
     "tendance": "en baisse"
    }
@@ -170,28 +167,34 @@
     "nom_fr": "Momentum du prix",
     "categorie": "Spot",
     "zone": "sous la borne basse",
-    "direction": "baisse"
+    "direction": "hausse"
    },
    {
     "nom_fr": "Pression acheteuse au comptant (CVD)",
-    "categorie": "Spot",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
-   },
-   {
-    "nom_fr": "Volume au comptant",
     "categorie": "Spot",
     "zone": "au-dessus de la borne haute",
     "direction": "hausse"
    },
    {
-    "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+    "nom_fr": "Open interest des contrats à terme",
     "categorie": "Contrats à terme",
     "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
-    "nom_fr": "Open interest des options",
+    "nom_fr": "Financement payé par les acheteurs à levier",
+    "categorie": "Contrats à terme",
+    "zone": "sous la borne basse",
+    "direction": "baisse"
+   },
+   {
+    "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+    "categorie": "Contrats à terme",
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
+   },
+   {
+    "nom_fr": "Écart de volatilité (implicite – réalisée)",
     "categorie": "Options",
     "zone": "sous la borne basse",
     "direction": "baisse"
@@ -203,15 +206,27 @@
     "direction": "hausse"
    },
    {
-    "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
+    "nom_fr": "Flux nets des ETF (semaine)",
     "categorie": "ETF",
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
+   },
+   {
+    "nom_fr": "Frais de transaction",
+    "categorie": "Activité du réseau",
     "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
-    "nom_fr": "Adresses actives",
+    "nom_fr": "Volume transféré (ajusté)",
     "categorie": "Activité du réseau",
     "zone": "au-dessus de la borne haute",
+    "direction": "baisse"
+   },
+   {
+    "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
+    "categorie": "Flux de capitaux",
+    "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
@@ -223,7 +238,19 @@
    {
     "nom_fr": "Part des capitaux « chauds »",
     "categorie": "Flux de capitaux",
-    "zone": "très au-dessus de la borne haute",
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
+   },
+   {
+    "nom_fr": "Part de l'offre en profit",
+    "categorie": "Profits / pertes",
+    "zone": "sous la borne basse",
+    "direction": "hausse"
+   },
+   {
+    "nom_fr": "Profit latent net (NUPL)",
+    "categorie": "Profits / pertes",
+    "zone": "sous la borne basse",
     "direction": "hausse"
    },
    {
@@ -238,48 +265,48 @@
     "nom_fr": "Momentum du prix",
     "categorie": "Spot",
     "zone": "sous la borne basse",
-    "direction": "baisse"
+    "direction": "hausse"
    },
    {
     "nom_fr": "Pression acheteuse au comptant (CVD)",
-    "categorie": "Spot",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
-   },
-   {
-    "nom_fr": "Volume au comptant",
     "categorie": "Spot",
     "zone": "au-dessus de la borne haute",
     "direction": "hausse"
    },
    {
+    "nom_fr": "Volume au comptant",
+    "categorie": "Spot",
+    "zone": "non précisée",
+    "direction": "baisse"
+   },
+   {
     "nom_fr": "Open interest des contrats à terme",
     "categorie": "Contrats à terme",
-    "zone": "bas de la fourchette",
+    "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
     "nom_fr": "Financement payé par les acheteurs à levier",
     "categorie": "Contrats à terme",
-    "zone": "haut de la fourchette",
+    "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
     "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
     "categorie": "Contrats à terme",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Open interest des options",
     "categorie": "Options",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
+    "zone": "non précisée",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Écart de volatilité (implicite – réalisée)",
     "categorie": "Options",
-    "zone": "milieu de la fourchette",
+    "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
@@ -291,43 +318,43 @@
    {
     "nom_fr": "Flux nets des ETF (semaine)",
     "categorie": "ETF",
-    "zone": "non précisée",
+    "zone": "au-dessus de la borne haute",
     "direction": "hausse"
    },
    {
     "nom_fr": "Volume échangé des ETF (semaine)",
     "categorie": "ETF",
-    "zone": "bas de la fourchette",
+    "zone": "non précisée",
     "direction": "baisse"
    },
    {
     "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
     "categorie": "ETF",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
+    "zone": "bas de la fourchette",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Frais de transaction",
     "categorie": "Activité du réseau",
-    "zone": "bas de la fourchette",
+    "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
     "nom_fr": "Volume transféré (ajusté)",
     "categorie": "Activité du réseau",
-    "zone": "haut de la fourchette",
-    "direction": "hausse"
+    "zone": "au-dessus de la borne haute",
+    "direction": "baisse"
    },
    {
     "nom_fr": "Adresses actives",
     "categorie": "Activité du réseau",
-    "zone": "au-dessus de la borne haute",
+    "zone": "non précisée",
     "direction": "baisse"
    },
    {
     "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
     "categorie": "Flux de capitaux",
-    "zone": "milieu de la fourchette",
+    "zone": "sous la borne basse",
     "direction": "baisse"
    },
    {
@@ -339,20 +366,20 @@
    {
     "nom_fr": "Part des capitaux « chauds »",
     "categorie": "Flux de capitaux",
-    "zone": "très au-dessus de la borne haute",
+    "zone": "au-dessus de la borne haute",
     "direction": "hausse"
    },
    {
     "nom_fr": "Part de l'offre en profit",
     "categorie": "Profits / pertes",
-    "zone": "bas de la fourchette",
-    "direction": "baisse"
+    "zone": "sous la borne basse",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Profit latent net (NUPL)",
     "categorie": "Profits / pertes",
-    "zone": "bas de la fourchette",
-    "direction": "baisse"
+    "zone": "sous la borne basse",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Profits réalisés / pertes réalisées",
@@ -362,11 +389,11 @@
    }
   ],
   "resume": {
-   "resume": "Selon Glassnode, le Bitcoin a subi une forte correction la semaine passée et évolue autour de 64 000 $, après un passage sous 63 000 $ ce week-end. La baisse a été portée par des ventes agressives au comptant comme sur les dérivés, et les fonds ETF américains sont restés vendeurs. Glassnode note toutefois que l'effet de levier a été largement purgé et que les acheteurs récents, désormais en moyenne en perte, concentrent la pression, ce qui laisse un marché moins encombré qu'une semaine plus tôt.",
+   "resume": "Selon Glassnode, le Bitcoin s'est stabilisé autour de 47 000 $ après le krach, avec une pointe vers 51 000 $ en milieu de semaine. Les produits dérivés restent prudents : les traders ne reprennent pas de levier et la demande de protection contre la baisse est très forte. Le fait marquant est le retour d'entrées nettes dans les ETF spot américains, une première depuis début novembre. En profondeur, Glassnode note toutefois que les capitaux continuent de sortir et que la majorité des pièces reste détenue à perte.",
    "points_cles": [
-    "Dynamique de prix et flux acheteurs en zone basse extrême, volume au comptant en zone haute",
-    "Levier des contrats à terme fortement réduit, demande de protection accrue sur les options",
-    "Pertes concentrées chez les détenteurs récents, ETF toujours vendeurs"
+    "Prix stabilisé vers 47 000 $, élan encore faible",
+    "Dérivés prudents : peu de levier, forte demande de protection",
+    "Retour des entrées dans les ETF, mais capitaux on-chain toujours en recul"
    ],
    "modele": "Claude (lecture hebdomadaire depuis le PC)"
   },
@@ -686,19 +713,19 @@
    "zone": "peur extrême"
   },
   "actualites": {
-   "n": 554,
-   "score_moyen": -0.097
+   "n": 630,
+   "score_moyen": -0.092
   },
   "themes": {
-   "Macro / Fed": 128,
-   "Institutionnels": 84,
-   "ETF": 54,
-   "Sécurité": 52,
-   "Technologie": 47,
-   "Dérivés": 35,
-   "Whales": 22,
-   "Mining": 19,
-   "Régulation": 16
+   "Macro / Fed": 147,
+   "Institutionnels": 104,
+   "ETF": 59,
+   "Sécurité": 57,
+   "Technologie": 50,
+   "Dérivés": 36,
+   "Whales": 24,
+   "Mining": 20,
+   "Régulation": 18
   },
   "titres_negatifs": [
    {
@@ -892,7 +919,7 @@
     "llm_importance": 0.8
    }
   ],
-  "lecture": "Fear & Greed à 6 (peur extrême), contre 6 il y a 7 jours. Ton des 554 titres de la semaine (notés par Gemini) : plutôt négatif. Thèmes dominants : Macro / Fed, Institutionnels, ETF. Le score d'actualité n'entre pas encore dans le calcul de la cible (pas d'historique suffisant pour le valider) ; il est fourni à titre qualitatif."
+  "lecture": "Fear & Greed à 6 (peur extrême), contre 6 il y a 7 jours. Ton des 630 titres de la semaine (notés par Gemini) : plutôt négatif. Thèmes dominants : Macro / Fed, Institutionnels, ETF. Le score d'actualité n'entre pas encore dans le calcul de la cible (pas d'historique suffisant pour le valider) ; il est fourni à titre qualitatif."
  },
  "semaine_passee": {
   "n": 7,

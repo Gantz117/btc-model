@@ -1,47 +1,47 @@
 {
- "titre": "BTC Market Pulse: Week 47",
- "lien": "https://research.glassnode.com/btc-market-pulse-week-47-2026/",
- "publie_le": "2026-11-16",
+ "titre": "BTC Market Pulse: Week 51",
+ "lien": "https://research.glassnode.com/btc-market-pulse-week-51-2026/",
+ "publie_le": "2026-12-14",
  "categories": {
   "Spot": {
    "niveau": "modéré",
-   "score": -0.67,
-   "n": 3,
-   "tendance": "en baisse"
+   "score": 0.0,
+   "n": 2,
+   "tendance": "en hausse"
   },
   "Contrats à terme": {
    "niveau": "modéré",
    "score": -0.67,
    "n": 3,
-   "tendance": "en baisse"
+   "tendance": "stable"
   },
   "Options": {
    "niveau": "modéré",
    "score": 0.0,
-   "n": 3,
-   "tendance": "en baisse"
+   "n": 2,
+   "tendance": "stable"
   },
   "ETF": {
-   "niveau": "bas",
-   "score": -1.5,
+   "niveau": "modéré",
+   "score": 0.5,
+   "n": 2,
+   "tendance": "en hausse"
+  },
+  "Activité du réseau": {
+   "niveau": "modéré",
+   "score": 0.0,
    "n": 2,
    "tendance": "en baisse"
   },
-  "Activité du réseau": {
+  "Flux de capitaux": {
    "niveau": "modéré",
    "score": 0.67,
    "n": 3,
    "tendance": "en baisse"
   },
-  "Flux de capitaux": {
-   "niveau": "élevé",
-   "score": 1.33,
-   "n": 3,
-   "tendance": "en baisse"
-  },
   "Profits / pertes": {
    "niveau": "bas",
-   "score": -1.33,
+   "score": -2.0,
    "n": 3,
    "tendance": "en baisse"
   }
@@ -51,28 +51,34 @@
    "nom_fr": "Momentum du prix",
    "categorie": "Spot",
    "zone": "sous la borne basse",
-   "direction": "baisse"
+   "direction": "hausse"
   },
   {
    "nom_fr": "Pression acheteuse au comptant (CVD)",
-   "categorie": "Spot",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Volume au comptant",
    "categorie": "Spot",
    "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
-   "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+   "nom_fr": "Open interest des contrats à terme",
    "categorie": "Contrats à terme",
    "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
-   "nom_fr": "Open interest des options",
+   "nom_fr": "Financement payé par les acheteurs à levier",
+   "categorie": "Contrats à terme",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+   "categorie": "Contrats à terme",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Écart de volatilité (implicite – réalisée)",
    "categorie": "Options",
    "zone": "sous la borne basse",
    "direction": "baisse"
@@ -84,15 +90,27 @@
    "direction": "hausse"
   },
   {
-   "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
+   "nom_fr": "Flux nets des ETF (semaine)",
    "categorie": "ETF",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Frais de transaction",
+   "categorie": "Activité du réseau",
    "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
-   "nom_fr": "Adresses actives",
+   "nom_fr": "Volume transféré (ajusté)",
    "categorie": "Activité du réseau",
    "zone": "au-dessus de la borne haute",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
+   "categorie": "Flux de capitaux",
+   "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
@@ -104,7 +122,19 @@
   {
    "nom_fr": "Part des capitaux « chauds »",
    "categorie": "Flux de capitaux",
-   "zone": "très au-dessus de la borne haute",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Part de l'offre en profit",
+   "categorie": "Profits / pertes",
+   "zone": "sous la borne basse",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Profit latent net (NUPL)",
+   "categorie": "Profits / pertes",
+   "zone": "sous la borne basse",
    "direction": "hausse"
   },
   {
@@ -119,48 +149,48 @@
    "nom_fr": "Momentum du prix",
    "categorie": "Spot",
    "zone": "sous la borne basse",
-   "direction": "baisse"
+   "direction": "hausse"
   },
   {
    "nom_fr": "Pression acheteuse au comptant (CVD)",
-   "categorie": "Spot",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Volume au comptant",
    "categorie": "Spot",
    "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
+   "nom_fr": "Volume au comptant",
+   "categorie": "Spot",
+   "zone": "non précisée",
+   "direction": "baisse"
+  },
+  {
    "nom_fr": "Open interest des contrats à terme",
    "categorie": "Contrats à terme",
-   "zone": "bas de la fourchette",
+   "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
    "nom_fr": "Financement payé par les acheteurs à levier",
    "categorie": "Contrats à terme",
-   "zone": "haut de la fourchette",
+   "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
    "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
    "categorie": "Contrats à terme",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Open interest des options",
    "categorie": "Options",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
+   "zone": "non précisée",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Écart de volatilité (implicite – réalisée)",
    "categorie": "Options",
-   "zone": "milieu de la fourchette",
+   "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
@@ -172,43 +202,43 @@
   {
    "nom_fr": "Flux nets des ETF (semaine)",
    "categorie": "ETF",
-   "zone": "non précisée",
+   "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
    "nom_fr": "Volume échangé des ETF (semaine)",
    "categorie": "ETF",
-   "zone": "bas de la fourchette",
+   "zone": "non précisée",
    "direction": "baisse"
   },
   {
    "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
    "categorie": "ETF",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
+   "zone": "bas de la fourchette",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Frais de transaction",
    "categorie": "Activité du réseau",
-   "zone": "bas de la fourchette",
+   "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
    "nom_fr": "Volume transféré (ajusté)",
    "categorie": "Activité du réseau",
-   "zone": "haut de la fourchette",
-   "direction": "hausse"
+   "zone": "au-dessus de la borne haute",
+   "direction": "baisse"
   },
   {
    "nom_fr": "Adresses actives",
    "categorie": "Activité du réseau",
-   "zone": "au-dessus de la borne haute",
+   "zone": "non précisée",
    "direction": "baisse"
   },
   {
    "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
    "categorie": "Flux de capitaux",
-   "zone": "milieu de la fourchette",
+   "zone": "sous la borne basse",
    "direction": "baisse"
   },
   {
@@ -220,20 +250,20 @@
   {
    "nom_fr": "Part des capitaux « chauds »",
    "categorie": "Flux de capitaux",
-   "zone": "très au-dessus de la borne haute",
+   "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
    "nom_fr": "Part de l'offre en profit",
    "categorie": "Profits / pertes",
-   "zone": "bas de la fourchette",
-   "direction": "baisse"
+   "zone": "sous la borne basse",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Profit latent net (NUPL)",
    "categorie": "Profits / pertes",
-   "zone": "bas de la fourchette",
-   "direction": "baisse"
+   "zone": "sous la borne basse",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Profits réalisés / pertes réalisées",
@@ -243,11 +273,11 @@
   }
  ],
  "resume": {
-  "resume": "Selon Glassnode, le Bitcoin a subi une forte correction la semaine passée et évolue autour de 64 000 $, après un passage sous 63 000 $ ce week-end. La baisse a été portée par des ventes agressives au comptant comme sur les dérivés, et les fonds ETF américains sont restés vendeurs. Glassnode note toutefois que l'effet de levier a été largement purgé et que les acheteurs récents, désormais en moyenne en perte, concentrent la pression, ce qui laisse un marché moins encombré qu'une semaine plus tôt.",
+  "resume": "Selon Glassnode, le Bitcoin s'est stabilisé autour de 47 000 $ après le krach, avec une pointe vers 51 000 $ en milieu de semaine. Les produits dérivés restent prudents : les traders ne reprennent pas de levier et la demande de protection contre la baisse est très forte. Le fait marquant est le retour d'entrées nettes dans les ETF spot américains, une première depuis début novembre. En profondeur, Glassnode note toutefois que les capitaux continuent de sortir et que la majorité des pièces reste détenue à perte.",
   "points_cles": [
-   "Dynamique de prix et flux acheteurs en zone basse extrême, volume au comptant en zone haute",
-   "Levier des contrats à terme fortement réduit, demande de protection accrue sur les options",
-   "Pertes concentrées chez les détenteurs récents, ETF toujours vendeurs"
+   "Prix stabilisé vers 47 000 $, élan encore faible",
+   "Dérivés prudents : peu de levier, forte demande de protection",
+   "Retour des entrées dans les ETF, mais capitaux on-chain toujours en recul"
   ],
   "modele": "Claude (lecture hebdomadaire depuis le PC)"
  },
