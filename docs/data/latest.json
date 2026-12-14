@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T01:17:28.274703+00:00",
+ "genere_le": "2026-12-14T08:00:10.899478+00:00",
  "regime": {
   "score": -0.923,
   "regime": "accumulation profonde",
@@ -9,7 +9,7 @@
  },
  "date_derniere_cloture": "2026-12-13",
  "prix_cloture_veille": 47570.5,
- "prix_spot": 47539.0,
+ "prix_spot": 47317.6,
  "volatilite_jour_pct": 4.69,
  "qualite_donnees": 1.0,
  "sources": {
@@ -19,35 +19,42 @@
   },
   "kraken": {
    "ok": true,
-   "spot": 47539.0
+   "spot": 47317.6
   },
   "bgeo:whales_10k": {
    "ok": true,
-   "last": "2026-12-12"
+   "last": "2026-12-12",
+   "cache": true
   },
   "bgeo:whales_1k_10k": {
    "ok": true,
-   "last": "2026-12-12"
+   "last": "2026-12-12",
+   "cache": true
   },
   "bgeo:sharks_100_1k": {
    "ok": true,
-   "last": "2026-12-12"
+   "last": "2026-12-12",
+   "cache": true
   },
   "bgeo:sopr": {
    "ok": true,
-   "last": "2026-12-07"
+   "last": "2026-12-07",
+   "cache": true
   },
   "bgeo:lth_netpos": {
    "ok": true,
-   "last": "2026-12-12"
+   "last": "2026-12-12",
+   "cache": true
   },
   "bgeo:funding_rate": {
    "ok": true,
-   "last": "2026-12-06"
+   "last": "2026-12-06",
+   "cache": true
   },
   "bgeo:etf_flow": {
    "ok": true,
-   "last": "2026-12-11"
+   "last": "2026-12-11",
+   "cache": true
   },
   "bgeo:sth_cost_basis": {
    "ok": true,
@@ -68,12 +75,12 @@
    "ok": true,
    "feeds_ok": 4,
    "feeds": 5,
-   "items": 164
+   "items": 161
   },
   "gemini": {
    "modele": "gemini-3.5-flash-lite",
    "ok": true,
-   "n_notes": 45
+   "n_notes": 34
   },
   "glassnode_pulse": {
    "erreurs": [
@@ -92,8 +99,10 @@
    "horizon_jours": 1,
    "prix_reference": 47570.5,
    "cible": 47567.0,
-   "bas_80": 46595.0,
-   "haut_80": 49457.0,
+   "bas_80": 46239.0,
+   "haut_80": 48932.0,
+   "ref_bas_80": 44797.0,
+   "ref_haut_80": 50516.0,
    "variation_pct": -0.01,
    "confiance": 43.6,
    "confiance_label": "faible",
@@ -122,8 +131,10 @@
    "horizon_jours": 7,
    "prix_reference": 47570.5,
    "cible": 47544.0,
-   "bas_80": 45268.0,
-   "haut_80": 53182.0,
+   "bas_80": 43864.0,
+   "haut_80": 51533.0,
+   "ref_bas_80": 40580.0,
+   "ref_haut_80": 55766.0,
    "variation_pct": -0.06,
    "confiance": 46.7,
    "confiance_label": "faible",
@@ -152,8 +163,10 @@
    "horizon_jours": 18,
    "prix_reference": 47570.5,
    "cible": 47795.0,
-   "bas_80": 46729.0,
-   "haut_80": 57764.0,
+   "bas_80": 42988.0,
+   "haut_80": 53139.0,
+   "ref_bas_80": 36867.0,
+   "ref_haut_80": 61381.0,
    "variation_pct": 0.47,
    "confiance": 55.4,
    "confiance_label": "moyenne",
@@ -428,13 +441,42 @@
   {
    "cle": "realized_price",
    "nom": "Prix réalisé (prix de revient moyen de tout le marché)",
-   "valeur": 50932.0,
-   "date": "2026-12-12",
+   "valeur": 50851.0,
+   "date": "2026-12-13",
    "source": "CoinMetrics",
-   "retard_jours": 1,
-   "ecart_pct": -6.6,
+   "retard_jours": 0,
+   "ecart_pct": -6.5,
    "position": "en dessous",
    "franchi_7j": null
   }
- ]
+ ],
+ "couverture_30j": {
+  "jour": {
+   "jours": 30,
+   "n": 30,
+   "cibles": 30,
+   "modele_pct": 67,
+   "reference_pct": 77,
+   "sorties_bas": 8,
+   "sorties_haut": 2
+  },
+  "mois": {
+   "jours": 30,
+   "n": 30,
+   "cibles": 1,
+   "modele_pct": 40,
+   "reference_pct": 53,
+   "sorties_bas": 18,
+   "sorties_haut": 0
+  },
+  "semaine": {
+   "jours": 30,
+   "n": 35,
+   "cibles": 5,
+   "modele_pct": 57,
+   "reference_pct": 66,
+   "sorties_bas": 14,
+   "sorties_haut": 1
+  }
+ }
 }

@@ -1,15 +1,16 @@
 {
  "date": "2026-12-14",
  "resume": [
-  "Le Bitcoin stagne autour de 48 000 $ alors que des craintes liées à la sécurité quantique et à la politique des banques centrales pèsent sur le sentiment du marché.",
-  "Malgré une série de baisses passées, ARK Invest identifie le passage du BTC sous son prix réalisé comme un signal potentiel de plancher, tandis que Michael Saylor maintient sa stratégie d'achat.",
-  "Le marché fait face à une échéance imminente d'options évaluée à environ 12 milliards de dollars pour Noël, incitant les traders à la prudence.",
-  "Des pressions macroéconomiques et des incertitudes persistent avec de potentielles décisions de taux directeurs de la BCE, de la BoJ et de la Fed."
+  "Les ETF Bitcoin américains enregistrent de nouvelles entrées de capitaux d'environ 571 millions de dollars, mettant fin à une série de six semaines de sorties nettes.",
+  "Les marchés font face à des signaux contradictoires avec des liquidations et une baisse de 62% de l'intérêt ouvert (Open Interest) sur Binance, ainsi qu'une baisse des réserves de certains détenteurs institutionnels ou étatiques comme le Bhoutan.",
+  "Des inquiétudes persistent concernant une faible demande aux États-Unis, des risques géopolitiques (Iran) et le spectre de ventes massives ou de capitulations.",
+  "Des mouvements importants liés à la sécurité quantique et au déplacement de fonds hors d'adresses vulnérables sont également signalés."
  ],
- "ton_global": -0.15,
+ "ton_global": -0.1,
  "evenements_a_surveiller": [
-  "Décisions de taux de la BCE et de la BoJ",
-  "Expiration des options sur le Bitcoin à Noël (environ 12 milliards de dollars)"
+  "Publication de l'indice des prix à la production (PPI) aux États-Unis",
+  "Décisions et annonces de la Banque centrale européenne (BCE)",
+  "Décisions et annonces de la Banque du Japon (BoJ)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }

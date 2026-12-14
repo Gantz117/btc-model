@@ -2,24 +2,27 @@
  "semaine": "2026-S51",
  "genere_le": "2026-12-14",
  "synthese_redigee": {
-  "titre": "Le Bitcoin sous pression macroéconomique : resserrement de la Fed, craintes quantiques et volatilité des ETF",
-  "synthese": "La semaine a été marquée par une forte volatilité pour le Bitcoin, qui évolue autour de 47 570 $, pénalisé par un contexte macroéconomique restrictif. La Réserve fédérale a relevé ses taux directeurs de 25 points de base, signalant un ton jugé hawkish et prévoyant de nouvelles hausses pour 2027 dans un contexte d'inflation persistante à 3,7 %. Ce durcissement monétaire, combiné à la force du dollar, a pesé lourdement sur les actifs risqués. Par ailleurs, des craintes liées à l'intelligence artificielle et à la sécurité quantique ont secoué les marchés, amplifiant les pressions vendeuses. Les données on-chain rappellent que les indicateurs et les flux d'ETF suivent souvent le prix plutôt qu'ils ne l'anticipent. Le marché fait face à des sorties de capitaux historiques sur les semaines précédentes, bien qu'un sursaut avec des flux entrants positifs ait été observé en fin de période, cassant une série de retraits. Les acheteurs récents et l'ensemble du marché subissent des pertes latentes importantes, le prix se situant nettement sous les prix de revient clés, notamment celui des acheteurs récents à 66 969 $ et le vrai coût du marché à 75 306 $, tandis que le prix réalisé s'établit à 50 932 $. Selon le Glassnode Market Pulse, les indicateurs majeurs montrent des signaux d'alerte et de faiblesse avec des pressions vendeuses sur le comptant et les dérivés, tout en confirmant une purge salutaire du levier. Les cibles chiffrées à court terme du modèle n'ont pas battu historiquement la prévision d'un prix inchangé, appelant à la prudence pour les investisseurs.",
+  "titre": "Le Bitcoin sous pression macroéconomique : entre resserrement de la Fed, craintes quantiques et retour des flux sur les ETF",
+  "synthese": "Le marché du Bitcoin a traversé une semaine intense, marquée par des tensions macroéconomiques et géopolitiques prononcées. Le prix s'établit à 47 570,5 $, s'inscrivant dans un régime d'accumulation profonde avec un score de -0,923. Le sentiment de peur extrême persiste avec un indice à 6, tandis que le multiple de Mayer inférieur à 0,8 et l'éloignement par rapport à la loi de puissance rappellent des zones de creux historiques. Sur le plan fondamental, la Réserve fédérale a relevé ses taux, combinée à une inflation jugée rigide à 3,7 %, entraînant une aversion au risque générale sur les marchés et une chute du Bitcoin sous la barre des 50 000 $. De surcroît, des inquiétudes liées à des failles potentielles de sécurité quantique et à des cessions d'actifs par certains acteurs institutionnels ont pesé sur le moral des investisseurs. Malgré ces vents contraires, le marché a assisté à un signal encourageant : les ETF Bitcoin au comptant américains ont enregistré 571 millions de dollars de flux nets entrants, mettant fin à une série de six semaines consécutives de sorties de capitaux. Le rapport Glassnode Market Pulse du 16 novembre soulignait une correction marquée avec un effet de levier purgé et des acheteurs récents en perte, confirmant une configuration où les indicateurs on-chain et ETF suivent généralement les mouvements de prix plutôt qu'ils ne les anticipent. Les prévisions chiffrées du modèle demeurent prudentes, sachant qu'elles n'ont historiquement pas surpassé la simple hypothèse d'un prix inchangé. Le prix évolue actuellement sous le prix de revient des acheteurs récents et sous le prix réalisé global, tout en restant exposé à de nouveaux risques d'options et de conjoncture internationale.",
   "facteurs_haussiers": [
-   "Retour ponctuel des flux entrants sur les ETF Bitcoin spot après plusieurs semaines de sorties nettes",
-   "Indicateur de peur extrême (Fear & Greed à 6) signalant historiquement des zones propices à un sentiment contrarien",
-   "Purge significative du levier sur le marché des dérivés selon Glassnode, laissant un écosystème moins encombré"
+   "Retour des flux nets positifs sur les ETF spot américains avec 571 millions de dollars enregistrés sur la semaine",
+   "Régime de marché en accumulation profonde et multiple de Mayer sous 0,8 historiquement associés à des zones de creux",
+   "Indicateur de peur extrême (Fear & Greed à 6) agissant souvent comme un signal contrarien de point bas local",
+   "Purge significative de l'effet de levier sur les marchés dérivés selon les données de Glassnode"
   ],
   "facteurs_baissiers": [
-   "Hausse des taux de la Fed et perspectives jugées agressives pour 2027 pesant sur les actifs risqués",
-   "Craintes persistantes concernant la sécurité quantique et l'impact de l'intelligence artificielle sur le secteur",
-   "Niveau du prix de Bitcoin situé sous les prix de revient majeurs, maintenant les acheteurs récents en situation de perte nette"
+   "Hausse des taux de la Fed et perspectives de resserrement additionnel pesant sur les actifs risqués",
+   "Inflation américaine persistante à 3,7 % et renforcement du dollar",
+   "Craintes liées à la sécurité quantique et à des ventes massives d'entités institutionnelles ou de mineurs subissant des revenus en berne",
+   "Prix du Bitcoin situé sous le prix de revient des acheteurs récents (66 969 $) et sous le prix réalisé (50 851 $)"
   ],
   "a_surveiller": [
-   "L'évolution des flux nets des ETF spot américains et leur pérennité après le rebond récent",
-   "La réaction du marché face aux échéances des options d'un montant important prévues pour les fêtes de fin d'année",
-   "Les indicateurs macroéconomiques à venir et les décisions des autres banques centrales (BCE, BoJ)"
+   "La persistance ou l'essoufflement des flux positifs sur les ETF spot",
+   "L'impact de l'expiration imminente des options de décembre sur la volatilité du marché",
+   "L'évolution de la politique monétaire de la Fed et les chiffres macroéconomiques à venir",
+   "Le comportement du marché face au seuil des prix de revient clés"
   ],
-  "coherence": "Les actualités macroéconomiques et les craintes géopolitiques ou technologiques rapportées concordent avec les indicateurs techniques et on-chain en berne, confirmant un régime d'accumulation profonde et des pertes latentes généralisées pour le marché.",
+  "coherence": "Les actualités macroéconomiques et les craintes de resserrement monétaire confirment la pression baissière observée sur le prix et les indicateurs de momentum, bien que le récent sursaut des flux d'ETF vienne contrebalancer modérément la tendance on-chain historiquement orientée à la baisse.",
   "modele": "gemini-3.5-flash-lite"
  },
  "prix_reference": 47570.5,
@@ -27,8 +30,8 @@
   "semaine": {
    "date_cible": "2026-12-20",
    "cible": 47544.0,
-   "bas_80": 45268.0,
-   "haut_80": 53182.0,
+   "bas_80": 43864.0,
+   "haut_80": 51533.0,
    "variation_pct": -0.06,
    "confiance": 46.7,
    "confiance_label": "faible",
@@ -41,8 +44,8 @@
   "mois": {
    "date_cible": "2026-12-31",
    "cible": 47795.0,
-   "bas_80": 46729.0,
-   "haut_80": 57764.0,
+   "bas_80": 42988.0,
+   "haut_80": 53139.0,
    "variation_pct": 0.47,
    "confiance": 55.4,
    "confiance_label": "moyenne",
@@ -60,8 +63,7 @@
   "Peur extrême : historiquement souvent proche de points bas locaux (signal contrarien).",
   "Flux nets des ETF spot (30 j, BTC) anormalement bas (z = -1.84).",
   "Prix en dessous du prix de revient des acheteurs récents (66 969 $, écart -29.0 %) : ils sont en perte en moyenne, d'où un risque de ventes à l'équilibre lors d'un rebond.",
-  "Glassnode Market Pulse (2026-11-16) : indicateurs en zone extrême : Momentum du prix (sous la borne basse) ; Pression acheteuse au comptant (CVD) (sous la borne basse) ; Volume au comptant (au-dessus de la borne haute) ; Pression acheteuse sur les perpétuels (CVD) (sous la borne basse).",
-  "Signaux des sous-modèles (semaine) : technique haussier, onchain haussier, sentiment haussier."
+  "Glassnode Market Pulse (2026-11-16) : indicateurs en zone extrême : Momentum du prix (sous la borne basse) ; Pression acheteuse au comptant (CVD) (sous la borne basse) ; Volume au comptant (au-dessus de la borne haute) ; Pression acheteuse sur les perpétuels (CVD) (sous la borne basse)."
  ],
  "cycle": {
   "jours_depuis_halving": 967,
@@ -106,11 +108,11 @@
   {
    "cle": "realized_price",
    "nom": "Prix réalisé (prix de revient moyen de tout le marché)",
-   "valeur": 50932.0,
-   "date": "2026-12-12",
+   "valeur": 50851.0,
+   "date": "2026-12-13",
    "source": "CoinMetrics",
-   "retard_jours": 1,
-   "ecart_pct": -6.6,
+   "retard_jours": 0,
+   "ecart_pct": -6.5,
    "position": "en dessous",
    "franchi_7j": null
   }
@@ -684,17 +686,17 @@
    "zone": "peur extrême"
   },
   "actualites": {
-   "n": 520,
-   "score_moyen": -0.099
+   "n": 554,
+   "score_moyen": -0.097
   },
   "themes": {
-   "Macro / Fed": 122,
-   "Institutionnels": 79,
-   "ETF": 50,
-   "Sécurité": 48,
-   "Technologie": 45,
-   "Dérivés": 32,
-   "Whales": 21,
+   "Macro / Fed": 128,
+   "Institutionnels": 84,
+   "ETF": 54,
+   "Sécurité": 52,
+   "Technologie": 47,
+   "Dérivés": 35,
+   "Whales": 22,
    "Mining": 19,
    "Régulation": 16
   },
@@ -750,16 +752,6 @@
   ],
   "titres_positifs": [
    {
-    "title": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNXlkSmJJNzVTSnB1a3FvQmRWQUc3dHhmUEl4dTg2dzIxOEliQnRMb2hGN09tTnpQaU81M0JOSjM1Q1FObnFzTG9YR0czTDAzWGp4UkpRc2VXUmpxZVdKQkQ3S0xSTXhIODZ0NkJvSnVuaHhrcU1sbFBkSDI1dE1IMWpSYTV0dE5GTHNJ?oc=5",
-    "source": "news.google.com",
-    "date": "2026-12-12",
-    "score": 0.981,
-    "tags": [
-     "ETF"
-    ]
-   },
-   {
     "title": "Bitcoin rebounds nearly 17% from local low after record capitulation - ForkLog",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbW1fdnZXdGdlajFfb0JzTExwc1VxTEMxdjlUcDRtNFNSX0tWMjRETmJCLTlyQ0FVN3JGWnVfUFBzZkE3NlZ5bllHd002WldlOVNDbloyUFBXcUtGdXZTZzhhTjhHNzhzRWY1bUliODB4RnJhY3ZFeEs5ajhXanNYa2dpQ0dEVE5UajFMM0NLcVpHZTM1LWc?oc=5",
     "source": "news.google.com",
@@ -796,6 +788,16 @@
     "tags": [
      "ETF"
     ]
+   },
+   {
+    "title": "US Spot Bitcoin ETFs Record $570.9M Inflows, Ending Six-Week Outflow Streak - Cryptonews.net",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54b2hfeXZ4Rm9QZU5NOGRINHk1YmJ0bXcwbXlzTGVSd0xrNlE5Z3ZKYk9rSzNEOGVnVTFDSXBqYUk5dElCX2JPUDdpM1JkMmZSU3ZnMVhWZlY?oc=5",
+    "source": "news.google.com",
+    "date": "2026-12-14",
+    "score": 0.6,
+    "tags": [
+     "ETF"
+    ]
    }
   ],
   "titres_importants": [
@@ -810,6 +812,29 @@
      "Institutionnels"
     ],
     "llm_importance": 0.9
+   },
+   {
+    "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+    "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+    "source": "cointelegraph.com",
+    "date": "2026-12-14",
+    "score": 0.6,
+    "tags": [
+     "ETF",
+     "Macro / Fed"
+    ],
+    "llm_importance": 0.8
+   },
+   {
+    "title": "US Spot Bitcoin ETFs Record $570.9M Inflows, Ending Six-Week Outflow Streak - Cryptonews.net",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54b2hfeXZ4Rm9QZU5NOGRINHk1YmJ0bXcwbXlzTGVSd0xrNlE5Z3ZKYk9rSzNEOGVnVTFDSXBqYUk5dElCX2JPUDdpM1JkMmZSU3ZnMVhWZlY?oc=5",
+    "source": "news.google.com",
+    "date": "2026-12-14",
+    "score": 0.6,
+    "tags": [
+     "ETF"
+    ],
+    "llm_importance": 0.8
    },
    {
     "title": "DW News. . A warning that AI could crack crypto security sent markets into a tailspin. But the bigger threat to digital assets may already be here: hacks, falling prices and a growing crisis of confidence. \n\n#dwbusiness - Facebook",
@@ -865,32 +890,9 @@
      "Macro / Fed"
     ],
     "llm_importance": 0.8
-   },
-   {
-    "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November",
-    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-below-47000",
-    "source": "bitcoinmagazine.com",
-    "date": "2026-12-11",
-    "score": -0.5,
-    "tags": [
-     "Macro / Fed",
-     "ETF"
-    ],
-    "llm_importance": 0.8
-   },
-   {
-    "title": "Bitcoin Price Slides Below $47,000 Overnight After Wall Street’s Worst Day Since November - Bitcoin Magazine",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xcXJWNTNGVnVvZVNnZGtZRnJVOHhIMFBKZl9ndjcxaWpxc2pBMHMzUXU2ak0ta0cxVFk1M1o1Q1cxMnlVNnN5OFJoa3AzeTJNVnJ4eFdjSks5cExDY1VvbGhIM3F3N3RsNF9lVmlycE1nWjlHZnpJ?oc=5",
-    "source": "news.google.com",
-    "date": "2026-12-11",
-    "score": -0.5,
-    "tags": [
-     "Macro / Fed"
-    ],
-    "llm_importance": 0.8
    }
   ],
-  "lecture": "Fear & Greed à 6 (peur extrême), contre 6 il y a 7 jours. Ton des 520 titres de la semaine (notés par Gemini) : plutôt négatif. Thèmes dominants : Macro / Fed, Institutionnels, ETF. Le score d'actualité n'entre pas encore dans le calcul de la cible (pas d'historique suffisant pour le valider) ; il est fourni à titre qualitatif."
+  "lecture": "Fear & Greed à 6 (peur extrême), contre 6 il y a 7 jours. Ton des 554 titres de la semaine (notés par Gemini) : plutôt négatif. Thèmes dominants : Macro / Fed, Institutionnels, ETF. Le score d'actualité n'entre pas encore dans le calcul de la cible (pas d'historique suffisant pour le valider) ; il est fourni à titre qualitatif."
  },
  "semaine_passee": {
   "n": 7,
