@@ -85,12 +85,13 @@ footer{margin-top:40px;color:var(--muted);font-size:12.5px}
   <p><b>1. Cycles et analyse technique.</b> Multiple de Mayer (prix / moyenne 200 jours), écart à la moyenne 200 semaines, écart à la loi de puissance (régression log-log du prix sur le temps, recalculée sans regarder le futur), phase du cycle de halving, momentum 7 à 180 jours, RSI journalier et hebdomadaire, croisement MM50/MM200, drawdown depuis l'ATH, régime de volatilité.</p>
   <p><b>2. Whales et on-chain.</b> Flux nets vers les exchanges, pics de dépôts, réserves des exchanges, MVRV, adresses actives, hashrate (CoinMetrics) et, si disponibles gratuitement, BTC détenus par les cohortes de whales, SOPR, position des détenteurs long terme (BGeometrics). Les flux nets des ETF spot américains (depuis janvier 2024) complètent ce pilier. Chaque variable passe un <b>test de causalité de Granger</b> sur 3 ans, dans les deux sens : la variable prévoit-elle le prix, et le prix prévoit-il la variable ? Seules celles qui améliorent significativement la prévision des rendements sont retenues dans le sous-modèle on-chain.</p>
   <p><b>3. Informations de marché (quali).</b> Indice Fear &amp; Greed et taux de financement des dérivés dans le modèle ; titres d'actualité (CoinDesk, Cointelegraph, Bitcoin Magazine, Decrypt, Google News) lus chaque jour par <b>Gemini</b> (impact probable, importance, thème, résumé du jour) — ou, sans clé API, par un lexique financier. Le lundi, Gemini rédige une synthèse qui croise ces actualités avec les indicateurs chiffrés. La note d'actualité s'accumule jour après jour ; elle n'entrera dans le calcul des cibles qu'après un an d'historique et si elle passe le test de causalité de Granger.</p></div>
-  <div class="card"><h3>Calcul de la cible et de la confiance</h3>
-  <p><b>Ce qui est affiché.</b> Au jour : seulement une fourchette (pas de cible, pas de direction), car aucun signal testé n'a battu « prix inchangé » à cet horizon. Semaine et mois : fourchette d'abord, cible médiane et confiance ensuite, avec les résultats historiques de chaque horizon sous la carte. Le régime de marché, plus robuste, est en tête de page.</p>
+  <div class="card"><h3>Calcul de la cible et de la fourchette</h3>
+  <p><b>Ce qui est affiché.</b> Pour chaque horizon : la fourchette 80 % du modèle, la fourchette de référence « volatilité simple », et la part des prix réels tombés dans la fourchette sur les 30 derniers jours. Semaine et mois : la cible médiane, très proche du prix actuel. Aucune direction n'est annoncée : sur l'historique comme depuis le lancement, le modèle n'a pas prévu le sens du marché mieux que le hasard. Le régime de marché, plus robuste, est en tête de page.</p>
   <p>Un modèle de <b>régression quantile</b> (gradient boosting) estime les quantiles 10 %, 50 % et 90 % du rendement à l'horizon exact (fin de journée, dimanche, fin de mois), normalisé par la volatilité. Trois sous-modèles (technique, on-chain, sentiment) servent à vérifier la cohérence des signaux.</p>
-  <p>Le backtest walk-forward calibre ensuite le modèle : la cible est <b>rapprochée de la prévision naïve</b> (« le prix ne bouge pas ») dans la proportion qui a historiquement minimisé l'erreur, et l'intervalle est élargi pour contenir réellement 80 % des prix observés.</p>
+  <p>Le backtest walk-forward calibre ensuite le modèle : la cible est <b>rapprochée de la prévision naïve</b> (« le prix ne bouge pas ») dans la proportion qui a historiquement minimisé l'erreur, et l'intervalle est élargi pour contenir réellement 80 % des prix observés. La fourchette est <b>symétrique</b> autour de la cible (même écart vers le haut et vers le bas, en échelle logarithmique) : avant le 14/12/2026, elle penchait vers le haut quand la baisse s'aggravait, ce qui a multiplié les sorties par le bas pendant la chute de novembre–décembre 2026 (réglage <code>FOURCHETTE_SYMETRIQUE</code> dans <code>src/config.py</code>).</p>
   <p><b>Régime de marché</b> : six indicateurs de valorisation long terme (loi de puissance, Mayer, MVRV, moyenne 200 semaines, drawdown, RSI hebdo) sont chacun convertis en percentile de leurs 4 dernières années, moyennés et lissés sur 14 jours. Le score va de −1 (accumulation profonde) à +1 (surchauffe). Il ne prédit pas le prix à court terme ; il situe le marché dans son cycle et son pouvoir discriminant n'apparaît qu'à 6–12 mois (onglet « Régime de marché »).</p>
-  <p><b>Indice de confiance</b> = probabilité, apprise sur l'historique, que le prix finisse du bon côté (hausse/baisse) par rapport au prix de référence. 50 = pile ou face. Il tient compte de la force du signal, de l'accord entre sous-modèles, du calme du marché, de l'horizon et de la qualité des données du jour.</p>
+  <p><b>Fourchette de référence « volatilité simple »</b> = prix actuel ± 1,28 fois la volatilité récente (la même que celle du modèle), sans aucune autre variable. Elle sert de témoin : si le modèle ne fait pas mieux qu'elle sur la durée (onglet « Fiabilité historique », colonne « Score »), ses variables n'apportent rien aux fourchettes.</p>
+  <p><b>Plus d'indice de confiance affiché.</b> Il restait entre 47 et 57 et le sens annoncé n'a pas été juste plus souvent qu'à pile ou face ; il est toujours calculé dans les fichiers (<code>latest.json</code>) mais n'est plus montré.</p>
   <p><b>Niveaux clés et Glassnode.</b> Les prix de revient moyens (acheteurs récents, coins actifs, ensemble du marché) et la lecture hebdomadaire du « BTC Market Pulse » de Glassnode (positions de 21 indicateurs, dont options et profits/pertes) servent de repères de lecture. Ils n'entrent pas dans la prévision tant qu'un test sur l'historique ne l'a pas justifié.</p>
   <div class="warn">Ce modèle est un outil d'aide à l'analyse, pas un conseil en investissement. Aucun modèle public et gratuit ne prévoit le prix du Bitcoin de façon fiable : consulte l'onglet « Fiabilité historique » avant de te fier à une cible.</div></div>
   </div>
@@ -120,22 +121,24 @@ function cards(L, B){
   const R = (B && B.resultats) || {};
   const hist = k => { const r = R[k]; if (!r) return '';
     const g = r.gain_vs_naif_pct;
-    return `<p class="meta" style="margin:10px 0 0">Historique (${esc(B.periode_evaluation)}) : direction juste ${fmt(r.direction_ok_pct,0)} % (hausse dans ${fmt(r.taux_hausse_pct,0)} % des cas), fourchette respectée ${fmt(r.couverture_80_pct,0)} %, cible ${g>0?'meilleure':'pas meilleure'} que « prix inchangé » (${pct(g)}).</p>`; };
+    const ref = r.couverture_reference_pct != null ? ` (référence ${fmt(r.couverture_reference_pct,0)} %)` : '';
+    return `<p class="meta" style="margin:10px 0 0">Historique (${esc(B.periode_evaluation)}) : fourchette respectée ${fmt(r.couverture_80_pct,0)} %${ref}, cible ${g>0?'meilleure':'pas meilleure'} que « prix inchangé » (${pct(g)}).</p>`; };
+  const recent = k => { const c = (L.couverture_30j || {})[k]; if (!c || !c.n) return '';
+    const bad = c.modele_pct < 70;
+    return `<p class="meta" style="margin:8px 0 0">${bad ? '<b class="down">⚠ </b>' : ''}30 derniers jours : prix dans la fourchette <b class="${bad?'down':''}">${fmt(c.modele_pct,0)} %</b> (référence ${fmt(c.reference_pct,0)} %), ${c.sorties_bas} sortie${c.sorties_bas>1?'s':''} par le bas, ${c.sorties_haut} par le haut · ${c.cibles} date${c.cibles>1?'s':''} cible${c.cibles>1?'s':''}${c.cibles<5?' : trop peu pour conclure':''}.</p>`; };
   $('#cards').innerHTML = ['jour','semaine','mois'].map(k => {
     const p = L.predictions[k];
     const lo = 100*(p.bas_80/p.prix_reference-1), hi = 100*(p.haut_80/p.prix_reference-1);
     const range = `<div class="target" style="font-size:26px">${fmt(p.bas_80)} – ${fmt(p.haut_80)} $</div>
-      <div class="range">Fourchette 80 % : <span class="down">${pct(lo,1)}</span> / <span class="up">${pct(hi,1)}</span> autour de ${usd(p.prix_reference)}</div>`;
+      <div class="range">Fourchette 80 % : <span class="down">${pct(lo,1)}</span> / <span class="up">${pct(hi,1)}</span> autour de ${usd(p.prix_reference)}</div>
+      ${p.ref_bas_80 ? `<div class="range">Référence volatilité simple : ${fmt(p.ref_bas_80)} – ${fmt(p.ref_haut_80)} $</div>` : ''}`;
     if (k === 'jour' || p.cible_affichee === false) {
       return `<div class="card"><h3>${NAMES[k]} · ${dfr(p.date_cible)}</h3>${range}
-        <p class="lead" style="margin-top:12px">Pas de cible chiffrée ni de direction : à 1 jour, le modèle n'a jamais fait mieux que « prix inchangé ». Seule la fourchette est fiable.</p>${hist(k)}</div>`;
+        <p class="lead" style="margin-top:12px">Pas de cible chiffrée ni de direction : à 1 jour, le modèle n'a jamais fait mieux que « prix inchangé ». Seule la fourchette est utile.</p>${recent(k)}${hist(k)}</div>`;
     }
-    const cls = p.variation_pct>=0?'up':'down', w = Math.max(0, Math.min(100, p.confiance));
     return `<div class="card"><h3>${NAMES[k]} · ${dfr(p.date_cible)}</h3>${range}
-      <div style="margin-top:8px;font-size:14px">Cible médiane <b>${usd(p.cible)}</b> <span class="chg ${cls}">${pct(p.variation_pct,2)}</span></div>
-      <div class="conf"><div style="display:flex;justify-content:space-between;font-size:13px"><span>Confiance <b>${fmt(p.confiance,0)}</b>/100</span><span class="meta">${p.confiance_label} · proba. ${p.direction} ${fmt(p.confiance,0)} %</span></div>
-      <div class="bar"><i style="width:${w}%"></i><b title="50 = pile ou face"></b></div></div>
-      <div class="chips">${Object.entries(p.signaux).map(([g,s])=>`<span class="chip ${s}">${g} : ${s}</span>`).join('')}</div>${hist(k)}</div>`;
+      <div style="margin-top:8px;font-size:14px">Cible médiane <b>${usd(p.cible)}</b> <span class="meta">(${pct(p.variation_pct,2)})</span></div>
+      <p class="lead" style="margin-top:8px">Direction : pas de signal fiable. Le modèle n'a pas prévu le sens du marché mieux que le hasard ; la cible reste proche du prix actuel.</p>${recent(k)}${hist(k)}</div>`;
   }).join('');
 }
 
@@ -176,8 +179,8 @@ function weekPanel(W){
   $('#week').innerHTML = redige + pulseBlock(W.glassnode_pulse) + `
   <div class="card"><h3>Synthèse ${esc(W.semaine)} · générée le ${dfr(W.genere_le)}</h3>
     <div class="grid2" style="margin-top:8px">
-     <div><b>Cible fin de semaine</b> (${dfr(W.previsions.semaine.date_cible)}) : ${usd(W.previsions.semaine.cible)} <span class="chg ${W.previsions.semaine.variation_pct>=0?'up':'down'}">${pct(W.previsions.semaine.variation_pct,2)}</span>, confiance ${fmt(W.previsions.semaine.confiance,0)} (${W.previsions.semaine.confiance_label})<br>
-     <b>Cible fin de mois</b> (${dfr(W.previsions.mois.date_cible)}) : ${usd(W.previsions.mois.cible)} <span class="chg ${W.previsions.mois.variation_pct>=0?'up':'down'}">${pct(W.previsions.mois.variation_pct,2)}</span>, confiance ${fmt(W.previsions.mois.confiance,0)} (${W.previsions.mois.confiance_label})</div>
+     <div><b>Fourchette fin de semaine</b> (${dfr(W.previsions.semaine.date_cible)}) : ${fmt(W.previsions.semaine.bas_80)} – ${fmt(W.previsions.semaine.haut_80)} $ (cible ${usd(W.previsions.semaine.cible)})<br>
+     <b>Fourchette fin de mois</b> (${dfr(W.previsions.mois.date_cible)}) : ${fmt(W.previsions.mois.bas_80)} – ${fmt(W.previsions.mois.haut_80)} $ (cible ${usd(W.previsions.mois.cible)})</div>
      <div><b>Points d'attention</b><ul class="pts">${W.points_attention.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>
     </div></div>
   <div class="grid2" style="margin-top:14px">
@@ -207,9 +210,9 @@ function weekPanel(W){
 }
 
 function statsTable(S){
-  return `<div class="tblwrap"><table><tr><th>Horizon</th><th class="n">Nb</th><th class="n">Erreur modèle</th><th class="n">Erreur naïve</th><th class="n">Gain vs naïf</th><th class="n">Direction juste</th><th class="n">Taux de hausse</th><th class="n">Dans l'intervalle 80 %</th><th class="n">Confiance moy.</th></tr>
-  ${['jour','semaine','mois'].filter(k=>S[k]).map(k=>{const s=S[k];return `<tr><td>${NAMES[k]}</td><td class="n">${s.n}</td><td class="n">${fmt(s.mape_modele,2)} %</td><td class="n">${fmt(s.mape_naif,2)} %</td><td class="n ${s.gain_vs_naif_pct>0?'up':'down'}">${pct(s.gain_vs_naif_pct)}</td><td class="n">${fmt(s.direction_ok_pct,1)} %</td><td class="n">${fmt(s.taux_hausse_pct,1)} %</td><td class="n">${fmt(s.couverture_80_pct,1)} %</td><td class="n">${fmt(s.confiance_moyenne,0)}</td></tr>`}).join('')}</table></div>
-  <p class="meta">Erreur = écart absolu moyen entre la cible et le prix réel. « Naïf » = on prédit que le prix ne bouge pas. « Taux de hausse » = part des cas où le prix a monté (à comparer à « Direction juste »).</p>`;
+  return `<div class="tblwrap"><table><tr><th>Horizon</th><th class="n">Nb</th><th class="n">Erreur modèle</th><th class="n">Erreur naïve</th><th class="n">Gain vs naïf</th><th class="n">Direction juste</th><th class="n">Taux de hausse</th><th class="n">Dans l'intervalle 80 %</th><th class="n">Sorties bas / haut</th><th class="n">Référence 80 %</th><th class="n">Score modèle / réf.</th></tr>
+  ${['jour','semaine','mois'].filter(k=>S[k]).map(k=>{const s=S[k];return `<tr><td>${NAMES[k]}</td><td class="n">${s.n}</td><td class="n">${fmt(s.mape_modele,2)} %</td><td class="n">${fmt(s.mape_naif,2)} %</td><td class="n ${s.gain_vs_naif_pct>0?'up':'down'}">${pct(s.gain_vs_naif_pct)}</td><td class="n">${fmt(s.direction_ok_pct,1)} %</td><td class="n">${fmt(s.taux_hausse_pct,1)} %</td><td class="n">${fmt(s.couverture_80_pct,1)} %</td><td class="n">${s.sorties_bas_pct!=null?fmt(s.sorties_bas_pct,0)+' / '+fmt(s.sorties_haut_pct,0)+' %':'—'}</td><td class="n">${s.couverture_reference_pct!=null?fmt(s.couverture_reference_pct,1)+' %':'—'}</td><td class="n">${s.score_fourchette!=null?fmt(s.score_fourchette,2)+(s.score_reference!=null?' / '+fmt(s.score_reference,2):''):'—'}</td></tr>`}).join('')}</table></div>
+  <p class="meta">Erreur = écart absolu moyen entre la cible et le prix réel. « Naïf » = on prédit que le prix ne bouge pas. « Taux de hausse » = part des cas où le prix a monté (à comparer à « Direction juste »). « Référence 80 % » = part des prix dans la fourchette « volatilité simple ». « Score » = perte des quantiles 10/50/90 en % du prix : plus bas = meilleure fourchette ; si le modèle n'a pas un score plus bas que la référence, ses variables n'améliorent pas les fourchettes.</p>`;
 }
 
 
