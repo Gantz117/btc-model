@@ -99,6 +99,20 @@ def label(conf):
     return "élevée" if conf >= 58 else ("moyenne" if conf >= 53 else "faible")
 
 
+Z80 = 1.2816   # quantile 90 % de la loi normale : fourchette 80 % de référence = ±1,28 écart-type
+
+
+def band(z10, z50, z90, k, c):
+    """Fourchette calibrée, en unités de volatilité : médiane rapprochée du prix (facteur k), largeur
+    multipliée par c. Si C.FOURCHETTE_SYMETRIQUE, même demi-largeur vers le haut et vers le bas (moyenne
+    des deux côtés estimés par le modèle) ; sinon, largeurs haute et basse du modèle."""
+    m = k * z50
+    if C.FOURCHETTE_SYMETRIQUE:
+        hw = c * (z90 - z10) / 2
+        return m - hw, m + hw
+    return m - c * (z50 - z10), m + c * (z90 - z50)
+
+
 def apply_calibration(q, h, calib):
     """Rétrécit la médiane vers la marche aléatoire (facteur k) et ajuste la largeur de l'intervalle
     (facteur c) pour que, historiquement, 80 % des prix réalisés tombent dedans."""
@@ -107,5 +121,5 @@ def apply_calibration(q, h, calib):
     if calib and key in calib.get("horizons", {}):
         k, c = calib["horizons"][key]["k"], calib["horizons"][key]["c"]
     q10, q50, q90 = q
-    m = k * q50
-    return np.array([m - c * (q50 - q10), m, m + c * (q90 - q50)])
+    lo, hi = band(q10, q50, q90, k, c)
+    return np.array([lo, k * q50, hi])
