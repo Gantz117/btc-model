@@ -1,15 +1,15 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "resume": [
-  "Le Bitcoin a glissé sous la barre des 47 000 dollars, pénalisé par des pressions macroéconomiques et des anticipations de nouvelles hausses de taux de la Réserve fédérale.",
-  "Malgré la baisse des prix et une perte de valeur du portefeuille, la stratégie d'achat se poursuit avec des acquisitions continues de Bitcoin par Strategy (MicroStrategy) et Strive.",
-  "Les flux des ETF affichent des signaux contrastés, entre des entrées notables de capitaux et une cassure de dynamique de court terme face au repli du marché.",
-  "Des failles de sécurité et des fuites de données ont été signalées chez le fabricant de portefeuilles Trezor, touchant un nombre important de clients."
+  "Le Bitcoin subit une correction marquée avec une chute des prix sous les 45 000 dollars, effaçant les gains de décembre et déclenchant d'importantes liquidations.",
+  "La pression vendeuse est alimentée par des facteurs macroéconomiques, notamment un indice du dollar fort, des craintes liées aux taux de la Fed et aux décisions de la BoJ.",
+  "Les actions liées au crypto-actif ainsi que les structures institutionnelles subissent de plein fouet cette baisse des cours.",
+  "Des signaux techniques et des mouvements de portefeuilles dormants ou de baleines maintiennent la prudence, tandis que des discussions émergent sur la sécurité post-quantique du réseau."
  ],
- "ton_global": -0.3,
+ "ton_global": -0.7,
  "evenements_a_surveiller": [
-  "Discours de responsables de la Fed cette semaine",
-  "Décision de taux de la Banque du Japon (BoJ) cette semaine"
+  "Discours clés de la Fed cette semaine",
+  "Décision de politique monétaire de la BoJ (Banque du Japon)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
