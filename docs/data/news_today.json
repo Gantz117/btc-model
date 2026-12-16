@@ -1,15 +1,12 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "resume": [
-  "Le Bitcoin subit une correction marquée avec une chute des prix sous les 45 000 dollars, effaçant les gains de décembre et déclenchant d'importantes liquidations.",
-  "La pression vendeuse est alimentée par des facteurs macroéconomiques, notamment un indice du dollar fort, des craintes liées aux taux de la Fed et aux décisions de la BoJ.",
-  "Les actions liées au crypto-actif ainsi que les structures institutionnelles subissent de plein fouet cette baisse des cours.",
-  "Des signaux techniques et des mouvements de portefeuilles dormants ou de baleines maintiennent la prudence, tandis que des discussions émergent sur la sécurité post-quantique du réseau."
+  "Chute marquée du cours du Bitcoin sous les seuils des 45 000 $ et 44 000 $, s'accompagnant de liquidations massives chez les investisseurs.",
+  "Sorties nettes importantes sur les ETF Bitcoin Spot (ex. 289 millions de dollars de retraits sur une journée) et pressions vendeuses liées aux actions technologiques et à la vigueur du dollar.",
+  "Difficultés financières et opérationnelles rapportées chez les grands détenteurs institutionnels et corporate, notamment autour des structures de financement de Strategy (MSTR).",
+  "Incidents de sécurité et vulnérabilités techniques relevés (notamment un bug de nombre aléatoire sur les clés Taproot affectant Ledger et plusieurs applications)."
  ],
- "ton_global": -0.7,
- "evenements_a_surveiller": [
-  "Discours clés de la Fed cette semaine",
-  "Décision de politique monétaire de la BoJ (Banque du Japon)"
- ],
+ "ton_global": -0.75,
+ "evenements_a_surveiller": [],
  "modele": "gemini-3.5-flash-lite"
 }
