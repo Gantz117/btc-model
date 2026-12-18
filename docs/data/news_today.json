@@ -1,14 +1,12 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "resume": [
-  "Forte pression baissière sur le Bitcoin, qui évolue sous la zone des 44K$-45K$ avec des sorties massives sur les ETF dépassant le milliard de dollars.",
-  "Le marché subit une vague de liquidations de positions longues et une peur extrême, tandis que des craintes persistent sur la politique monétaire de la Fed (anticipations de hausses de taux) et la force du dollar.",
-  "Les difficultés financières et opérationnelles touchent des acteurs institutionnels majeurs (pertes de Strategy, risques de vente par Gemini, craintes sur le niveau support des 40K$).",
-  "Des inquiétudes ponctuelles liées à la sécurité quantique et à l'intelligence artificielle ont également émergé, bien que jugées sans menace immédiate par certains experts."
+  "Le Bitcoin subit des pressions macroéconomiques mondiales accrues suite aux hausses de taux de la Banque du Japon et de la Banque centrale européenne.",
+  "Des inquiétudes persistantes pèsent sur la sécurité cryptographique et les menaces quantiques, bien que des propositions de mise à niveau comme 'Waystone' soient avancées par les développeurs.",
+  "Plusieurs ventes notables d'actifs par des entreprises (comme GameStop) et des avertissements d'institutionnels entretiennent un climat de prudence malgré un timide rebond du BTC au-dessus de 45 000 $.",
+  "Sur le plan réglementaire et juridique, Block (Cash App) écope d'une amende importante liée à des failles anti-blanchiment, tandis que la SEC clarifie favorablement les prêts onchain décentralisés."
  ],
- "ton_global": -0.6,
- "evenements_a_surveiller": [
-  "Fin d'année 2026 (tests potentiels du support des 40 000 $)"
- ],
+ "ton_global": -0.25,
+ "evenements_a_surveiller": [],
  "modele": "gemini-3.5-flash-lite"
 }
