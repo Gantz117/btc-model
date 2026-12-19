@@ -1,12 +1,15 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "resume": [
-  "Le Bitcoin subit des pressions macroéconomiques mondiales accrues suite aux hausses de taux de la Banque du Japon et de la Banque centrale européenne.",
-  "Des inquiétudes persistantes pèsent sur la sécurité cryptographique et les menaces quantiques, bien que des propositions de mise à niveau comme 'Waystone' soient avancées par les développeurs.",
-  "Plusieurs ventes notables d'actifs par des entreprises (comme GameStop) et des avertissements d'institutionnels entretiennent un climat de prudence malgré un timide rebond du BTC au-dessus de 45 000 $.",
-  "Sur le plan réglementaire et juridique, Block (Cash App) écope d'une amende importante liée à des failles anti-blanchiment, tandis que la SEC clarifie favorablement les prêts onchain décentralisés."
+  "Le Bitcoin repasse au-dessus de 47 000 $ après une période de peur prolongée et un net rebond par rapport aux creux de la semaine.",
+  "Les flux des ETF affichent des sorties massives et des pertes réalisées records, tandis que des banques comme Citi réduisent leurs objectifs de prix en évoquant notamment des craintes liées au quantique.",
+  "La décision de la Banque du Japon (BOJ) de relever ses taux à un plus haut sur 31 ans pèse sur le marché et coïncide avec des liquidations importantes de plus de 500 millions de dollars.",
+  "Aux États-Unis, une règle finale autorise les investissements en cryptomonnaies dans les régimes de retraite, offrant une perspective réglementaire positive à long terme."
  ],
- "ton_global": -0.25,
- "evenements_a_surveiller": [],
+ "ton_global": -0.15,
+ "evenements_a_surveiller": [
+  "July (mentionné par JPMorgan / Dimon pour des échéances de positionnement)",
+  "Christmas 2026 (échéance de prédiction de prix pour les 50 000 $)"
+ ],
  "modele": "gemini-3.5-flash-lite"
 }
