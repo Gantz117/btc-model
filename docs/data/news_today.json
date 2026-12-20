@@ -1,15 +1,15 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "resume": [
-  "Le Bitcoin repasse au-dessus de 47 000 $ après une période de peur prolongée et un net rebond par rapport aux creux de la semaine.",
-  "Les flux des ETF affichent des sorties massives et des pertes réalisées records, tandis que des banques comme Citi réduisent leurs objectifs de prix en évoquant notamment des craintes liées au quantique.",
-  "La décision de la Banque du Japon (BOJ) de relever ses taux à un plus haut sur 31 ans pèse sur le marché et coïncide avec des liquidations importantes de plus de 500 millions de dollars.",
-  "Aux États-Unis, une règle finale autorise les investissements en cryptomonnaies dans les régimes de retraite, offrant une perspective réglementaire positive à long terme."
+  "Le Bitcoin a retesté brièvement la zone des 47 000 $, soutenu par des espoirs de rallye de Noël et des signaux techniques de reprise, tout en faisant face à une pression vendeuse persistante.",
+  "Plusieurs analystes et prévisions affichent un sentiment contrasté, évoquant des cibles baissières prononcées pour 2027 (notamment l'appel de Mike McGlone à 10 000 $) aux côtés de perspectives saisonnières plus optimistes à court terme.",
+  "Des sorties de fonds sur les ETF et des flux de gros volumes en sortie d'exchange (sorties nettes notables) marquent l'activité récente des investisseurs institutionnels et des baleines.",
+  "Les préoccupations sécuritaires et quantiques (anxiété liée à la cryptographie) ainsi que des contraintes énergétiques et réglementaires continuent d'alimenter un climat de prudence."
  ],
- "ton_global": -0.15,
+ "ton_global": -0.1,
  "evenements_a_surveiller": [
-  "July (mentionné par JPMorgan / Dimon pour des échéances de positionnement)",
-  "Christmas 2026 (échéance de prédiction de prix pour les 50 000 $)"
+  "Fin d'année 2026 et risque historique de baisse durant la dernière semaine de décembre",
+  "Échéances technologiques et de résistance quantique prévues pour 2027"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
