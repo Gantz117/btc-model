@@ -1,41 +1,41 @@
 {
- "titre": "BTC Market Pulse: Week 51",
- "lien": "https://research.glassnode.com/btc-market-pulse-week-51-2026/",
- "publie_le": "2026-12-14",
+ "titre": "BTC Market Pulse: Week 52",
+ "lien": "https://research.glassnode.com/btc-market-pulse-week-52-2026/",
+ "publie_le": "2026-12-21",
  "indicateurs": [
   {
    "nom": "Price Momentum",
-   "zones": "below its low band",
+   "zones": "",
    "verbe": "increased"
   },
   {
    "nom": "Spot CVD",
-   "zones": "above its high band",
+   "zones": "below its low band",
    "verbe": "increased"
   },
   {
    "nom": "Spot Volume",
-   "zones": "",
-   "verbe": "decreased"
+   "zones": "middle of its range",
+   "verbe": "increased"
   },
   {
    "nom": "Futures Open Interest",
-   "zones": "below its low band",
-   "verbe": "decreased"
-  },
-  {
-   "nom": "Long-Side Funding Payment",
-   "zones": "below its low band",
-   "verbe": "decreased"
-  },
-  {
-   "nom": "Perpetual CVD",
    "zones": "above its high band",
    "verbe": "increased"
   },
   {
-   "nom": "Options Open Interest",
+   "nom": "Long-Side Funding Payment",
+   "zones": "below its low band ; lower part of the range",
+   "verbe": "increased"
+  },
+  {
+   "nom": "Perpetual CVD",
    "zones": "",
+   "verbe": "decreased"
+  },
+  {
+   "nom": "Options Open Interest",
+   "zones": "above its high band",
    "verbe": "increased"
   },
   {
@@ -46,22 +46,22 @@
   {
    "nom": "Options 25-Delta Skew",
    "zones": "above its high band",
-   "verbe": "increased"
+   "verbe": "decreased"
   },
   {
    "nom": "US Spot ETF Netflow (Weekly)",
-   "zones": "above its high band",
-   "verbe": "increased"
-  },
-  {
-   "nom": "US Spot ETF Trade Volume (Weekly)",
    "zones": "",
    "verbe": "decreased"
   },
   {
+   "nom": "US Spot ETF Trade Volume (Weekly)",
+   "zones": "below its low band",
+   "verbe": "decreased"
+  },
+  {
    "nom": "US Spot ETF MVRV",
-   "zones": "above its low band",
-   "verbe": "increased"
+   "zones": "below its low band ; lower part of the range",
+   "verbe": "decreased"
   },
   {
    "nom": "Total Fee Volume",
@@ -70,13 +70,13 @@
   },
   {
    "nom": "Entity-Adjusted Transfer Volume",
-   "zones": "above its high band",
+   "zones": "",
    "verbe": "decreased"
   },
   {
    "nom": "Daily Active Address Count",
    "zones": "",
-   "verbe": "decreased"
+   "verbe": "increased"
   },
   {
    "nom": "Realized Cap Change (Monthly)",
@@ -96,7 +96,7 @@
   {
    "nom": "Percent Supply in Profit",
    "zones": "below its low band",
-   "verbe": "increased"
+   "verbe": "decreased"
   },
   {
    "nom": "Net Unrealized Profit to Loss Ratio",
@@ -106,17 +106,17 @@
   {
    "nom": "Realized Profit to Loss Ratio",
    "zones": "below its low band",
-   "verbe": "decreased"
+   "verbe": "increased"
   }
  ],
  "resume": {
-  "resume": "Selon Glassnode, le Bitcoin s'est stabilisé autour de 47 000 $ après le krach, avec une pointe vers 51 000 $ en milieu de semaine. Les produits dérivés restent prudents : les traders ne reprennent pas de levier et la demande de protection contre la baisse est très forte. Le fait marquant est le retour d'entrées nettes dans les ETF spot américains, une première depuis début novembre. En profondeur, Glassnode note toutefois que les capitaux continuent de sortir et que la majorité des pièces reste détenue à perte.",
+  "resume": "Selon Glassnode, le Bitcoin a reculé cette semaine vers 45 000 $, après un passage sous 43 000 $ mercredi et un rebond de week-end qui n'a pas tenu. Les positions sur les dérivés continuent pourtant de grossir, les traders ajoutant de l'exposition pendant la baisse, tandis que les ETF spot américains sont repassés en sorties nettes. Sur la chaîne, l'activité payante est au plus bas depuis des années alors que le nombre d'adresses actives reste élevé. Glassnode souligne enfin que la base de détenteurs continue de se renouveler, que les capitaux sortent à un rythme inédit et que la plupart des pièces sont détenues à perte.",
   "points_cles": [
-   "Prix stabilisé vers 47 000 $, élan encore faible",
-   "Dérivés prudents : peu de levier, forte demande de protection",
-   "Retour des entrées dans les ETF, mais capitaux on-chain toujours en recul"
+   "Prix en repli vers 45 000 $, rebond sans conviction",
+   "Levier et positions sur options en forte hausse malgré la baisse",
+   "Sorties des ETF et capitaux on-chain toujours en recul"
   ],
   "modele": "Claude (lecture hebdomadaire depuis le PC)"
  },
- "lu_le": "2026-12-14"
+ "lu_le": "2026-12-21"
 }
