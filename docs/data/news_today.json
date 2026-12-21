@@ -1,15 +1,15 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "resume": [
-  "Le Bitcoin a retesté brièvement la zone des 47 000 $, soutenu par des espoirs de rallye de Noël et des signaux techniques de reprise, tout en faisant face à une pression vendeuse persistante.",
-  "Plusieurs analystes et prévisions affichent un sentiment contrasté, évoquant des cibles baissières prononcées pour 2027 (notamment l'appel de Mike McGlone à 10 000 $) aux côtés de perspectives saisonnières plus optimistes à court terme.",
-  "Des sorties de fonds sur les ETF et des flux de gros volumes en sortie d'exchange (sorties nettes notables) marquent l'activité récente des investisseurs institutionnels et des baleines.",
-  "Les préoccupations sécuritaires et quantiques (anxiété liée à la cryptographie) ainsi que des contraintes énergétiques et réglementaires continuent d'alimenter un climat de prudence."
+  "Le marché fait face à une pression vendeuse persistante, marquée par des sorties de capitaux sur les ETF et des craintes macroéconomiques.",
+  "L'échéance massive d'options Bitcoin (9,8 milliards de dollars) prévue pour Noël constitue un risque majeur de volatilité à court terme.",
+  "Des spéculations sur un mouvement potentiel des fonds de Satoshi Nakamoto ajoutent une incertitude psychologique sur le marché.",
+  "Les préoccupations croissantes concernant la sécurité face à l'IA et la fragilité du secteur bancaire pèsent sur le sentiment global des investisseurs."
  ],
- "ton_global": -0.1,
+ "ton_global": -0.4,
  "evenements_a_surveiller": [
-  "Fin d'année 2026 et risque historique de baisse durant la dernière semaine de décembre",
-  "Échéances technologiques et de résistance quantique prévues pour 2027"
+  "Expiration des options Bitcoin (9,8 milliards de dollars) le 25 décembre 2026",
+  "Publication des données PCE aux États-Unis"
  ],
- "modele": "gemini-3.5-flash-lite"
+ "modele": "gemini-3.1-flash-lite"
 }
