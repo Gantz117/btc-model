@@ -1,182 +1,60 @@
 {
- "titre": "BTC Market Pulse: Week 51",
- "lien": "https://research.glassnode.com/btc-market-pulse-week-51-2026/",
- "publie_le": "2026-12-14",
+ "titre": "BTC Market Pulse: Week 52",
+ "lien": "https://research.glassnode.com/btc-market-pulse-week-52-2026/",
+ "publie_le": "2026-12-21",
  "categories": {
   "Spot": {
-   "niveau": "modéré",
-   "score": 0.0,
+   "niveau": "bas",
+   "score": -1.0,
    "n": 2,
-   "tendance": "en hausse"
+   "tendance": "en baisse"
   },
   "Contrats à terme": {
-   "niveau": "modéré",
-   "score": -0.67,
-   "n": 3,
-   "tendance": "stable"
-  },
-  "Options": {
-   "niveau": "modéré",
-   "score": 0.0,
-   "n": 2,
-   "tendance": "stable"
-  },
-  "ETF": {
    "niveau": "modéré",
    "score": 0.5,
    "n": 2,
    "tendance": "en hausse"
   },
-  "Activité du réseau": {
+  "Options": {
    "niveau": "modéré",
-   "score": 0.0,
+   "score": 0.67,
+   "n": 3,
+   "tendance": "en hausse"
+  },
+  "ETF": {
+   "niveau": "bas",
+   "score": -1.5,
    "n": 2,
+   "tendance": "en baisse"
+  },
+  "Activité du réseau": {
+   "niveau": "bas",
+   "score": -2.0,
+   "n": 1,
    "tendance": "en baisse"
   },
   "Flux de capitaux": {
    "niveau": "modéré",
    "score": 0.67,
    "n": 3,
-   "tendance": "en baisse"
+   "tendance": "stable"
   },
   "Profits / pertes": {
    "niveau": "bas",
    "score": -2.0,
    "n": 3,
-   "tendance": "en baisse"
+   "tendance": "stable"
   }
  },
  "extremes": [
   {
-   "nom_fr": "Momentum du prix",
-   "categorie": "Spot",
-   "zone": "sous la borne basse",
-   "direction": "hausse"
-  },
-  {
    "nom_fr": "Pression acheteuse au comptant (CVD)",
    "categorie": "Spot",
-   "zone": "au-dessus de la borne haute",
+   "zone": "sous la borne basse",
    "direction": "hausse"
   },
   {
    "nom_fr": "Open interest des contrats à terme",
-   "categorie": "Contrats à terme",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Financement payé par les acheteurs à levier",
-   "categorie": "Contrats à terme",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
-   "categorie": "Contrats à terme",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Écart de volatilité (implicite – réalisée)",
-   "categorie": "Options",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Skew 25-delta (demande de protection)",
-   "categorie": "Options",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Flux nets des ETF (semaine)",
-   "categorie": "ETF",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Frais de transaction",
-   "categorie": "Activité du réseau",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Volume transféré (ajusté)",
-   "categorie": "Activité du réseau",
-   "zone": "au-dessus de la borne haute",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
-   "categorie": "Flux de capitaux",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Offre détenteurs court terme / long terme",
-   "categorie": "Flux de capitaux",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Part des capitaux « chauds »",
-   "categorie": "Flux de capitaux",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Part de l'offre en profit",
-   "categorie": "Profits / pertes",
-   "zone": "sous la borne basse",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Profit latent net (NUPL)",
-   "categorie": "Profits / pertes",
-   "zone": "sous la borne basse",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Profits réalisés / pertes réalisées",
-   "categorie": "Profits / pertes",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  }
- ],
- "indicateurs": [
-  {
-   "nom_fr": "Momentum du prix",
-   "categorie": "Spot",
-   "zone": "sous la borne basse",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Pression acheteuse au comptant (CVD)",
-   "categorie": "Spot",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Volume au comptant",
-   "categorie": "Spot",
-   "zone": "non précisée",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Open interest des contrats à terme",
-   "categorie": "Contrats à terme",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Financement payé par les acheteurs à levier",
-   "categorie": "Contrats à terme",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
    "categorie": "Contrats à terme",
    "zone": "au-dessus de la borne haute",
    "direction": "hausse"
@@ -184,7 +62,7 @@
   {
    "nom_fr": "Open interest des options",
    "categorie": "Options",
-   "zone": "non précisée",
+   "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
@@ -197,42 +75,18 @@
    "nom_fr": "Skew 25-delta (demande de protection)",
    "categorie": "Options",
    "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
-  },
-  {
-   "nom_fr": "Flux nets des ETF (semaine)",
-   "categorie": "ETF",
-   "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
+   "direction": "baisse"
   },
   {
    "nom_fr": "Volume échangé des ETF (semaine)",
    "categorie": "ETF",
-   "zone": "non précisée",
+   "zone": "sous la borne basse",
    "direction": "baisse"
-  },
-  {
-   "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
-   "categorie": "ETF",
-   "zone": "bas de la fourchette",
-   "direction": "hausse"
   },
   {
    "nom_fr": "Frais de transaction",
    "categorie": "Activité du réseau",
    "zone": "sous la borne basse",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Volume transféré (ajusté)",
-   "categorie": "Activité du réseau",
-   "zone": "au-dessus de la borne haute",
-   "direction": "baisse"
-  },
-  {
-   "nom_fr": "Adresses actives",
-   "categorie": "Activité du réseau",
-   "zone": "non précisée",
    "direction": "baisse"
   },
   {
@@ -257,7 +111,7 @@
    "nom_fr": "Part de l'offre en profit",
    "categorie": "Profits / pertes",
    "zone": "sous la borne basse",
-   "direction": "hausse"
+   "direction": "baisse"
   },
   {
    "nom_fr": "Profit latent net (NUPL)",
@@ -269,18 +123,146 @@
    "nom_fr": "Profits réalisés / pertes réalisées",
    "categorie": "Profits / pertes",
    "zone": "sous la borne basse",
+   "direction": "hausse"
+  }
+ ],
+ "indicateurs": [
+  {
+   "nom_fr": "Momentum du prix",
+   "categorie": "Spot",
+   "zone": "non précisée",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Pression acheteuse au comptant (CVD)",
+   "categorie": "Spot",
+   "zone": "sous la borne basse",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Volume au comptant",
+   "categorie": "Spot",
+   "zone": "milieu de la fourchette",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Open interest des contrats à terme",
+   "categorie": "Contrats à terme",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Financement payé par les acheteurs à levier",
+   "categorie": "Contrats à terme",
+   "zone": "bas de la fourchette",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+   "categorie": "Contrats à terme",
+   "zone": "non précisée",
    "direction": "baisse"
+  },
+  {
+   "nom_fr": "Open interest des options",
+   "categorie": "Options",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Écart de volatilité (implicite – réalisée)",
+   "categorie": "Options",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Skew 25-delta (demande de protection)",
+   "categorie": "Options",
+   "zone": "au-dessus de la borne haute",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Flux nets des ETF (semaine)",
+   "categorie": "ETF",
+   "zone": "non précisée",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Volume échangé des ETF (semaine)",
+   "categorie": "ETF",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
+   "categorie": "ETF",
+   "zone": "bas de la fourchette",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Frais de transaction",
+   "categorie": "Activité du réseau",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Volume transféré (ajusté)",
+   "categorie": "Activité du réseau",
+   "zone": "non précisée",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Adresses actives",
+   "categorie": "Activité du réseau",
+   "zone": "non précisée",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
+   "categorie": "Flux de capitaux",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Offre détenteurs court terme / long terme",
+   "categorie": "Flux de capitaux",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Part des capitaux « chauds »",
+   "categorie": "Flux de capitaux",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Part de l'offre en profit",
+   "categorie": "Profits / pertes",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Profit latent net (NUPL)",
+   "categorie": "Profits / pertes",
+   "zone": "sous la borne basse",
+   "direction": "hausse"
+  },
+  {
+   "nom_fr": "Profits réalisés / pertes réalisées",
+   "categorie": "Profits / pertes",
+   "zone": "sous la borne basse",
+   "direction": "hausse"
   }
  ],
  "resume": {
-  "resume": "Selon Glassnode, le Bitcoin s'est stabilisé autour de 47 000 $ après le krach, avec une pointe vers 51 000 $ en milieu de semaine. Les produits dérivés restent prudents : les traders ne reprennent pas de levier et la demande de protection contre la baisse est très forte. Le fait marquant est le retour d'entrées nettes dans les ETF spot américains, une première depuis début novembre. En profondeur, Glassnode note toutefois que les capitaux continuent de sortir et que la majorité des pièces reste détenue à perte.",
+  "resume": "Le Bitcoin s'échange autour de 45 000 $ après une semaine marquée par une volatilité allant d'un creux sous 43 000 $ à un rebond sans conviction. L'activité on-chain montre un net ralentissement avec des frais au plus bas depuis avril 2020, tandis que l'offre continue de se concentrer entre les mains d'acheteurs récents en perte. De plus, les ETF spot américains affichent des sorties nettes avoisinant le milliard de dollars.",
   "points_cles": [
-   "Prix stabilisé vers 47 000 $, élan encore faible",
-   "Dérivés prudents : peu de levier, forte demande de protection",
-   "Retour des entrées dans les ETF, mais capitaux on-chain toujours en recul"
+   "Le cours du Bitcoin se maintient près de 45 000 $, malgré un manque de conviction des acheteurs au comptant et des sorties nettes d'environ 1 milliard de dollars sur les ETF spot américains.",
+   "L'intérêt ouvert sur les contrats à terme et les options reste élevé en nombre de pièces, témoignant d'un maintien de l'effet de levier sur le marché.",
+   "L'activité on-chain est calme avec des frais au plus bas depuis avril 2020, et la capitalisation réalisée enregistre sa baisse mensuelle la plus rapide depuis 2020."
   ],
-  "modele": "Claude (lecture hebdomadaire depuis le PC)"
+  "modele": "gemini-3.5-flash-lite"
  },
- "via": "lecture depuis le PC",
+ "via": "flux RSS",
  "source": "Glassnode, BTC Market Pulse (lecture automatique, positions uniquement)"
 }

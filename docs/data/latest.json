@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T09:30:14.970850+00:00",
+ "genere_le": "2026-12-21T19:15:56.514309+00:00",
  "regime": {
   "score": -0.957,
   "regime": "accumulation profonde",
@@ -9,7 +9,7 @@
  },
  "date_derniere_cloture": "2026-12-20",
  "prix_cloture_veille": 46404.9,
- "prix_spot": 45318.9,
+ "prix_spot": 44748.4,
  "volatilite_jour_pct": 4.04,
  "qualite_donnees": 1.0,
  "sources": {
@@ -19,43 +19,52 @@
   },
   "kraken": {
    "ok": true,
-   "spot": 45318.9
+   "spot": 44748.4
   },
   "bgeo:whales_10k": {
    "ok": true,
-   "last": "2026-12-20"
+   "last": "2026-12-20",
+   "cache": true
   },
   "bgeo:whales_1k_10k": {
    "ok": true,
-   "last": "2026-12-20"
+   "last": "2026-12-20",
+   "cache": true
   },
   "bgeo:sharks_100_1k": {
    "ok": true,
-   "last": "2026-12-20"
+   "last": "2026-12-20",
+   "cache": true
   },
   "bgeo:sopr": {
    "ok": true,
-   "last": "2026-12-14"
+   "last": "2026-12-14",
+   "cache": true
   },
   "bgeo:lth_netpos": {
    "ok": true,
-   "last": "2026-12-20"
+   "last": "2026-12-20",
+   "cache": true
   },
   "bgeo:funding_rate": {
    "ok": true,
-   "last": "2026-12-13"
+   "last": "2026-12-13",
+   "cache": true
   },
   "bgeo:etf_flow": {
    "ok": true,
-   "last": "2026-12-18"
+   "last": "2026-12-18",
+   "cache": true
   },
   "bgeo:sth_cost_basis": {
    "ok": true,
-   "last": "2026-12-14"
+   "last": "2026-12-14",
+   "cache": true
   },
   "bgeo:true_market_mean": {
    "ok": true,
-   "last": "2026-12-14"
+   "last": "2026-12-14",
+   "cache": true
   },
   "fear_greed": {
    "ok": true,
@@ -66,20 +75,21 @@
    "ok": true,
    "feeds_ok": 4,
    "feeds": 5,
-   "items": 164
+   "items": 163
   },
   "gemini": {
    "modele": "gemini-3.1-flash-lite",
    "ok": true,
-   "n_notes": 38
+   "n_notes": 9
   },
   "glassnode_pulse": {
    "erreurs": [
     "https://research.glassnode.com/tag/market-pulse/rss/ : 403 Client Error: Forbidden for url: https://research.glassnode.com/tag/market-pulse/rss/"
    ],
    "ok": true,
-   "semaine": "BTC Market Pulse: Week 51",
-   "nouveau": false,
+   "semaine": "BTC Market Pulse: Week 52",
+   "nouveau": true,
+   "indicateurs": 21,
    "via": "flux RSS"
   }
  },
@@ -222,12 +232,12 @@
   },
   {
    "variable": "exch_inflow_z",
-   "p_value": 0.2494,
-   "p_brute": 0.0499,
+   "p_value": 0.2491,
+   "p_brute": 0.0498,
    "lag": 5,
    "corr_7j": 0.056,
    "significatif": false,
-   "p_prix_vers_variable": 0.0282,
+   "p_prix_vers_variable": 0.029,
    "suit_le_prix": true,
    "p_holm": 1.0
   },
@@ -298,20 +308,9 @@
    "p_holm": 1.0
   },
   {
-   "variable": "exch_reserve_30d",
-   "p_value": 0.7686,
-   "p_brute": 0.1537,
-   "lag": 5,
-   "corr_7j": -0.028,
-   "significatif": false,
-   "p_prix_vers_variable": 0.0001,
-   "suit_le_prix": true,
-   "p_holm": 1.0
-  },
-  {
    "variable": "exch_netflow_30d",
-   "p_value": 0.829,
-   "p_brute": 0.1658,
+   "p_value": 0.6966,
+   "p_brute": 0.1393,
    "lag": 7,
    "corr_7j": 0.077,
    "significatif": false,
@@ -355,9 +354,20 @@
   {
    "variable": "exch_netflow_7d",
    "p_value": 1.0,
-   "p_brute": 0.3198,
+   "p_brute": 0.3124,
    "lag": 5,
    "corr_7j": -0.029,
+   "significatif": false,
+   "p_prix_vers_variable": 0.0,
+   "suit_le_prix": true,
+   "p_holm": 1.0
+  },
+  {
+   "variable": "exch_reserve_30d",
+   "p_value": 1.0,
+   "p_brute": 0.2132,
+   "lag": 7,
+   "corr_7j": -0.028,
    "significatif": false,
    "p_prix_vers_variable": 0.0,
    "suit_le_prix": true,

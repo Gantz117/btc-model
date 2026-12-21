@@ -62,3 +62,24 @@ publie_le,indicateur,zone,score,direction
 2026-12-14,US Spot ETF Netflow (Weekly),au-dessus de la borne haute,2.0,hausse
 2026-12-14,US Spot ETF Trade Volume (Weekly),non précisée,,baisse
 2026-12-14,Volatility Spread,sous la borne basse,-2.0,baisse
+2026-12-21,Daily Active Address Count,non précisée,,hausse
+2026-12-21,Entity-Adjusted Transfer Volume,non précisée,,baisse
+2026-12-21,Futures Open Interest,au-dessus de la borne haute,2.0,hausse
+2026-12-21,Hot Capital Share,au-dessus de la borne haute,2.0,hausse
+2026-12-21,Long-Side Funding Payment,bas de la fourchette,-1.0,hausse
+2026-12-21,Net Unrealized Profit to Loss Ratio,sous la borne basse,-2.0,hausse
+2026-12-21,Options 25-Delta Skew,au-dessus de la borne haute,2.0,baisse
+2026-12-21,Options Open Interest,au-dessus de la borne haute,2.0,hausse
+2026-12-21,Percent Supply in Profit,sous la borne basse,-2.0,baisse
+2026-12-21,Perpetual CVD,non précisée,,baisse
+2026-12-21,Price Momentum,non précisée,,hausse
+2026-12-21,Realized Cap Change (Monthly),sous la borne basse,-2.0,baisse
+2026-12-21,Realized Profit to Loss Ratio,sous la borne basse,-2.0,hausse
+2026-12-21,STH to LTH Supply Ratio,au-dessus de la borne haute,2.0,hausse
+2026-12-21,Spot CVD,sous la borne basse,-2.0,hausse
+2026-12-21,Spot Volume,milieu de la fourchette,0.0,hausse
+2026-12-21,Total Fee Volume,sous la borne basse,-2.0,baisse
+2026-12-21,US Spot ETF MVRV,bas de la fourchette,-1.0,baisse
+2026-12-21,US Spot ETF Netflow (Weekly),non précisée,,baisse
+2026-12-21,US Spot ETF Trade Volume (Weekly),sous la borne basse,-2.0,baisse
+2026-12-21,Volatility Spread,sous la borne basse,-2.0,baisse

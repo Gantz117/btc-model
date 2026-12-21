@@ -1,15 +1,14 @@
 {
  "date": "2026-12-21",
  "resume": [
-  "Le marché fait face à une pression vendeuse persistante, marquée par des sorties de capitaux sur les ETF et des craintes macroéconomiques.",
-  "L'échéance massive d'options Bitcoin (9,8 milliards de dollars) prévue pour Noël constitue un risque majeur de volatilité à court terme.",
-  "Des spéculations sur un mouvement potentiel des fonds de Satoshi Nakamoto ajoutent une incertitude psychologique sur le marché.",
-  "Les préoccupations croissantes concernant la sécurité face à l'IA et la fragilité du secteur bancaire pèsent sur le sentiment global des investisseurs."
+  "Le Bitcoin subit une pression baissière marquée, repassant sous la barre des 45 000 $, alimentée par des sorties massives sur les ETF (environ 900 millions de dollars).",
+  "Les craintes liées à la sécurité quantique et l'incertitude sur les mouvements potentiels des portefeuilles de Satoshi Nakamoto pèsent sur le sentiment des investisseurs.",
+  "Malgré la baisse, des acteurs institutionnels comme Strategy continuent d'accumuler du BTC, bien que la stratégie soit remise en question par certains analystes face à la performance du titre en bourse.",
+  "Le marché se prépare à une volatilité accrue pour la fin d'année, avec une échéance importante sur les options le jour de Noël."
  ],
  "ton_global": -0.4,
  "evenements_a_surveiller": [
-  "Expiration des options Bitcoin (9,8 milliards de dollars) le 25 décembre 2026",
-  "Publication des données PCE aux États-Unis"
+  "25 décembre 2026 : Expiration massive d'options Bitcoin (environ 10 milliards de dollars)."
  ],
  "modele": "gemini-3.1-flash-lite"
 }
