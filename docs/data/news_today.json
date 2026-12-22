@@ -1,14 +1,14 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "resume": [
-  "Le Bitcoin subit une pression baissière marquée, repassant sous la barre des 45 000 $, alimentée par des sorties massives sur les ETF (environ 900 millions de dollars).",
-  "Les craintes liées à la sécurité quantique et l'incertitude sur les mouvements potentiels des portefeuilles de Satoshi Nakamoto pèsent sur le sentiment des investisseurs.",
-  "Malgré la baisse, des acteurs institutionnels comme Strategy continuent d'accumuler du BTC, bien que la stratégie soit remise en question par certains analystes face à la performance du titre en bourse.",
-  "Le marché se prépare à une volatilité accrue pour la fin d'année, avec une échéance importante sur les options le jour de Noël."
+  "Le Bitcoin glisse sous le seuil des 45 000 dollars, pénalisé par des sorties nettes continues sur les ETF et un affaiblissement de la demande institutionnelle.",
+  "La pression vendeuse est alimentée par des pertes réalisées importantes, des craintes liées aux menaces quantiques sur la cryptographie, et des tensions géopolitiques.",
+  "Malgré la baisse générale et les risques de pertes annuelles consécutives, des acheteurs institutionnels comme Strategy continuent d'accumuler des réserves de BTC.",
+  "Les données macroéconomiques à venir, notamment les publications sur l'indice PCE, sont surveillées de près par le marché."
  ],
  "ton_global": -0.4,
  "evenements_a_surveiller": [
-  "25 décembre 2026 : Expiration massive d'options Bitcoin (environ 10 milliards de dollars)."
+  "Publication des données PCE (décembre 2026)"
  ],
- "modele": "gemini-3.1-flash-lite"
+ "modele": "gemini-3.5-flash-lite"
 }
