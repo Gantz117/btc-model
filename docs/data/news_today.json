@@ -1,14 +1,14 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "resume": [
-  "Le Bitcoin glisse sous le seuil des 45 000 dollars, pénalisé par des sorties nettes continues sur les ETF et un affaiblissement de la demande institutionnelle.",
-  "La pression vendeuse est alimentée par des pertes réalisées importantes, des craintes liées aux menaces quantiques sur la cryptographie, et des tensions géopolitiques.",
-  "Malgré la baisse générale et les risques de pertes annuelles consécutives, des acheteurs institutionnels comme Strategy continuent d'accumuler des réserves de BTC.",
-  "Les données macroéconomiques à venir, notamment les publications sur l'indice PCE, sont surveillées de près par le marché."
+  "Un rebond du prix du Bitcoin d'environ 5% à 10% a été soutenu par la liquidation de positions vendeuses (short squeeze) et l'impact de notes de recherche d'Anthropic sur les défenses quantiques.",
+  "Des pressions baissières persistent malgré tout, alimentées par des sorties nettes massives sur les ETF et des mouvements de vente d'actifs par certains acteurs institutionnels ou entreprises.",
+  "L'incertitude liée aux menaces quantiques et macroéconomiques (taux d'intérêt, inflation aux États-Unis) continue d'alimenter les craintes d'un test du support sous les 40 000 $.",
+  "Le marché évolue dans une large fourchette de prix, les analystes soulignant des perspectives mitigées entre des prévisions de creux à court terme et des visions haussières pour 2027."
  ],
- "ton_global": -0.4,
+ "ton_global": 0.1,
  "evenements_a_surveiller": [
-  "Publication des données PCE (décembre 2026)"
+  "Publication des données d'inflation aux États-Unis"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
