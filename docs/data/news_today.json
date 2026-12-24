@@ -1,14 +1,14 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "resume": [
-  "Un rebond du prix du Bitcoin d'environ 5% à 10% a été soutenu par la liquidation de positions vendeuses (short squeeze) et l'impact de notes de recherche d'Anthropic sur les défenses quantiques.",
-  "Des pressions baissières persistent malgré tout, alimentées par des sorties nettes massives sur les ETF et des mouvements de vente d'actifs par certains acteurs institutionnels ou entreprises.",
-  "L'incertitude liée aux menaces quantiques et macroéconomiques (taux d'intérêt, inflation aux États-Unis) continue d'alimenter les craintes d'un test du support sous les 40 000 $.",
-  "Le marché évolue dans une large fourchette de prix, les analystes soulignant des perspectives mitigées entre des prévisions de creux à court terme et des visions haussières pour 2027."
+  "Une importante expiration d'options de plusieurs milliards de dollars autour de Noël pèse sur le marché et crée de la volatilité.",
+  "Les préoccupations liées à la sécurité post-quantique et aux rapports d'Anthropic influencent les fluctuations récentes du cours du BTC.",
+  "L'inflation américaine (PCE) élevée et les attentes de hausses de taux de la Fed maintiennent une pression macroéconomique négative.",
+  "Malgré les incertitudes, de nouveaux produits financiers liés aux ETF Bitcoin voient le jour, comme les notes structurées de Citigroup."
  ],
- "ton_global": 0.1,
+ "ton_global": -0.1,
  "evenements_a_surveiller": [
-  "Publication des données d'inflation aux États-Unis"
+  "29 décembre 2026 : Émission par Citigroup d'une note liée à l'ETF Bitcoin de BlackRock"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
