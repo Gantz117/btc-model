@@ -1,14 +1,14 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "resume": [
-  "Une importante expiration d'options de plusieurs milliards de dollars autour de Noël pèse sur le marché et crée de la volatilité.",
-  "Les préoccupations liées à la sécurité post-quantique et aux rapports d'Anthropic influencent les fluctuations récentes du cours du BTC.",
-  "L'inflation américaine (PCE) élevée et les attentes de hausses de taux de la Fed maintiennent une pression macroéconomique négative.",
-  "Malgré les incertitudes, de nouveaux produits financiers liés aux ETF Bitcoin voient le jour, comme les notes structurées de Citigroup."
+  "Rebond du Bitcoin autour des 50 000 $ soutenu par des flux entrants sur les ETF et une détente macroéconomique (baisse du pétrole et des craintes liées aux technologies).",
+  "Approche d'une expiration massive d'options sur Bitcoin (estimée à environ 10 à 10,8 milliards de dollars), constituant un événement critique à court terme pour la volatilité.",
+  "Annonce par Anthropic d'une mise à niveau post-quantique pour la crypto, saluée comme un catalyseur technologique positif.",
+  "Développements réglementaires et institutionnels notables, incluant l'expansion de Sberbank dans le trading crypto en Russie et de potentielles restrictions sur le minage."
  ],
- "ton_global": -0.1,
+ "ton_global": 0.4,
  "evenements_a_surveiller": [
-  "29 décembre 2026 : Émission par Citigroup d'une note liée à l'ETF Bitcoin de BlackRock"
+  "Expiration d'options Bitcoin de fin décembre 2026 (échéance de 10 à 10,8 milliards de dollars)"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
