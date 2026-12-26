@@ -1,14 +1,14 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "resume": [
-  "Rebond du Bitcoin autour des 50 000 $ soutenu par des flux entrants sur les ETF et une détente macroéconomique (baisse du pétrole et des craintes liées aux technologies).",
-  "Approche d'une expiration massive d'options sur Bitcoin (estimée à environ 10 à 10,8 milliards de dollars), constituant un événement critique à court terme pour la volatilité.",
-  "Annonce par Anthropic d'une mise à niveau post-quantique pour la crypto, saluée comme un catalyseur technologique positif.",
-  "Développements réglementaires et institutionnels notables, incluant l'expansion de Sberbank dans le trading crypto en Russie et de potentielles restrictions sur le minage."
+  "Le Bitcoin a brièvement repassé la barre des 50 000 dollars à l'occasion de Noël, porté par un rallye de fin d'année et l'expiration de 10,83 milliards de dollars d'options.",
+  "Malgré ce rebond, la tendance à court terme reste incertaine, les gains au-dessus de 50 000 dollars ayant tendance à s'estomper face à des sorties persistantes de capitaux et une pression vendeuse.",
+  "Le contexte macroéconomique et la politique de la Réserve fédérale (Fed) continuent de peser sur le marché selon les analyses récentes.",
+  "Le bilan de l'année 2006 (ou 2026 selon les sources) montre une baisse significative de la valeur du Bitcoin, alimentant les interrogations sur les perspectives pour 2027."
  ],
- "ton_global": 0.4,
+ "ton_global": 0.1,
  "evenements_a_surveiller": [
-  "Expiration d'options Bitcoin de fin décembre 2026 (échéance de 10 à 10,8 milliards de dollars)"
+  "Janvier 2027 : Perspectives d'évolution du prix et risque de nouvelle baisse potentielle"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
