@@ -1,14 +1,11 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "resume": [
-  "Le Bitcoin a brièvement repassé la barre des 50 000 dollars à l'occasion de Noël, porté par un rallye de fin d'année et l'expiration de 10,83 milliards de dollars d'options.",
-  "Malgré ce rebond, la tendance à court terme reste incertaine, les gains au-dessus de 50 000 dollars ayant tendance à s'estomper face à des sorties persistantes de capitaux et une pression vendeuse.",
-  "Le contexte macroéconomique et la politique de la Réserve fédérale (Fed) continuent de peser sur le marché selon les analyses récentes.",
-  "Le bilan de l'année 2006 (ou 2026 selon les sources) montre une baisse significative de la valeur du Bitcoin, alimentant les interrogations sur les perspectives pour 2027."
+  "Le Bitcoin parvient à se maintenir au-dessus du seuil des 49 000 dollars, soutenu par une amélioration du momentum malgré des volumes d'échange qui restent faibles.",
+  "Un avertissement macroéconomique souligne que la baisse du Bitcoin pourrait potentiellement entraîner les actions vers le bas, dans un contexte où les rendements des bons du Trésor américain s'approchent de leurs plus hauts niveaux de fin d'année depuis 2001.",
+  "La grande majorité des titres récents se concentre sur des prévisions de prix pour 2027 et des marchés de paris sur le cours du BTC, sans impact fondamental direct sur le marché."
  ],
- "ton_global": 0.1,
- "evenements_a_surveiller": [
-  "Janvier 2027 : Perspectives d'évolution du prix et risque de nouvelle baisse potentielle"
- ],
+ "ton_global": -0.1,
+ "evenements_a_surveiller": [],
  "modele": "gemini-3.5-flash-lite"
 }
