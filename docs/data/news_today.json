@@ -1,11 +1,14 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "resume": [
-  "Le Bitcoin parvient à se maintenir au-dessus du seuil des 49 000 dollars, soutenu par une amélioration du momentum malgré des volumes d'échange qui restent faibles.",
-  "Un avertissement macroéconomique souligne que la baisse du Bitcoin pourrait potentiellement entraîner les actions vers le bas, dans un contexte où les rendements des bons du Trésor américain s'approchent de leurs plus hauts niveaux de fin d'année depuis 2001.",
-  "La grande majorité des titres récents se concentre sur des prévisions de prix pour 2027 et des marchés de paris sur le cours du BTC, sans impact fondamental direct sur le marché."
+  "Le prix du Bitcoin est passé sous la barre des 48 000 $ à la suite des frappes militaires américaines à Cuba.",
+  "Mt. Gox a transféré pour 1,66 milliard de dollars de bitcoins vers de nouveaux portefeuilles après une pause de six mois, exerçant une pression potentielle sur le marché.",
+  "Malgré la baisse sous les 48 500 $ et l'essoufflement du rallye de Noël, certains signaux indiquent des achats de la part des baleines et une difficulté minière affichant sa première baisse annuelle depuis 2009.",
+  "L'attention du marché se tourne vers les prochaines données économiques américaines et les minutes de la Fed."
  ],
- "ton_global": -0.1,
- "evenements_a_surveiller": [],
+ "ton_global": -0.5,
+ "evenements_a_surveiller": [
+  "Publication des minutes de la Fed et des données économiques américaines"
+ ],
  "modele": "gemini-3.5-flash-lite"
 }
