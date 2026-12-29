@@ -1,14 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "resume": [
-  "Le prix du Bitcoin est passé sous la barre des 48 000 $ à la suite des frappes militaires américaines à Cuba.",
-  "Mt. Gox a transféré pour 1,66 milliard de dollars de bitcoins vers de nouveaux portefeuilles après une pause de six mois, exerçant une pression potentielle sur le marché.",
-  "Malgré la baisse sous les 48 500 $ et l'essoufflement du rallye de Noël, certains signaux indiquent des achats de la part des baleines et une difficulté minière affichant sa première baisse annuelle depuis 2009.",
-  "L'attention du marché se tourne vers les prochaines données économiques américaines et les minutes de la Fed."
+  "Le Bitcoin a chuté sous les 48 000 dollars, pénalisé par des tensions géopolitiques (frappe américaine sur Cuba).",
+  "Des mouvements de transferts massifs de Mt. Gox (1,66 milliard de dollars) et un exploit de sécurité chez Coinbase pèsent sur le sentiment de marché.",
+  "Malgré des entrées récentes de capitaux sur les ETF, le marché subit des flux annuels globalement sortants pour 2026.",
+  "L'intérêt ouvert sur les contrats futures atteint un plus haut de 14 mois, signalant une volatilité accrue à venir."
  ],
- "ton_global": -0.5,
- "evenements_a_surveiller": [
-  "Publication des minutes de la Fed et des données économiques américaines"
- ],
+ "ton_global": -0.4,
+ "evenements_a_surveiller": [],
  "modele": "gemini-3.5-flash-lite"
 }

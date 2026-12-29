@@ -1,88 +1,85 @@
 {
  "semaine": "2026-S53",
- "genere_le": "2026-12-28",
+ "genere_le": "2026-12-29",
  "synthese_redigee": {
-  "titre": "Rebond de Noël freiné par la géopolitique et les sorties d'ETF sur fond de peur extrême",
-  "synthese": "Le marché du Bitcoin évolue actuellement autour de 49 244 $, affichant un rebond de 6,1 % sur sept jours après une correction mensuelle de -17,7 %. Le cours se situe en dessous des principaux prix de revient, notamment le prix réalisé (49 429 $, -0,4 %), celui des acheteurs récents (58 011 $, -15,1 %) et la True Market Mean (70 216 $, -29,9 %). Le modèle signale un régime d'accumulation profonde, accompagné d'un indice de peur extrême à 13.\n\nDurant la semaine, une impulsion haussière a brièvement porté le cours au-dessus des 50 000 $, stimulée par les achats de Strategy (1 500 BTC), un retour temporaire des flux entrants sur les ETF le soir de Noël (282 millions de dollars) et l'apaisement des craintes quantiques suite à une publication d'Anthropic. Toutefois, la dynamique s'est essoufflée à la suite de frappes américaines sur Cuba, du transfert de 1,66 milliard de dollars par Mt. Gox et de lourdes expirations d'options.\n\nLe Glassnode Market Pulse confirme la faiblesse de la pression acheteuse au comptant et le ralentissement de l'activité réseau. Il convient de rappeler que les indicateurs on-chain et ETF suivent souvent le prix plutôt qu'ils ne l'anticipent, et que les prévisions chiffrées n'ont pas historiquement surperformé l'hypothèse d'un prix inchangé.",
+  "titre": "Rebond éphémère du Bitcoin vers 50 000 $ avant une rechute sous l'effet des tensions géopolitiques et des flux institutionnels mitigés",
+  "synthese": "La semaine a été marquée par une forte volatilité, le Bitcoin ayant brièvement reconquis le seuil des 50 000 dollars à la faveur d'un ralliement de Noël et d'annonces liées à la cybersécurité quantique, avant de retomber sous les 48 000 dollars. Cette baisse a été accentuée par des frappes militaires américaines à Cuba, des restrictions sur les puces en Chine, et le mouvement de portefeuilles associés à Mt. Gox. Du côté des indicateurs, le prix s'établit à 48 968 $ et se trouve en dessous du prix réalisé global (49 330 $), ainsi que du prix de revient des acheteurs récents (58 011 $) et du True Market Mean (70 216 $), signifiant que les investisseurs récents subissent des pertes en moyenne. Le sentiment de marché demeure ancré dans une zone de « peur extrême » avec un score de 12. Le rapport Glassnode Market Pulse du 28 décembre signale des indicateurs extrêmes sur les contrats à terme et le marché au comptant, avec notamment un open interest élevé, tout en soulignant une activité on-chain très calme et des sorties de capitaux. Rappelons que les indicateurs on-chain et ETF suivent souvent le prix plutôt qu'ils ne l'anticipent, et que les cibles chiffrées du modèle n'ont pas battu historiquement la prévision d'un prix inchangé. Les données ETF montrent des soubresauts, avec des entrées enregistrées autour de Noël mais un bilan annuel qui reste marqué par des sorties nettes. Les investisseurs doivent aborder ces mouvements avec prudence, aucun conseil d'investissement n'étant formulé ici.",
   "facteurs_haussiers": [
-   "Rebond hebdomadaire du cours de +6,1 % avec franchissement temporaire du seuil des 50 000 $",
-   "Achats de conviction par Strategy ajoutant 1 500 BTC à sa trésorerie",
-   "Entrées nettes de 282 millions de dollars dans les ETF spot Bitcoin le soir de Noël",
-   "Réduction des inquiétudes liées au risque quantique grâce aux notes d'Anthropic",
-   "Accumulation en hausse sur 7 et 30 jours chez les whales (plus de 1 000 BTC)"
+   "Rebond temporaire du Bitcoin au-dessus de 50 000 $ lors du rallye de Noël",
+   "Accumulation notable par certaines catégories de baleines (1 000 à 10 000 BTC)",
+   "Flux nets d'achats sur les ETF spot observés à l'approche des échéances d'options",
+   "Pression acheteuse modérée à élevée sur les marchés au comptant et les produits dérivés selon Glassnode"
   ],
   "facteurs_baissiers": [
-   "Retrait du prix sous 48 000 $ après l'annonce de frappes militaires américaines sur Cuba",
-   "Déplacement de 1,66 milliard de dollars en Bitcoin liés à Mt. Gox après 6 mois de pause",
-   "Prix sous le coût moyen des acheteurs récents (58 011 $), exposant le marché à des ventes à l'équilibre lors des rebonds",
-   "Sorties nettes significatives des ETF spot sur 30 jours et baisse de l'activité réseau (hashrate et adresses actives)",
-   "Annonce de la vente totale des réserves BTC par le plus grand détenteur corporate sud-coréen"
+   "Tensions géopolitiques (frappes américaines à Cuba) et annonces macroéconomiques défavorables",
+   "Mouvement de 1,66 milliard de dollars de bitcoins liés à Mt. Gox vers de nouveaux portefeuilles",
+   "Indicateur de peur extrême persistant (score de 12)",
+   "Activité on-chain globalement faible avec des baisses du hashrate et des adresses actives"
   ],
   "a_surveiller": [
-   "Impact et résorption des expirations massives d'options en fin d'année",
-   "Évolution des flux nets des ETF spot après le sursaut de Noël",
-   "Prochains mouvements de portefeuilles associés aux remboursements de Mt. Gox",
-   "Comportement du cours autour du prix réalisé (49 429 $) et du coût des acheteurs récents (58 011 $)",
-   "Minutes de la Fed et données économiques américaines à venir"
+   "La tenue du support psychologique et technique autour des 48 000 $",
+   "L'évolution des flux sur les ETF spot et leur capacité à compenser les sorties annuelles",
+   "Le comportement des acheteurs récents face au risque de ventes à l'équilibre en cas de rebond",
+   "L'impact des transferts de Mt. Gox sur la liquidité du marché"
   ],
-  "coherence": "Les actualités de la semaine décrivent un rebond de courte durée suivi d'une rechute sous les 48 000 $, ce qui confirme la domination de la tendance baissière mensuelle (-17,7 %) et l'état de peur extrême mesuré par les indicateurs.",
-  "modele": "gemini-3.6-flash"
+  "coherence": "Les actualités macroéconomiques et les mouvements de portefeuilles historiques (Mt. Gox) confirment la pression vendeuse observée, tandis que les indicateurs de dérivés signalent une spéculation accrue qui contraste avec la faiblesse des données on-chain fondamentales.",
+  "modele": "gemini-3.5-flash-lite"
  },
- "prix_reference": 49244.1,
+ "prix_reference": 48968.4,
  "previsions": {
   "semaine": {
    "date_cible": "2027-01-03",
-   "cible": 49423.0,
-   "bas_80": 45177.0,
-   "haut_80": 54069.0,
-   "variation_pct": 0.36,
-   "confiance": 54.8,
-   "confiance_label": "moyenne",
+   "cible": 49191.0,
+   "bas_80": 45404.0,
+   "haut_80": 53292.0,
+   "variation_pct": 0.45,
+   "confiance": 52.9,
+   "confiance_label": "faible",
    "signaux": {
     "technique": "haussier",
-    "onchain": "neutre",
+    "onchain": "baissier",
     "sentiment": "haussier"
    }
   },
   "mois": {
    "date_cible": "2026-12-31",
-   "cible": 49361.0,
-   "bas_80": 45878.0,
-   "haut_80": 53109.0,
-   "variation_pct": 0.24,
-   "confiance": 53.8,
-   "confiance_label": "moyenne",
+   "cible": 49106.0,
+   "bas_80": 46252.0,
+   "haut_80": 52137.0,
+   "variation_pct": 0.28,
+   "confiance": 51.6,
+   "confiance_label": "faible",
    "signaux": {
     "technique": "haussier",
-    "onchain": "neutre",
+    "onchain": "baissier",
     "sentiment": "haussier"
    }
   }
  },
  "points_attention": [
-  "Régime de marché : accumulation profonde (score -0.95, en baisse sur 30 j), depuis le 2026-11-21.",
+  "Régime de marché : accumulation profonde (score -0.94, en baisse sur 30 j), depuis le 2026-11-21.",
   "Prix historiquement bas par rapport à la loi de puissance : zone d'accumulation par le passé.",
   "Multiple de Mayer < 0,8 : niveau historiquement associé aux creux de marché.",
   "Peur extrême : historiquement souvent proche de points bas locaux (signal contrarien).",
-  "Prix en dessous du prix de revient des acheteurs récents (58 011 $, écart -15.1 %) : ils sont en perte en moyenne, d'où un risque de ventes à l'équilibre lors d'un rebond.",
-  "Glassnode Market Pulse (2026-12-21) : indicateurs en zone extrême : Pression acheteuse au comptant (CVD) (sous la borne basse) ; Open interest des contrats à terme (au-dessus de la borne haute) ; Open interest des options (au-dessus de la borne haute) ; Écart de volatilité (implicite – réalisée) (sous la borne basse)."
+  "Prix en dessous du prix de revient des acheteurs récents (58 011 $, écart -15.6 %) : ils sont en perte en moyenne, d'où un risque de ventes à l'équilibre lors d'un rebond.",
+  "Glassnode Market Pulse (2026-12-28) : indicateurs en zone extrême : Pression acheteuse au comptant (CVD) (au-dessus de la borne haute) ; Open interest des contrats à terme (au-dessus de la borne haute) ; Pression acheteuse sur les perpétuels (CVD) (au-dessus de la borne haute) ; Open interest des options (au-dessus de la borne haute)."
  ],
  "cycle": {
-  "jours_depuis_halving": 981,
+  "jours_depuis_halving": 982,
   "phase_cycle_pct": 67.4,
   "multiple_mayer": 0.72,
-  "ecart_200_semaines_pct": -28.5,
-  "prix_loi_puissance": 148555.0,
-  "ecart_loi_puissance_pct": -66.9,
+  "ecart_200_semaines_pct": -28.9,
+  "prix_loi_puissance": 148612.0,
+  "ecart_loi_puissance_pct": -67.0,
   "percentile_loi_puissance": 8.0,
   "ath": 124766.0,
-  "ecart_ath_pct": -60.5,
+  "ecart_ath_pct": -60.8,
   "rsi_hebdo": 31.4,
-  "rsi_jour": 47.6,
+  "rsi_jour": 46.8,
   "tendance_50_200": "croisement baissier (MM50 < MM200)",
-  "perf_7j_pct": 6.1,
-  "perf_30j_pct": -17.7,
-  "lecture": "981 jours depuis le dernier halving (67.4 % du cycle) : seconde moitié de cycle, historiquement phase de correction/marché baissier. Historiquement, les sommets de cycle sont intervenus 12 à 18 mois après le halving et les creux environ 12 mois après le sommet (seulement 3 cycles complets observés : prudence). Le prix est à -66.9 % de la loi de puissance (percentile 8 de l'historique), multiple de Mayer 0.72, -28.5 % au-dessus de la moyenne 200 semaines. Tendance : croisement baissier (MM50 < MM200)."
+  "perf_7j_pct": 8.8,
+  "perf_30j_pct": -17.5,
+  "lecture": "982 jours depuis le dernier halving (67.4 % du cycle) : seconde moitié de cycle, historiquement phase de correction/marché baissier. Historiquement, les sommets de cycle sont intervenus 12 à 18 mois après le halving et les creux environ 12 mois après le sommet (seulement 3 cycles complets observés : prudence). Le prix est à -67.0 % de la loi de puissance (percentile 8 de l'historique), multiple de Mayer 0.72, -28.9 % au-dessus de la moyenne 200 semaines. Tendance : croisement baissier (MM50 < MM200)."
  },
  "niveaux_cles": [
   {
@@ -91,8 +88,8 @@
    "valeur": 58011.0,
    "date": "2026-12-20",
    "source": "BGeometrics",
-   "retard_jours": 7,
-   "ecart_pct": -15.1,
+   "retard_jours": 8,
+   "ecart_pct": -15.6,
    "position": "en dessous",
    "franchi_7j": null
   },
@@ -102,57 +99,57 @@
    "valeur": 70216.0,
    "date": "2026-12-20",
    "source": "BGeometrics",
-   "retard_jours": 7,
-   "ecart_pct": -29.9,
+   "retard_jours": 8,
+   "ecart_pct": -30.3,
    "position": "en dessous",
    "franchi_7j": null
   },
   {
    "cle": "realized_price",
    "nom": "Prix réalisé (prix de revient moyen de tout le marché)",
-   "valeur": 49429.0,
-   "date": "2026-12-27",
+   "valeur": 49330.0,
+   "date": "2026-12-28",
    "source": "CoinMetrics",
    "retard_jours": 0,
-   "ecart_pct": -0.4,
+   "ecart_pct": -0.7,
    "position": "en dessous",
    "franchi_7j": null
   }
  ],
  "glassnode_pulse": {
-  "titre": "BTC Market Pulse: Week 52",
-  "lien": "https://research.glassnode.com/btc-market-pulse-week-52-2026/",
-  "publie_le": "2026-12-21",
+  "titre": "BTC Market Pulse: Week 53",
+  "lien": "https://research.glassnode.com/btc-market-pulse-week-53-2026/",
+  "publie_le": "2026-12-28",
   "categories": {
    "Spot": {
-    "niveau": "bas",
-    "score": -1.0,
-    "n": 2,
-    "tendance": "en baisse"
+    "niveau": "modéré",
+    "score": 0.67,
+    "n": 3,
+    "tendance": "en hausse"
    },
    "Contrats à terme": {
-    "niveau": "modéré",
-    "score": 0.5,
-    "n": 2,
+    "niveau": "élevé",
+    "score": 1.0,
+    "n": 3,
     "tendance": "en hausse"
    },
    "Options": {
     "niveau": "modéré",
     "score": 0.67,
     "n": 3,
-    "tendance": "en hausse"
+    "tendance": "stable"
    },
    "ETF": {
-    "niveau": "bas",
-    "score": -1.5,
-    "n": 2,
-    "tendance": "en baisse"
+    "niveau": "modéré",
+    "score": 0.0,
+    "n": 3,
+    "tendance": "en hausse"
    },
    "Activité du réseau": {
     "niveau": "bas",
-    "score": -2.0,
-    "n": 1,
-    "tendance": "en baisse"
+    "score": -1.33,
+    "n": 3,
+    "tendance": "en hausse"
    },
    "Flux de capitaux": {
     "niveau": "modéré",
@@ -163,7 +160,7 @@
    "Profits / pertes": {
     "niveau": "bas",
     "score": -2.0,
-    "n": 3,
+    "n": 2,
     "tendance": "stable"
    }
   },
@@ -171,7 +168,7 @@
    {
     "nom_fr": "Pression acheteuse au comptant (CVD)",
     "categorie": "Spot",
-    "zone": "sous la borne basse",
+    "zone": "au-dessus de la borne haute",
     "direction": "hausse"
    },
    {
@@ -181,10 +178,16 @@
     "direction": "hausse"
    },
    {
+    "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+    "categorie": "Contrats à terme",
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
+   },
+   {
     "nom_fr": "Open interest des options",
     "categorie": "Options",
     "zone": "au-dessus de la borne haute",
-    "direction": "hausse"
+    "direction": "baisse"
    },
    {
     "nom_fr": "Écart de volatilité (implicite – réalisée)",
@@ -199,6 +202,12 @@
     "direction": "baisse"
    },
    {
+    "nom_fr": "Flux nets des ETF (semaine)",
+    "categorie": "ETF",
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
+   },
+   {
     "nom_fr": "Volume échangé des ETF (semaine)",
     "categorie": "ETF",
     "zone": "sous la borne basse",
@@ -206,6 +215,12 @@
    },
    {
     "nom_fr": "Frais de transaction",
+    "categorie": "Activité du réseau",
+    "zone": "sous la borne basse",
+    "direction": "baisse"
+   },
+   {
+    "nom_fr": "Adresses actives",
     "categorie": "Activité du réseau",
     "zone": "sous la borne basse",
     "direction": "baisse"
@@ -227,12 +242,6 @@
     "categorie": "Flux de capitaux",
     "zone": "au-dessus de la borne haute",
     "direction": "hausse"
-   },
-   {
-    "nom_fr": "Part de l'offre en profit",
-    "categorie": "Profits / pertes",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
    },
    {
     "nom_fr": "Profit latent net (NUPL)",
@@ -251,20 +260,20 @@
    {
     "nom_fr": "Momentum du prix",
     "categorie": "Spot",
-    "zone": "non précisée",
+    "zone": "haut de la fourchette",
     "direction": "hausse"
    },
    {
     "nom_fr": "Pression acheteuse au comptant (CVD)",
     "categorie": "Spot",
-    "zone": "sous la borne basse",
+    "zone": "au-dessus de la borne haute",
     "direction": "hausse"
    },
    {
     "nom_fr": "Volume au comptant",
     "categorie": "Spot",
-    "zone": "milieu de la fourchette",
-    "direction": "hausse"
+    "zone": "bas de la fourchette",
+    "direction": "baisse"
    },
    {
     "nom_fr": "Open interest des contrats à terme",
@@ -281,14 +290,14 @@
    {
     "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
     "categorie": "Contrats à terme",
-    "zone": "non précisée",
-    "direction": "baisse"
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Open interest des options",
     "categorie": "Options",
     "zone": "au-dessus de la borne haute",
-    "direction": "hausse"
+    "direction": "baisse"
    },
    {
     "nom_fr": "Écart de volatilité (implicite – réalisée)",
@@ -305,8 +314,8 @@
    {
     "nom_fr": "Flux nets des ETF (semaine)",
     "categorie": "ETF",
-    "zone": "non précisée",
-    "direction": "baisse"
+    "zone": "au-dessus de la borne haute",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Volume échangé des ETF (semaine)",
@@ -317,8 +326,8 @@
    {
     "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
     "categorie": "ETF",
-    "zone": "bas de la fourchette",
-    "direction": "baisse"
+    "zone": "milieu de la fourchette",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Frais de transaction",
@@ -329,14 +338,14 @@
    {
     "nom_fr": "Volume transféré (ajusté)",
     "categorie": "Activité du réseau",
-    "zone": "non précisée",
+    "zone": "milieu de la fourchette",
     "direction": "baisse"
    },
    {
     "nom_fr": "Adresses actives",
     "categorie": "Activité du réseau",
-    "zone": "non précisée",
-    "direction": "hausse"
+    "zone": "sous la borne basse",
+    "direction": "baisse"
    },
    {
     "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
@@ -359,8 +368,8 @@
    {
     "nom_fr": "Part de l'offre en profit",
     "categorie": "Profits / pertes",
-    "zone": "sous la borne basse",
-    "direction": "baisse"
+    "zone": "non précisée",
+    "direction": "hausse"
    },
    {
     "nom_fr": "Profit latent net (NUPL)",
@@ -376,11 +385,11 @@
    }
   ],
   "resume": {
-   "resume": "Le Bitcoin s'échange autour de 45 000 $ après une semaine marquée par une volatilité allant d'un creux sous 43 000 $ à un rebond sans conviction. L'activité on-chain montre un net ralentissement avec des frais au plus bas depuis avril 2020, tandis que l'offre continue de se concentrer entre les mains d'acheteurs récents en perte. De plus, les ETF spot américains affichent des sorties nettes avoisinant le milliard de dollars.",
+   "resume": "Le Bitcoin a connu un rebond notable autour des 49 000 dollars, porté par les acheteurs au comptant et sur le marché des produits dérivés. Cependant, cette hausse contraste avec une activité on-chain très calme, des sorties de capitaux records et des investisseurs à court terme globalement en perte. La solidité de cette reprise reste donc à confirmer en l'absence d'une reconstruction des fondamentaux sur le réseau.",
    "points_cles": [
-    "Le cours du Bitcoin se maintient près de 45 000 $, malgré un manque de conviction des acheteurs au comptant et des sorties nettes d'environ 1 milliard de dollars sur les ETF spot américains.",
-    "L'intérêt ouvert sur les contrats à terme et les options reste élevé en nombre de pièces, témoignant d'un maintien de l'effet de levier sur le marché.",
-    "L'activité on-chain est calme avec des frais au plus bas depuis avril 2020, et la capitalisation réalisée enregistre sa baisse mensuelle la plus rapide depuis 2020."
+    "Rebond du cours mené par les acheteurs sur le marché au comptant et les carnets de contrats perpétuels.",
+    "Niveau élevé de l'intérêt ouvert sur les contrats à terme malgré un financement modéré.",
+    "Faiblesse de l'activité sur le réseau, marquée par une baisse des adresses actives et des sorties nettes de capitaux."
    ],
    "modele": "gemini-3.5-flash-lite"
   },
@@ -388,17 +397,17 @@
   "source": "Glassnode, BTC Market Pulse (lecture automatique, positions uniquement)"
  },
  "regime": {
-  "score": -0.948,
+  "score": -0.945,
   "regime": "accumulation profonde",
   "depuis": "2026-11-21",
-  "jours_dans_regime": 37,
+  "jours_dans_regime": 38,
   "composantes": {
-   "loi_puissance": -0.971,
-   "mayer": -0.926,
-   "mvrv": -0.948,
-   "moyenne_200_semaines": -0.953,
-   "drawdown_ath": -0.796,
-   "rsi_hebdo": -0.922
+   "loi_puissance": -0.973,
+   "mayer": -0.93,
+   "mvrv": -0.951,
+   "moyenne_200_semaines": -0.958,
+   "drawdown_ath": -0.808,
+   "rsi_hebdo": -0.921
   },
   "lecture": "Score -0.95 : accumulation profonde. Les indicateurs de valorisation long terme sont tous dans le bas de leur historique récent. Par le passé, ces zones ont précédé les meilleurs rendements à 6–12 mois, mais elles peuvent durer des mois et le prix peut encore baisser. Rappel : trois cycles observés seulement, et les régimes extrêmes ne reviennent que quelques fois par décennie."
  },
@@ -407,14 +416,14 @@
    {
     "variable": "etf_flow_30d",
     "libelle": "Flux nets des ETF spot (30 j, BTC)",
-    "valeur": -53108.8129,
-    "z_1an": -1.02,
+    "valeur": -45582.292,
+    "z_1an": -0.84,
     "tendance": "en baisse",
     "lecture_si_hausse": "les ETF achètent : demande institutionnelle",
-    "p_value": 0.0467,
-    "p_holm": 0.8873,
+    "p_value": 0.0455,
+    "p_holm": 0.8645,
     "retard_jours": 1,
-    "corr_rendement_7j": 0.205,
+    "corr_rendement_7j": 0.202,
     "significatif": true,
     "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
@@ -426,10 +435,10 @@
     "z_1an": 0.08,
     "tendance": "dans la moyenne",
     "lecture_si_hausse": "les ETF achètent : demande institutionnelle",
-    "p_value": 0.1268,
+    "p_value": 0.1265,
     "p_holm": 1.0,
     "retard_jours": 7,
-    "corr_rendement_7j": 0.182,
+    "corr_rendement_7j": 0.18,
     "significatif": false,
     "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
@@ -437,29 +446,29 @@
    {
     "variable": "whales_1k_10k_7d",
     "libelle": "BTC des whales 1 000–10 000 BTC (7 j)",
-    "valeur": 0.008,
-    "z_1an": 1.31,
+    "valeur": 0.0197,
+    "z_1an": 3.15,
     "tendance": "en hausse",
     "lecture_si_hausse": "les whales accumulent",
-    "p_value": 0.2393,
+    "p_value": 0.2228,
     "p_holm": 1.0,
     "retard_jours": 5,
-    "corr_rendement_7j": -0.108,
+    "corr_rendement_7j": -0.11,
     "significatif": false,
-    "p_prix_vers_variable": 0.0129,
+    "p_prix_vers_variable": 0.0148,
     "suit_le_prix": true
    },
    {
     "variable": "whales_10k_30d",
     "libelle": "BTC des whales > 10 000 BTC (30 j)",
-    "valeur": 0.0306,
-    "z_1an": 1.29,
+    "valeur": 0.0215,
+    "z_1an": 0.8,
     "tendance": "en hausse",
     "lecture_si_hausse": "les très gros portefeuilles accumulent",
-    "p_value": 0.2463,
+    "p_value": 0.2421,
     "p_holm": 1.0,
     "retard_jours": 3,
-    "corr_rendement_7j": -0.029,
+    "corr_rendement_7j": -0.026,
     "significatif": false,
     "p_prix_vers_variable": 0.0046,
     "suit_le_prix": true
@@ -467,29 +476,29 @@
    {
     "variable": "sharks_100_1k_30d",
     "libelle": "BTC des adresses 100–1 000 BTC (30 j)",
-    "valeur": -0.0187,
-    "z_1an": -1.49,
+    "valeur": -0.0213,
+    "z_1an": -1.69,
     "tendance": "en baisse",
     "lecture_si_hausse": "les gros portefeuilles accumulent",
-    "p_value": 0.2491,
+    "p_value": 0.2525,
     "p_holm": 1.0,
     "retard_jours": 7,
-    "corr_rendement_7j": 0.01,
+    "corr_rendement_7j": 0.008,
     "significatif": false,
-    "p_prix_vers_variable": 0.2114,
+    "p_prix_vers_variable": 0.2399,
     "suit_le_prix": false
    },
    {
     "variable": "mvrv_30d",
     "libelle": "MVRV (variation 30 j)",
-    "valeur": -0.1337,
-    "z_1an": -0.6,
+    "valeur": -0.1267,
+    "z_1an": -0.55,
     "tendance": "en baisse",
     "lecture_si_hausse": "",
-    "p_value": 0.3835,
+    "p_value": 0.3616,
     "p_holm": 1.0,
     "retard_jours": 1,
-    "corr_rendement_7j": 0.154,
+    "corr_rendement_7j": 0.152,
     "significatif": false,
     "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
@@ -497,59 +506,59 @@
    {
     "variable": "exch_inflow_z",
     "libelle": "Pic de dépôts sur les exchanges (z-score)",
-    "valeur": -1.0828,
-    "z_1an": -1.05,
+    "valeur": -1.0517,
+    "z_1an": -1.02,
     "tendance": "en baisse",
     "lecture_si_hausse": "dépôts inhabituels sur les exchanges (souvent des gros portefeuilles)",
-    "p_value": 0.4578,
+    "p_value": 0.4372,
     "p_holm": 1.0,
     "retard_jours": 5,
     "corr_rendement_7j": 0.057,
     "significatif": false,
-    "p_prix_vers_variable": 0.0288,
-    "suit_le_prix": true
-   },
-   {
-    "variable": "etf_flow_z",
-    "libelle": "Flux ETF 7 j inhabituels (z-score)",
-    "valeur": 0.6514,
-    "z_1an": 0.61,
-    "tendance": "en hausse",
-    "lecture_si_hausse": "achats ETF inhabituellement forts",
-    "p_value": 0.52,
-    "p_holm": 1.0,
-    "retard_jours": 7,
-    "corr_rendement_7j": 0.16,
-    "significatif": false,
-    "p_prix_vers_variable": 0.0,
+    "p_prix_vers_variable": 0.0294,
     "suit_le_prix": true
    },
    {
     "variable": "hashrate_30d",
     "libelle": "Hashrate (variation 30 j)",
-    "valeur": -0.1801,
-    "z_1an": -2.2,
+    "valeur": -0.171,
+    "z_1an": -2.06,
     "tendance": "en baisse",
     "lecture_si_hausse": "",
-    "p_value": 0.5291,
+    "p_value": 0.4947,
     "p_holm": 1.0,
     "retard_jours": 1,
-    "corr_rendement_7j": 0.133,
+    "corr_rendement_7j": 0.13,
     "significatif": false,
     "p_prix_vers_variable": 1.0,
     "suit_le_prix": false
    },
    {
+    "variable": "etf_flow_z",
+    "libelle": "Flux ETF 7 j inhabituels (z-score)",
+    "valeur": 0.6791,
+    "z_1an": 0.63,
+    "tendance": "en hausse",
+    "lecture_si_hausse": "achats ETF inhabituellement forts",
+    "p_value": 0.517,
+    "p_holm": 1.0,
+    "retard_jours": 7,
+    "corr_rendement_7j": 0.159,
+    "significatif": false,
+    "p_prix_vers_variable": 0.0,
+    "suit_le_prix": true
+   },
+   {
     "variable": "active_addr_30d",
     "libelle": "Adresses actives (variation 30 j)",
-    "valeur": -0.1632,
-    "z_1an": -2.63,
+    "valeur": -0.1516,
+    "z_1an": -2.43,
     "tendance": "en baisse",
     "lecture_si_hausse": "",
-    "p_value": 0.6258,
+    "p_value": 0.6165,
     "p_holm": 1.0,
     "retard_jours": 3,
-    "corr_rendement_7j": -0.036,
+    "corr_rendement_7j": -0.035,
     "significatif": false,
     "p_prix_vers_variable": 1.0,
     "suit_le_prix": false
@@ -557,14 +566,14 @@
    {
     "variable": "exch_netflow_7d",
     "libelle": "Flux net vers les exchanges (7 j)",
-    "valeur": -47.5579,
-    "z_1an": -1.28,
+    "valeur": -47.4787,
+    "z_1an": -1.27,
     "tendance": "en baisse",
     "lecture_si_hausse": "plus de BTC envoyés vers les exchanges : pression vendeuse potentielle",
-    "p_value": 0.7006,
+    "p_value": 0.7246,
     "p_holm": 1.0,
     "retard_jours": 5,
-    "corr_rendement_7j": -0.07,
+    "corr_rendement_7j": -0.076,
     "significatif": false,
     "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
@@ -572,14 +581,14 @@
    {
     "variable": "whales_10k_7d",
     "libelle": "BTC des whales > 10 000 BTC (7 j)",
-    "valeur": -0.0178,
-    "z_1an": -2.37,
+    "valeur": -0.0212,
+    "z_1an": -2.75,
     "tendance": "en baisse",
     "lecture_si_hausse": "les très gros portefeuilles accumulent",
-    "p_value": 0.7199,
+    "p_value": 0.8089,
     "p_holm": 1.0,
     "retard_jours": 7,
-    "corr_rendement_7j": 0.027,
+    "corr_rendement_7j": 0.028,
     "significatif": false,
     "p_prix_vers_variable": 0.0003,
     "suit_le_prix": true
@@ -587,14 +596,14 @@
    {
     "variable": "exch_netflow_30d",
     "libelle": "Flux net vers les exchanges (30 j)",
-    "valeur": -313.0076,
-    "z_1an": -5.81,
+    "valeur": -313.715,
+    "z_1an": -5.55,
     "tendance": "en baisse",
     "lecture_si_hausse": "plus de BTC envoyés vers les exchanges : pression vendeuse potentielle",
-    "p_value": 0.8787,
+    "p_value": 0.9419,
     "p_holm": 1.0,
     "retard_jours": 7,
-    "corr_rendement_7j": 0.021,
+    "corr_rendement_7j": 0.009,
     "significatif": false,
     "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
@@ -602,37 +611,37 @@
    {
     "variable": "sharks_100_1k_7d",
     "libelle": "BTC des adresses 100–1 000 BTC (7 j)",
-    "valeur": 0.004,
-    "z_1an": 0.88,
-    "tendance": "en hausse",
+    "valeur": -0.0035,
+    "z_1an": -0.68,
+    "tendance": "en baisse",
     "lecture_si_hausse": "les gros portefeuilles accumulent",
-    "p_value": 0.9473,
+    "p_value": 0.9542,
     "p_holm": 1.0,
     "retard_jours": 1,
-    "corr_rendement_7j": 0.095,
+    "corr_rendement_7j": 0.096,
     "significatif": false,
-    "p_prix_vers_variable": 0.0616,
+    "p_prix_vers_variable": 0.0623,
     "suit_le_prix": false
    },
    {
     "variable": "exch_reserve_30d",
     "libelle": "Réserves des exchanges (variation 30 j)",
-    "valeur": -0.1256,
-    "z_1an": -4.92,
+    "valeur": -0.1263,
+    "z_1an": -4.77,
     "tendance": "en baisse",
     "lecture_si_hausse": "réserves des exchanges en hausse : offre disponible à la vente en hausse",
-    "p_value": 0.9565,
+    "p_value": 0.981,
     "p_holm": 1.0,
     "retard_jours": 7,
-    "corr_rendement_7j": -0.04,
+    "corr_rendement_7j": -0.045,
     "significatif": false,
-    "p_prix_vers_variable": 0.0001,
+    "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
    },
    {
     "variable": "mvrv",
     "libelle": "MVRV (valeur de marché / valeur réalisée)",
-    "valeur": -0.0034,
+    "valeur": -0.0054,
     "z_1an": -1.93,
     "tendance": "en baisse",
     "lecture_si_hausse": "le marché est plus loin de son prix de revient moyen (plus « cher »)",
@@ -647,8 +656,8 @@
    {
     "variable": "whales_1k_10k_30d",
     "libelle": "BTC des whales 1 000–10 000 BTC (30 j)",
-    "valeur": 0.0058,
-    "z_1an": 0.51,
+    "valeur": 0.0158,
+    "z_1an": 1.37,
     "tendance": "en hausse",
     "lecture_si_hausse": "les whales accumulent",
     "p_value": 1.0,
@@ -656,20 +665,20 @@
     "retard_jours": 1,
     "corr_rendement_7j": 0.056,
     "significatif": false,
-    "p_prix_vers_variable": 0.1562,
+    "p_prix_vers_variable": 0.1604,
     "suit_le_prix": false
    },
    {
     "variable": "sopr_7d",
     "libelle": "SOPR moyen 7 j (prises de profit / pertes)",
-    "valeur": -0.0514,
-    "z_1an": -3.58,
-    "tendance": "en baisse",
+    "valeur": -0.0064,
+    "z_1an": -0.07,
+    "tendance": "dans la moyenne",
     "lecture_si_hausse": "les coins dépensés le sont avec plus de profit (prises de bénéfices)",
     "p_value": 1.0,
     "p_holm": 1.0,
     "retard_jours": 1,
-    "corr_rendement_7j": 0.08,
+    "corr_rendement_7j": 0.074,
     "significatif": false,
     "p_prix_vers_variable": 0.0,
     "suit_le_prix": true
@@ -677,16 +686,16 @@
    {
     "variable": "lth_netpos_z",
     "libelle": "Position nette des détenteurs long terme (z-score)",
-    "valeur": 0.2942,
-    "z_1an": 0.4,
-    "tendance": "dans la moyenne",
+    "valeur": 0.5973,
+    "z_1an": 0.67,
+    "tendance": "en hausse",
     "lecture_si_hausse": "les détenteurs long terme accumulent",
     "p_value": 1.0,
     "p_holm": 1.0,
-    "retard_jours": 1,
+    "retard_jours": 7,
     "corr_rendement_7j": -0.019,
     "significatif": false,
-    "p_prix_vers_variable": 0.495,
+    "p_prix_vers_variable": 0.4145,
     "suit_le_prix": false
    }
   ],
@@ -694,49 +703,27 @@
  },
  "sentiment": {
   "fear_greed": {
-   "actuel": 13.0,
-   "il_y_a_7j": 14.0,
+   "actuel": 12.0,
+   "il_y_a_7j": 12.0,
    "moyenne_30j": 10.0,
    "zone": "peur extrême"
   },
   "actualites": {
-   "n": 409,
-   "score_moyen": -0.03
+   "n": 382,
+   "score_moyen": -0.008
   },
   "themes": {
-   "Macro / Fed": 49,
-   "Institutionnels": 45,
-   "Dérivés": 30,
-   "ETF": 28,
-   "Sécurité": 26,
-   "Technologie": 26,
-   "Whales": 15,
-   "Régulation": 14,
-   "Mining": 5
+   "Macro / Fed": 51,
+   "Institutionnels": 40,
+   "ETF": 27,
+   "Sécurité": 27,
+   "Dérivés": 26,
+   "Technologie": 21,
+   "Whales": 10,
+   "Régulation": 10,
+   "Mining": 7
   },
   "titres_negatifs": [
-   {
-    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-    "source": "cointelegraph.com",
-    "date": "2026-12-21",
-    "score": -0.762,
-    "tags": [
-     "ETF",
-     "Macro / Fed",
-     "Dérivés"
-    ]
-   },
-   {
-    "title": "Bitcoin price nears $45K after $5B in ETF outflows: has BTC bottomed? - Crypto News",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0QjhUVzR3MTUyblFoQlBERE1IalVJVjdEZ3dFTWJsMk1fZjhnWGZiaG1BRnZJeHZSQUUzc0VZaE9Gc29jMHVxYVpkeU5uWExFZUF4d1M1ZUdzOFhhWmE0dmJBdG9GT19qOVBxcGRGTFZPckY2ZVE?oc=5",
-    "source": "news.google.com",
-    "date": "2026-12-21",
-    "score": -0.762,
-    "tags": [
-     "ETF"
-    ]
-   },
    {
     "title": "Bitcoin Price Falls Below $48,000 After US Strike on Cuba - FinanceFeeds",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfbkFfTXZWMWg1LUswdWxiQk5NWDFic3J2OURsWm5NSVRQNkFodXFxVmt4cktUQU1xaEFHTEltQVJnQnlOZVVfenFRZktycFdqLXZUYm95VTRTdnFGTHBFNDhTUGdqQXI3enFyMnhVemd1RnFo?oc=5",
@@ -765,6 +752,26 @@
     "score": -0.7,
     "tags": [
      "Institutionnels"
+    ]
+   },
+   {
+    "title": "Bitcoin price risks first back-to-back annual losses as ETF outflows hit $7.67 billion - Crypto News",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80SjVTbS1fTzc4XzhpaW9iSlpfcExxRGlXd21IdTFaZFBtT1Q0cUhJT0sxcks0dHFwbUM2clpRZHpEYWYyc0dBMXVKTW0zdmdGQVBtcUdLVElqU2V5bUNha19vcUJyUll6NUd0UnFaanhDVzA1TFhj?oc=5",
+    "source": "news.google.com",
+    "date": "2026-12-22",
+    "score": -0.7,
+    "tags": [
+     "ETF"
+    ]
+   },
+   {
+    "title": "MARKET ANALYSIS | Most of Bitcoin’s Fall Came Before the U.S. Strike on Cuba - BitKE",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sYW9jdDZ4RjhkYWxpNVUybWRNd0JETllXRjdMUEUzdXZrYzhyZXpSb0RVUTlyRHlWOTBmUHBfQk9naGNfVmh2RTRMRlNCcUlHS1RrVHZ6TVZCQm9hUlBMSkdUaWZaRk9HOTJGR1NR?oc=5",
+    "source": "news.google.com",
+    "date": "2026-12-28",
+    "score": -0.6,
+    "tags": [
+     "Macro / Fed"
     ]
    }
   ],
@@ -822,6 +829,39 @@
   ],
   "titres_importants": [
    {
+    "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+    "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below",
+    "source": "decrypt.co",
+    "date": "2026-12-28",
+    "score": -0.5,
+    "tags": [
+     "Macro / Fed"
+    ],
+    "llm_importance": 0.8
+   },
+   {
+    "title": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
+    "link": "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
+    "source": "decrypt.co",
+    "date": "2026-12-28",
+    "score": -0.5,
+    "tags": [
+     "Whales"
+    ],
+    "llm_importance": 0.8
+   },
+   {
+    "title": "Bitcoin Price Slides to $47,646 After U.S. Strike on Cuba and China Chip Curbs, Surrendering Its Christmas Move Above $50,000",
+    "link": "https://bitcoinmagazine.com/markets/bitcoin-price-slides-to-47646-strike",
+    "source": "bitcoinmagazine.com",
+    "date": "2026-12-28",
+    "score": -0.4,
+    "tags": [
+     "Macro / Fed"
+    ],
+    "llm_importance": 0.8
+   },
+   {
     "title": "Bitcoin Price Falls Below $48,000 After US Strike on Cuba - FinanceFeeds",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfbkFfTXZWMWg1LUswdWxiQk5NWDFic3J2OURsWm5NSVRQNkFodXFxVmt4cktUQU1xaEFHTEltQVJnQnlOZVVfenFRZktycFdqLXZUYm95VTRTdnFGTHBFNDhTUGdqQXI3enFyMnhVemd1RnFo?oc=5",
     "source": "news.google.com",
@@ -873,51 +913,15 @@
     "score": 0.6,
     "tags": [],
     "llm_importance": 0.8
-   },
-   {
-    "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - BeInCrypto",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YU2xKY2trV0ZQT3VBS3h1TDc5ZWg5UllENU9VSC00TjlQTjY1SWMtMmxwMGNoZVg3aWsyS29aX3ZfdHY1WTRCZVVQX1dPRndyQVdCOHRNQXlGeU40T3BOWFRwczVNQQ?oc=5",
-    "source": "news.google.com",
-    "date": "2026-12-25",
-    "score": 0.6,
-    "tags": [],
-    "llm_importance": 0.8
-   },
-   {
-    "title": "Bitcoin Rises to $49,700 Ahead of $10.8 Billion Options Expiry - ForkLog",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeGpfS0JGdjVuekJlVjNYVFVCQ2Z3enluUFJ2dG9uU2ZvUXJ3QV9Wc29qVzBqaE40M3VFNncxdGNXQ09pRXphbHR5enN0ZzdZcHdFbFptTmZlck1zMDdoR2xEUmhJeXFkbm4yYnMxWFBtbUtwMGZ0eUc0M0xKNy1pSVl0dnBQa3d5YTBN?oc=5",
-    "source": "news.google.com",
-    "date": "2026-12-25",
-    "score": -0.3,
-    "tags": [
-     "Dérivés"
-    ],
-    "llm_importance": 0.8
-   },
-   {
-    "title": "Bitcoin price nears $50,000 before $10B Christmas expiry - Crypto News",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XMmFvZXV2S2pkNHA3SmZaQ1V5MHRfblMzS1RwXzZxNkt2N0FmWjRSazNGWmgyN1ZoakUxYkFwLTBFOC1BNW5PdEZQbDd5M2ZwMHpjcEJPcF8yVzhIM3ctbHItOWd0VkJzU0o3ODRvUHVlUk0?oc=5",
-    "source": "news.google.com",
-    "date": "2026-12-24",
-    "score": -0.3,
-    "tags": [
-     "Dérivés"
-    ],
-    "llm_importance": 0.8
    }
   ],
-  "lecture": "Fear & Greed à 13 (peur extrême), contre 14 il y a 7 jours. Ton des 409 titres de la semaine (notés par Gemini) : neutre. Thèmes dominants : Macro / Fed, Institutionnels, Dérivés. Le score d'actualité n'entre pas encore dans le calcul de la cible (pas d'historique suffisant pour le valider) ; il est fourni à titre qualitatif."
+  "lecture": "Fear & Greed à 12 (peur extrême), contre 12 il y a 7 jours. Ton des 382 titres de la semaine (notés par Gemini) : neutre. Thèmes dominants : Macro / Fed, Institutionnels, ETF. Le score d'actualité n'entre pas encore dans le calcul de la cible (pas d'historique suffisant pour le valider) ; il est fourni à titre qualitatif."
  },
  "semaine_passee": {
   "n": 7,
-  "erreur_moyenne_pct": 2.64,
+  "erreur_moyenne_pct": 2.26,
   "dans_intervalle_pct": 71.0,
   "detail": [
-   {
-    "date": "2026-12-21",
-    "cible": 46454.0,
-    "reel": 44996.0
-   },
    {
     "date": "2026-12-22",
     "cible": 45032.0,
@@ -947,6 +951,11 @@
     "date": "2026-12-27",
     "cible": 49306.0,
     "reel": 49244.0
+   },
+   {
+    "date": "2026-12-28",
+    "cible": 49267.0,
+    "reel": 48968.0
    }
   ]
  },

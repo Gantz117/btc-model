@@ -1,37 +1,37 @@
 {
- "titre": "BTC Market Pulse: Week 52",
- "lien": "https://research.glassnode.com/btc-market-pulse-week-52-2026/",
- "publie_le": "2026-12-21",
+ "titre": "BTC Market Pulse: Week 53",
+ "lien": "https://research.glassnode.com/btc-market-pulse-week-53-2026/",
+ "publie_le": "2026-12-28",
  "categories": {
   "Spot": {
-   "niveau": "bas",
-   "score": -1.0,
-   "n": 2,
-   "tendance": "en baisse"
+   "niveau": "modéré",
+   "score": 0.67,
+   "n": 3,
+   "tendance": "en hausse"
   },
   "Contrats à terme": {
-   "niveau": "modéré",
-   "score": 0.5,
-   "n": 2,
+   "niveau": "élevé",
+   "score": 1.0,
+   "n": 3,
    "tendance": "en hausse"
   },
   "Options": {
    "niveau": "modéré",
    "score": 0.67,
    "n": 3,
-   "tendance": "en hausse"
+   "tendance": "stable"
   },
   "ETF": {
-   "niveau": "bas",
-   "score": -1.5,
-   "n": 2,
-   "tendance": "en baisse"
+   "niveau": "modéré",
+   "score": 0.0,
+   "n": 3,
+   "tendance": "en hausse"
   },
   "Activité du réseau": {
    "niveau": "bas",
-   "score": -2.0,
-   "n": 1,
-   "tendance": "en baisse"
+   "score": -1.33,
+   "n": 3,
+   "tendance": "en hausse"
   },
   "Flux de capitaux": {
    "niveau": "modéré",
@@ -42,7 +42,7 @@
   "Profits / pertes": {
    "niveau": "bas",
    "score": -2.0,
-   "n": 3,
+   "n": 2,
    "tendance": "stable"
   }
  },
@@ -50,7 +50,7 @@
   {
    "nom_fr": "Pression acheteuse au comptant (CVD)",
    "categorie": "Spot",
-   "zone": "sous la borne basse",
+   "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
@@ -60,10 +60,16 @@
    "direction": "hausse"
   },
   {
+   "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
+   "categorie": "Contrats à terme",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
    "nom_fr": "Open interest des options",
    "categorie": "Options",
    "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
+   "direction": "baisse"
   },
   {
    "nom_fr": "Écart de volatilité (implicite – réalisée)",
@@ -78,6 +84,12 @@
    "direction": "baisse"
   },
   {
+   "nom_fr": "Flux nets des ETF (semaine)",
+   "categorie": "ETF",
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
+  },
+  {
    "nom_fr": "Volume échangé des ETF (semaine)",
    "categorie": "ETF",
    "zone": "sous la borne basse",
@@ -85,6 +97,12 @@
   },
   {
    "nom_fr": "Frais de transaction",
+   "categorie": "Activité du réseau",
+   "zone": "sous la borne basse",
+   "direction": "baisse"
+  },
+  {
+   "nom_fr": "Adresses actives",
    "categorie": "Activité du réseau",
    "zone": "sous la borne basse",
    "direction": "baisse"
@@ -106,12 +124,6 @@
    "categorie": "Flux de capitaux",
    "zone": "au-dessus de la borne haute",
    "direction": "hausse"
-  },
-  {
-   "nom_fr": "Part de l'offre en profit",
-   "categorie": "Profits / pertes",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
   },
   {
    "nom_fr": "Profit latent net (NUPL)",
@@ -130,20 +142,20 @@
   {
    "nom_fr": "Momentum du prix",
    "categorie": "Spot",
-   "zone": "non précisée",
+   "zone": "haut de la fourchette",
    "direction": "hausse"
   },
   {
    "nom_fr": "Pression acheteuse au comptant (CVD)",
    "categorie": "Spot",
-   "zone": "sous la borne basse",
+   "zone": "au-dessus de la borne haute",
    "direction": "hausse"
   },
   {
    "nom_fr": "Volume au comptant",
    "categorie": "Spot",
-   "zone": "milieu de la fourchette",
-   "direction": "hausse"
+   "zone": "bas de la fourchette",
+   "direction": "baisse"
   },
   {
    "nom_fr": "Open interest des contrats à terme",
@@ -160,14 +172,14 @@
   {
    "nom_fr": "Pression acheteuse sur les perpétuels (CVD)",
    "categorie": "Contrats à terme",
-   "zone": "non précisée",
-   "direction": "baisse"
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Open interest des options",
    "categorie": "Options",
    "zone": "au-dessus de la borne haute",
-   "direction": "hausse"
+   "direction": "baisse"
   },
   {
    "nom_fr": "Écart de volatilité (implicite – réalisée)",
@@ -184,8 +196,8 @@
   {
    "nom_fr": "Flux nets des ETF (semaine)",
    "categorie": "ETF",
-   "zone": "non précisée",
-   "direction": "baisse"
+   "zone": "au-dessus de la borne haute",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Volume échangé des ETF (semaine)",
@@ -196,8 +208,8 @@
   {
    "nom_fr": "Profit latent des acheteurs d'ETF (MVRV)",
    "categorie": "ETF",
-   "zone": "bas de la fourchette",
-   "direction": "baisse"
+   "zone": "milieu de la fourchette",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Frais de transaction",
@@ -208,14 +220,14 @@
   {
    "nom_fr": "Volume transféré (ajusté)",
    "categorie": "Activité du réseau",
-   "zone": "non précisée",
+   "zone": "milieu de la fourchette",
    "direction": "baisse"
   },
   {
    "nom_fr": "Adresses actives",
    "categorie": "Activité du réseau",
-   "zone": "non précisée",
-   "direction": "hausse"
+   "zone": "sous la borne basse",
+   "direction": "baisse"
   },
   {
    "nom_fr": "Entrées de capitaux (cap. réalisée, 30 j)",
@@ -238,8 +250,8 @@
   {
    "nom_fr": "Part de l'offre en profit",
    "categorie": "Profits / pertes",
-   "zone": "sous la borne basse",
-   "direction": "baisse"
+   "zone": "non précisée",
+   "direction": "hausse"
   },
   {
    "nom_fr": "Profit latent net (NUPL)",
@@ -255,11 +267,11 @@
   }
  ],
  "resume": {
-  "resume": "Le Bitcoin s'échange autour de 45 000 $ après une semaine marquée par une volatilité allant d'un creux sous 43 000 $ à un rebond sans conviction. L'activité on-chain montre un net ralentissement avec des frais au plus bas depuis avril 2020, tandis que l'offre continue de se concentrer entre les mains d'acheteurs récents en perte. De plus, les ETF spot américains affichent des sorties nettes avoisinant le milliard de dollars.",
+  "resume": "Le Bitcoin a connu un rebond notable autour des 49 000 dollars, porté par les acheteurs au comptant et sur le marché des produits dérivés. Cependant, cette hausse contraste avec une activité on-chain très calme, des sorties de capitaux records et des investisseurs à court terme globalement en perte. La solidité de cette reprise reste donc à confirmer en l'absence d'une reconstruction des fondamentaux sur le réseau.",
   "points_cles": [
-   "Le cours du Bitcoin se maintient près de 45 000 $, malgré un manque de conviction des acheteurs au comptant et des sorties nettes d'environ 1 milliard de dollars sur les ETF spot américains.",
-   "L'intérêt ouvert sur les contrats à terme et les options reste élevé en nombre de pièces, témoignant d'un maintien de l'effet de levier sur le marché.",
-   "L'activité on-chain est calme avec des frais au plus bas depuis avril 2020, et la capitalisation réalisée enregistre sa baisse mensuelle la plus rapide depuis 2020."
+   "Rebond du cours mené par les acheteurs sur le marché au comptant et les carnets de contrats perpétuels.",
+   "Niveau élevé de l'intérêt ouvert sur les contrats à terme malgré un financement modéré.",
+   "Faiblesse de l'activité sur le réseau, marquée par une baisse des adresses actives et des sorties nettes de capitaux."
   ],
   "modele": "gemini-3.5-flash-lite"
  },
