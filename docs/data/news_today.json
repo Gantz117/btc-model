@@ -1,12 +1,14 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "resume": [
-  "Le Bitcoin a chuté sous les 48 000 dollars, pénalisé par des tensions géopolitiques (frappe américaine sur Cuba).",
-  "Des mouvements de transferts massifs de Mt. Gox (1,66 milliard de dollars) et un exploit de sécurité chez Coinbase pèsent sur le sentiment de marché.",
-  "Malgré des entrées récentes de capitaux sur les ETF, le marché subit des flux annuels globalement sortants pour 2026.",
-  "L'intérêt ouvert sur les contrats futures atteint un plus haut de 14 mois, signalant une volatilité accrue à venir."
+  "Le prix du Bitcoin oscille autour de la zone des 48 000 $ à 49 000 $ alors qu'il fait face à la publication des minutes du FOMC de la Fed.",
+  "La demande institutionnelle montre des signes de faiblesse avec des sorties de capitaux sur les ETF Bitcoin et un indice de prime Coinbase négatif sur plusieurs semaines.",
+  "Le contexte macroéconomique et réglementaire reste pesant, marqué par la hausse des rendements obligataires, des restrictions réglementaires accrues en Russie et un gel des produits dérivés sur plusieurs plateformes aux États-Unis.",
+  "Plusieurs initiatives étatiques émergent, notamment au Kazakhstan qui développe un projet de minage national pour alimenter une réserve stratégique."
  ],
- "ton_global": -0.4,
- "evenements_a_surveiller": [],
+ "ton_global": -0.3,
+ "evenements_a_surveiller": [
+  "Publication des minutes du FOMC de la Fed le 30 décembre 2026"
+ ],
  "modele": "gemini-3.5-flash-lite"
 }
