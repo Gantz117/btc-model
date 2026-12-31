@@ -22,6 +22,14 @@ CIBLE_JOUR = False
 # (rebond attendu), ce qui a multiplié les sorties par le bas pendant la chute de nov.–déc. 2026.
 # False = largeurs haute et basse estimées séparément par le modèle (comportement d'avant).
 FOURCHETTE_SYMETRIQUE = True
+# Horizons dont la fourchette vient de la formule « volatilité simple » (src/simple_vol.py) et non du modèle.
+# Analyse du 31/12/2026 (2020–2026, hors échantillon) : score meilleur que le modèle au jour et à la semaine ;
+# non concluant à la fin de mois, qui garde donc le modèle. () = le modèle partout (comportement d'avant).
+HORIZONS_VOLATILITE = ("jour", "semaine")
+VOL_LAMBDAS = (0.94, 0.97, 0.985)
+# Pour ces mêmes horizons : partir du prix au moment du calcul (Kraken) et du temps réellement restant,
+# au lieu de la clôture de la veille. False = clôture de la veille.
+PARTIR_DU_PRIX_ACTUEL = True
 
 # Causalité de Granger : fenêtre d'analyse et seuil
 GRANGER_WINDOW_DAYS = 3 * 365
