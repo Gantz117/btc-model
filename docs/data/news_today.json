@@ -1,14 +1,14 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "resume": [
-  "Le prix du Bitcoin oscille autour de la zone des 48 000 $ à 49 000 $ alors qu'il fait face à la publication des minutes du FOMC de la Fed.",
-  "La demande institutionnelle montre des signes de faiblesse avec des sorties de capitaux sur les ETF Bitcoin et un indice de prime Coinbase négatif sur plusieurs semaines.",
-  "Le contexte macroéconomique et réglementaire reste pesant, marqué par la hausse des rendements obligataires, des restrictions réglementaires accrues en Russie et un gel des produits dérivés sur plusieurs plateformes aux États-Unis.",
-  "Plusieurs initiatives étatiques émergent, notamment au Kazakhstan qui développe un projet de minage national pour alimenter une réserve stratégique."
+  "Rebond temporaire du Bitcoin au-dessus de 51 000 $ soutenu par des liquidations massives de positions courtes (shorts) et un retour ponctuel des flux sur les ETF.",
+  "Progrès et discussions autour de la mise à niveau post-quantique (proposition Waystone) malgré des avertissements de la NSA.",
+  "Contexte macroéconomique et réglementaire sous tension, marqué par la perspective des minutes de la Fed, des craintes de liquidité et des difficultés structurelles pour certains acteurs institutionnels.",
+  "Bilan annuel difficile pour le Bitcoin avec des perspectives contrastées et des prévisions variées pour 2027 de la part des institutions."
  ],
- "ton_global": -0.3,
+ "ton_global": 0.0,
  "evenements_a_surveiller": [
-  "Publication des minutes du FOMC de la Fed le 30 décembre 2026"
+  "Janvier 5, 2027 : Date limite de la CFTC pour l'appel concernant l'arrêt des perpétuels sur actions"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
