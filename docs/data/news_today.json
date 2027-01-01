@@ -1,14 +1,15 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "resume": [
-  "Rebond temporaire du Bitcoin au-dessus de 51 000 $ soutenu par des liquidations massives de positions courtes (shorts) et un retour ponctuel des flux sur les ETF.",
-  "Progrès et discussions autour de la mise à niveau post-quantique (proposition Waystone) malgré des avertissements de la NSA.",
-  "Contexte macroéconomique et réglementaire sous tension, marqué par la perspective des minutes de la Fed, des craintes de liquidité et des difficultés structurelles pour certains acteurs institutionnels.",
-  "Bilan annuel difficile pour le Bitcoin avec des perspectives contrastées et des prévisions variées pour 2027 de la part des institutions."
+  "Le Bitcoin oscille autour de la zone des 50 000 $ après des tensions macroéconomiques et géopolitiques (tarifs douaniers et craintes de frappes impliquant l'Iran).",
+  "Les marchés subissent la pression des craintes liées au post-quantique et d'une politique de la Réserve fédérale jugée hawkish (minutes de la Fed).",
+  "Des signaux contrastés persistent avec d'un côté des rachats de liquidations courtes et des entrées sur les ETF, et de l'autre une décote prolongée sur Coinbase et une baisse des adresses actives.",
+  "Les avis d'analystes évoquent des scénarios partagés entre une chute potentielle vers 40 000 $ au premier trimestre 2027 et des projections optimistes atteignant 99 000 $ ou plus en cas d'apaisement macro."
  ],
- "ton_global": 0.0,
+ "ton_global": -0.2,
  "evenements_a_surveiller": [
-  "Janvier 5, 2027 : Date limite de la CFTC pour l'appel concernant l'arrêt des perpétuels sur actions"
+  "Publication potentielle d'évolutions réglementaires ou du Clarity Act par le Congrès",
+  "Développements des mises à niveau du réseau Bitcoin orientées vers la résistance quantique"
  ],
  "modele": "gemini-3.5-flash-lite"
 }
