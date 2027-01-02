@@ -15,6 +15,7 @@ from . import reports as R
 from . import regime as RG
 from . import levels as LV
 from . import pulse as PU
+from . import simple_vol as SV
 from .model import BTCModel, conf_features, confidence_index, apply_calibration, label, Z80
 
 
@@ -30,31 +31,48 @@ def data_quality():
     return round(float(q), 3)
 
 
-def predict_at(model, X, close, vol, vol_pct, t0, calib, dq):
-    """Prévisions faites au lendemain de la clôture t0 : clôture du jour, du dimanche, de fin de mois."""
+def predict_at(model, X, close, vol, vol_pct, t0, calib, dq, spot=None, now=None):
+    """Prévisions faites au lendemain de la clôture t0 : clôture du jour, du dimanche, de fin de mois.
+    `spot` et `now` (UTC, sans fuseau) : prix et heure du calcul, utilisés par les horizons C.HORIZONS_VOLATILITE.
+    Sans eux, ou si la dernière clôture n'est pas celle de la veille, on part de la clôture t0."""
     p0 = float(close.loc[t0])
     week_end = t0 + pd.Timedelta(days=((6 - t0.day_of_week) % 7) or 7)
     month_end = t0 + pd.offsets.MonthEnd(1)
     targets = {"jour": t0 + pd.Timedelta(days=1), "semaine": week_end, "mois": month_end}
     xrow = X.loc[[t0]]
     preds = {}
+    V = SV.vols(close) if C.HORIZONS_VOLATILITE else {}
+    live = bool(C.PARTIR_DU_PRIX_ACTUEL and spot and now is not None and now.normalize() == t0 + pd.Timedelta(days=1))
     for name, tgt in targets.items():
         h = int((tgt - t0).days)
         q, grp = model.predict_z(xrow, h)
         gz = {k: float(v[0]) for k, v in grp.items()}
         qc = apply_calibration(q[0], h, calib)
         s = float(vol.loc[t0] * np.sqrt(h))
+        base, left, method = p0, float(h), "modele"
         prices = p0 * np.exp(qc * s)
-        ref = p0 * np.exp(np.array([-Z80, Z80]) * s)       # référence « volatilité simple » (sans variables)
+        ml_band = [round(float(prices[0]), 0), round(float(prices[2]), 0)]    # fourchette du modèle, gardée comme témoin
+        if name in C.HORIZONS_VOLATILITE:
+            method = "volatilite"
+            if live:
+                base = float(spot)
+                left = max((tgt + pd.Timedelta(days=1) - now) / pd.Timedelta(days=1), 1 / 24)
+            w, _, _ = SV.half_width(close, V, t0, h, left)
+            prices = base * np.exp(np.array([-w, 0.0, w]))
+        # référence : ±1,28 fois la volatilité récente, même point de départ et même durée que la fourchette publiée
+        ref = base * np.exp(np.array([-Z80, Z80]) * float(vol.loc[t0]) * np.sqrt(left))
         cf = conf_features(q[0], gz, float(vol_pct.loc[t0]), h)
         conf = confidence_index(cf, calib, dq)
         preds[name] = {
-            "date_cible": str(tgt.date()), "horizon_jours": h, "prix_reference": round(p0, 2),
-            "cible": round(float(prices[1]), 0), "bas_80": round(float(prices[0]), 0), "haut_80": round(float(prices[2]), 0),
+            "date_cible": str(tgt.date()), "horizon_jours": h, "prix_reference": round(base, 2),
+            "methode": method, "depart": "prix_actuel" if method == "volatilite" and live else "cloture_veille",
+            "jours_restants": round(left, 4), "modele_bas_80": ml_band[0], "modele_haut_80": ml_band[1],
+            # formule : cible = prix de départ exactement (l'arrondir créerait une fausse direction)
+            "cible": round(base, 2) if method == "volatilite" else round(float(prices[1]), 0), "bas_80": round(float(prices[0]), 0), "haut_80": round(float(prices[2]), 0),
             "ref_bas_80": round(float(ref[0]), 0), "ref_haut_80": round(float(ref[1]), 0),
-            "variation_pct": round(100 * (prices[1] / p0 - 1), 2),
+            "variation_pct": round(100 * (prices[1] / base - 1), 2),
             "confiance": conf, "confiance_label": label(conf),
-            "direction": "hausse" if prices[1] >= p0 else "baisse",
+            "direction": "aucune" if method == "volatilite" else "hausse" if prices[1] >= p0 else "baisse",
             "signaux": {g: ("haussier" if v > 0.05 else "baissier" if v < -0.05 else "neutre") for g, v in gz.items()},
             "signaux_z": {g: round(v, 3) for g, v in gz.items()},
             "composantes_confiance": {k: round(v, 3) for k, v in cf.items()},
@@ -65,7 +83,8 @@ def predict_at(model, X, close, vol, vol_pct, t0, calib, dq):
 def log_rows(preds, run_date, mode="live"):
     return [{"run_date": run_date, "horizon": k, "target_date": v["date_cible"], "h": v["horizon_jours"],
              "p0": v["prix_reference"], "q10": v["bas_80"], "q50": v["cible"], "q90": v["haut_80"],
-             "confidence": v["confiance"], "mode": mode} for k, v in preds.items()]
+             "confidence": v["confiance"], "mode": mode,
+             "methode": v["methode"], "jours_restants": v["jours_restants"]} for k, v in preds.items()]
 
 
 def coverage_recent(log, close, vol, t0, days=30):
@@ -76,7 +95,10 @@ def coverage_recent(log, close, vol, t0, days=30):
     l["target_date"] = pd.to_datetime(l["target_date"])
     l = l[(l.target_date > t0 - pd.Timedelta(days=days)) & (l.target_date <= t0)].copy()
     l["actual"] = l.target_date.map(close)
-    l["s"] = (pd.to_datetime(l["run_date"]) - pd.Timedelta(days=1)).map(vol) * np.sqrt(l["h"].astype(float))
+    left = l["h"].astype(float)
+    if "jours_restants" in l:                  # absent des prévisions d'avant le passage au prix actuel
+        left = l["jours_restants"].fillna(left)
+    l["s"] = (pd.to_datetime(l["run_date"]) - pd.Timedelta(days=1)).map(vol) * np.sqrt(left)
     l = l.dropna(subset=["actual", "s"])
     out = {}
     for k, g in l.groupby("horizon"):
@@ -154,7 +176,8 @@ def main(argv):
     # 4) Entraînement complet et prévisions
     model = BTCModel(groups_live).fit(X, close, vol)
     dq = data_quality()
-    preds = predict_at(model, X, close, vol, vol_pct, t0, calib, dq)
+    preds = predict_at(model, X, close, vol, vol_pct, t0, calib, dq, spot=kr.get("spot"),
+                       now=pd.Timestamp(datetime.now(timezone.utc)).tz_localize(None))
     for k, v in preds.items():
         v["cible_affichee"] = bool(C.CIBLE_JOUR) if k == "jour" else True
 
@@ -179,7 +202,11 @@ def main(argv):
         log = pd.read_csv(log_f)
     else:
         log = bootstrap_log(X, close, vol, vol_pct, groups_live, calib)
-    log = pd.concat([log[log.run_date != str(today.date())], rows]).sort_values(["run_date", "horizon"])
+    # Un seul enregistrement par jour : le premier. Un relancement le soir part d'un prix presque final ;
+    # l'enregistrer à la place de la prévision du matin embellirait artificiellement le bilan.
+    if (log.run_date == str(today.date())).any():
+        rows = rows.iloc[:0]
+    log = pd.concat([log, rows]).sort_values(["run_date", "horizon"])
     log.to_csv(log_f, index=False)
     latest["couverture_30j"] = coverage_recent(log, close, vol, t0)
     jdump(latest, C.OUT / "latest.json")

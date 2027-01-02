@@ -2,7 +2,8 @@
 
 Chaque jour, ce modèle calcule automatiquement et gratuitement :
 
-- une **fourchette de prix à 80 %** pour la clôture du jour, du dimanche et de la fin du mois, et une **cible médiane** pour le dimanche et la fin du mois (pas au jour : à cet horizon, aucun signal testé n'a fait mieux que « prix inchangé ») ;
+- une **fourchette de prix à 80 %** pour la clôture du jour, du dimanche et de la fin du mois, et une **cible médiane** pour la fin du mois (pas au jour ni à la semaine : à ces horizons, aucun signal testé n'a fait mieux que « prix inchangé ») ;
+- pour le jour et la semaine, cette fourchette part du **prix au moment du calcul** et vient d'une formule de volatilité ; pour la fin de mois, elle vient du modèle ;
 - une **fourchette de référence « volatilité simple »** (sans variables) et la part des prix réels tombés dans chaque fourchette sur les 30 derniers jours, pour juger le modèle en continu ;
 - un **régime de marché** (accumulation profonde → surchauffe) qui situe le Bitcoin dans son cycle, avec ce qui s'est passé historiquement 3, 6 et 12 mois après chaque régime ;
 - le **lundi**, une **synthèse** des informations qui ont servi au calcul (cycles, whales on-chain, sentiment, actualités) ;
@@ -100,7 +101,9 @@ Ensuite tout est automatique : le calcul se lance **chaque jour à 02:35 UTC** (
 
 **Fourchettes symétriques** — depuis le 14/12/2026, la fourchette a le même écart vers le haut et vers le bas (en échelle logarithmique) : auparavant, elle penchait vers le haut quand la baisse s'aggravait, ce qui a multiplié les sorties par le bas pendant la chute de novembre–décembre 2026. Pour revenir à l'ancien comportement : `FOURCHETTE_SYMETRIQUE = False` dans `src/config.py`.
 
-**Référence « volatilité simple »** — prix actuel ± 1,28 fois la volatilité récente, sans autre variable. Le backtest compare le score des deux fourchettes (onglet « Fiabilité historique ») : si le modèle ne fait pas mieux, ses variables n'améliorent pas les fourchettes.
+**Jour et semaine : formule de volatilité, à partir du prix actuel** — fourchette = prix Kraken au moment du calcul ± facteur × volatilité récente × √(temps restant). Le facteur et la mémoire de la volatilité sont recalculés chaque 1er janvier avec le passé seul (`src/simple_vol.py`). Si Kraken ne répond pas, on repart de la clôture de la veille. Le journal garde la première prévision de chaque jour : un relancement le soir met à jour l'affichage, pas le journal. Pour revenir en arrière dans `src/config.py` : `HORIZONS_VOLATILITE = ()` (modèle partout) ou `PARTIR_DU_PRIX_ACTUEL = False` (clôture de la veille).
+
+**Référence « volatilité simple »** — prix de départ ± 1,28 fois la volatilité récente, sans autre variable. Le backtest compare le score des deux fourchettes (onglet « Fiabilité historique ») : si le modèle ne fait pas mieux, ses variables n'améliorent pas les fourchettes.
 
 **Indice de confiance** — toujours calculé dans `latest.json` mais plus affiché depuis le 14/12/2026 : il restait entre 47 et 57 et le sens annoncé n'était pas juste plus souvent qu'à pile ou face.
 

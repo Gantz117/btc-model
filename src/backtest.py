@@ -8,6 +8,7 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression
 
 from . import causality as G
+from . import simple_vol as SV
 from .model import BTCModel, conf_features, confidence_index, apply_calibration, band, CONF_KEYS, Z80
 
 EVAL_H = {"jour": 1, "semaine": 7, "mois": 30}
@@ -92,7 +93,7 @@ def evaluate(df):
         naive = (g["p0"] - g["actual"]).abs() / g["actual"]
         move = np.sign(g["actual"] - g["p0"])
         pred = np.sign(g["q50"] - g["p0"])
-        dir_ok = (move == pred)[move != 0]
+        dir_ok = (move == pred)[(move != 0) & (pred != 0)]      # cible = prix de départ : aucune direction annoncée
         cover = ((g["actual"] >= g["q10"]) & (g["actual"] <= g["q90"])).mean()
         res = {"n": int(len(g)), "mape_modele": round(100 * err.mean(), 2), "mape_naif": round(100 * naive.mean(), 2),
                "gain_vs_naif_pct": round(100 * (1 - err.mean() / naive.mean()), 1) if naive.mean() > 0 else None,
@@ -110,7 +111,7 @@ def evaluate(df):
         cal = {}
         for lab, gg in g.groupby(b, observed=True):
             mv, pr = np.sign(gg["actual"] - gg["p0"]), np.sign(gg["q50"] - gg["p0"])
-            okk = (mv == pr)[mv != 0]
+            okk = (mv == pr)[(mv != 0) & (pr != 0)]
             cal[str(lab)] = {"n": int(len(gg)), "confiance_moy": round(float(gg["confidence"].mean()), 1),
                              "direction_ok_pct": round(100 * okk.mean(), 1) if len(okk) else None}
         res["par_confiance"] = cal
@@ -123,12 +124,14 @@ def full(X, close, vol, groups, split="2024-01-01"):
     first, second = raw[raw.t < split], raw[raw.t >= split]
     cal_first = calibrate(first)
     oos = to_prices(second, cal_first)          # évaluation honnête (calibration jamais vue)
+    publie = SV.apply_to_backtest(oos, close)    # jour et semaine : formule de volatilité, comme en production
     calib_live = calibrate(raw)                  # calibration utilisée en production
     raw_eval = to_prices(second, {"horizons": {k: {"k": 1, "c": 1} for k in ("1", "7", "30")}})
     return {
         "periode_evaluation": f"{split} → {str(close.index.max().date())}",
         "periode_calibration": f"{str(raw.t.min().date())} → {split}",
-        "resultats": evaluate(oos),
+        "resultats": evaluate(publie),
+        "resultats_modele": evaluate(oos),       # le modèle à tous les horizons, pour voir s'il redevient meilleur
         "resultats_sans_calibration": evaluate(raw_eval),
         "calibration": calib_live,
         "serie": oos[oos.horizon == "mois"][["t", "p0", "q10", "q50", "q90", "actual"]]

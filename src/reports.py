@@ -247,9 +247,11 @@ def monthly(close, log, month_end):
     actual_end = float(close.get(month_end, np.nan))
     lines = []
     for k, s in sorted(stats.items(), key=lambda x: ["jour", "semaine", "mois"].index(x[0])):
-        verdict = "meilleur" if (s["gain_vs_naif_pct"] or 0) > 0 else "moins bon"
+        gain = s["gain_vs_naif_pct"] or 0
+        verdict = "meilleur" if gain > 0 else "moins bon" if gain < 0 else "équivalent"
+        direction = "" if s["direction_ok_pct"] is None else f"direction juste {s['direction_ok_pct']} % du temps, "
         lines.append(f"Horizon {k} : erreur moyenne {s['mape_modele']} % contre {s['mape_naif']} % pour la prévision naïve "
-                     f"(modèle {verdict}), direction juste {s['direction_ok_pct']} % du temps, "
+                     f"(modèle {verdict}), {direction}"
                      f"{s['couverture_80_pct']} % des prix réels dans l'intervalle 80 %.")
     return {"mois": f"{month_end:%Y-%m}", "prix_fin_de_mois_reel": _f(actual_end, 0), "statistiques": stats,
             "trajectoire_prevision_fin_de_mois": traj, "detail_journalier": det, "lecture": lines}
